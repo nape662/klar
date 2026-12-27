@@ -1,0 +1,25 @@
+id: vorschlag
+head: der Vorschlag
+pos: noun
+ru: предложение (идея)
+forms_line: мн. ч. die Vorschläge
+gov: 'einen Vorschlag machen'
+explain: |-
+  Предложение товара или работы — *das Angebot*, предложение из слов — *der Satz*.
+examples: |
+  Ich mache dir einen Vorschlag: Du hilfst mir beim Deutschlernen, und ich lade dich zum Essen ein. | У меня к тебе предложение: ты помогаешь мне с немецким, а я угощаю тебя обедом.
+  Darf ich einen Vorschlag machen? | Можно кое-что предложить?
+context: „Gehen wir ins Kino?“ – „Guter Vorschlag!“
+pick: предложение
+distractors: возражение | обещание | соглашение | выражение | удар
+forms: Vorschlag Vorschlags Vorschlages Vorschläge Vorschlägen
+syn: Idee, Angebot, Tipp
+sentences: |
+  Ich habe einen [Vorschlag]: Wir gehen heute essen. | предложение | У меня предложение: пойдём сегодня куда-нибудь поедим.
+  Dein [Vorschlag] gefällt mir sehr gut. | предложение, V… | Твоё предложение мне очень нравится.
+  Hat jemand einen besseren [Vorschlag]? | предложение | У кого-нибудь есть предложение получше?
+  Der Chef hat meinen [Vorschlag] leider abgelehnt. | предложение | Начальник, к сожалению, отклонил моё предложение.
+  Vielen Dank für Ihre [Vorschläge]! | предложения, V… | Большое спасибо за ваши предложения!
+  Darf ich dir einen [Vorschlag] machen? | предложение | Можно я тебе кое-что предложу?
+aux: |
+  Wie findest du [a:den] Vorschlag von Peter? | Как тебе предложение Петера?

@@ -1,0 +1,22 @@
+id: schwindelig
+head: schwindelig
+pos: adj
+ru: кружится голова
+gov: '+ Dat.: mir ist schwindelig'
+explain: |-
+  Головокружение — *der Schwindel*, но это же слово значит «обман».
+examples: |
+  Mir ist schwindelig, ich muss mich setzen. | У меня кружится голова, мне надо присесть.
+  Im Karussell wird mir schwindelig. | На карусели у меня кружится голова.
+pick: кружится голова
+distractors: болит голова | закладывает уши | хочется спать | трудно дышать | поднимается температура
+forms: schwindelig schwindlig schwindelige schwindeligen schwindliger
+syn: schlecht, übel
+sentences: |
+  Darf ich mich setzen? Mir ist [schwindelig/schwindlig]. | кружится голова | Можно я присяду? У меня кружится голова.
+  Wenn ich schnell aufstehe, wird mir [schwindelig/schwindlig]. | кружится голова | Когда я резко встаю, у меня кружится голова.
+  Oben auf der Leiter wurde ihm [schwindelig/schwindlig]. | закружилась голова | Наверху на лестнице у него закружилась голова.
+  Ist Ihnen oft [schwindelig/schwindlig]? | кружится голова | У вас часто кружится голова?
+  Vom schnellen Tanzen ist mir ganz [schwindelig/schwindlig]. | кружится голова | От быстрого танца у меня совсем закружилась голова.
+aux: |
+  Hilfe, [r:mir] ist schwindelig! | Помогите, у меня кружится голова! | мне

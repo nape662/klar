@@ -1,0 +1,21 @@
+id: gewohnheit
+head: die Gewohnheit
+pos: noun
+ru: привычка
+forms_line: мн. ч. die Gewohnheiten
+explain: |-
+  Рядом: *sich gewöhnen* — привыкать.
+examples: |
+  Er hat die Gewohnheit, morgens zuerst die Post zu erledigen. | У него привычка с утра первым делом разбирать почту.
+  Aus Gewohnheit bin ich um sechs aufgewacht. | По привычке я проснулся в шесть.
+pick: привычка
+distractors: квартира | прививка | способность | внешность | усталость
+forms: Gewohnheit Gewohnheiten
+syn: Angewohnheit, Routine
+sentences: |
+  Rauchen ist eine schlechte [Gewohnheit]. | привычка | Курение — плохая привычка.
+  Aus [Gewohnheit] stehe ich auch am Sonntag um sechs auf. | привычка | По привычке я и в воскресенье встаю в шесть.
+  Es ist schwer, alte [Gewohnheiten] zu ändern. | привычки | Трудно менять старые привычки.
+  Er hat die [Gewohnheit], nach dem Essen zu schlafen. | привычка | У него привычка спать после еды.
+  Der Spaziergang am Abend ist mir zur [Gewohnheit] geworden. | привычка | Вечерняя прогулка вошла у меня в привычку.
+  Jede Familie hat ihre eigenen [Gewohnheiten]. | привычки | У каждой семьи свои привычки.

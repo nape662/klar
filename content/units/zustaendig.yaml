@@ -1,0 +1,23 @@
+id: zustaendig
+head: für etwas zuständig sein
+pos: adj
+ru: отвечающий за что-либо (по должности)
+gov: 'für + Akk.'
+explain: |-
+  Любимая фраза в ведомствах: *Dafür bin ich nicht zuständig.*
+examples: |
+  Wir haben ein Problem mit der Heizung. Wer ist dafür zuständig? | У нас проблема с отоплением. Кто за это отвечает?
+  Frau Weber ist für Ihren Antrag zuständig. | Вашим заявлением занимается фрау Вебер.
+pick: отвечающий за что-либо
+distractors: забывший о чём-либо | уставший от чего-либо | готовый к чему-либо | довольный чем-либо | похожий на что-либо
+forms: adj zuständig zuständiger zuständigst
+syn: verantwortlich
+sentences: |
+  Dafür bin ich leider nicht [zuständig], fragen Sie bitte in Zimmer 12. | отвечаю (по должности), z… | К сожалению, это не ко мне, спросите в кабинете 12.
+  Wer ist [p:für] die Heizung [zuständig]? | отвечает (по должности), z… | Кто отвечает за отопление?
+  Der Hausmeister ist für die Reparaturen [zuständig]. | отвечает (по должности), z… | За ремонт отвечает комендант дома.
+  Welches Amt ist für mich [zuständig]? | отвечает (по должности), z… | К какому ведомству я отношусь?
+  Bitte sprechen Sie mit der [zuständigen] Kollegin. | ответственный (по должности), z… | Поговорите, пожалуйста, с сотрудницей, которая этим занимается.
+  Zu Hause ist mein Mann für das Kochen [zuständig]. | отвечает, z… | Дома за готовку отвечает муж.
+aux: |
+  Wer ist [p:für] den Müll zuständig? | Кто отвечает за мусор?

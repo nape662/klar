@@ -1,0 +1,7 @@
+-r requirements.txt
+pyyaml        # pipeline/build.py
+spylls        # pipeline/build.py: похожие слова
+pillow        # pipeline/images.py
+httpx         # тесты
+pytest
+pymupdf       # pipeline/goethe.py

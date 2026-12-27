@@ -1,0 +1,21 @@
+id: veranstaltung
+head: die Veranstaltung
+pos: noun
+ru: мероприятие
+forms_line: мн. ч. die Veranstaltungen
+explain: |-
+  Концерт, лекция, праздник города — всё, что *findet statt*.
+examples: |
+  Am Samstag ist unser Lokal geschlossen. Wir haben eine Veranstaltung. | В субботу наш ресторан закрыт. У нас мероприятие.
+  Alle Veranstaltungen sind kostenlos. | Все мероприятия бесплатные.
+pick: мероприятие
+distractors: учреждение | предприятие | объявление | расписание | путешествие
+forms: Veranstaltung Veranstaltungen
+syn: Event, Feier, Konzert
+sentences: |
+  Die [Veranstaltung] findet am Samstag im Rathaus statt. | мероприятие, V… | Мероприятие состоится в субботу в ратуше.
+  Wegen des Sturms wurden alle [Veranstaltungen] abgesagt. | мероприятия, V… | Из-за бури отменили все мероприятия.
+  Für diese [Veranstaltung] brauchen Sie keine Karte. | мероприятие, V… | На это мероприятие билет не нужен.
+  Zu der [Veranstaltung] kamen über hundert Leute. | мероприятие, V… | На мероприятие пришло больше ста человек.
+  Auf der Webseite der Stadt stehen alle [Veranstaltungen]. | мероприятия, V… | На сайте города указаны все мероприятия.
+  Wer organisiert die [Veranstaltung]? | мероприятие, V… | Кто организует мероприятие?

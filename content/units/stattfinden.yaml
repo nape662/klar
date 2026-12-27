@@ -1,0 +1,21 @@
+id: stattfinden
+head: stattfinden
+pos: verb
+ru: состояться, проходить (о мероприятии)
+forms_line: findet statt · fand statt · hat stattgefunden
+explain: |-
+  О курсах, концертах, собраниях. О случайном — *passieren*.
+examples: |
+  Das Spiel findet auch bei Regen statt. | Игра состоится и в дождь.
+  Wo findet das Konzert statt? | Где будет концерт?
+pick: состояться
+distractors: сорваться | находиться | закончиться | подорожать | потеряться
+forms: stattfinden stattgefunden findet finden fand fanden statt stattfindet stattzufinden stattfand
+syn: sein, passieren, passiert, geben
+sentences: |
+  Das Straßenfest [findet] am Samstag [statt]. | состоится | Уличный праздник состоится в субботу.
+  Wegen des Regens hat das Konzert in der Halle [stattgefunden]. | прошёл | Из-за дождя концерт прошёл в зале.
+  Wann soll die Sitzung [stattfinden]? | состояться | Когда должно состояться совещание?
+  Der Unterricht [findet] heute nicht [statt]. | состоится | Занятия сегодня не будет.
+  Die Prüfungen [finden] in Raum 5 [statt]. | проходят | Экзамены проходят в кабинете 5.
+  Der Flohmarkt [fand] letztes Jahr im Park [statt]. | проходил | В прошлом году блошиный рынок проходил в парке.

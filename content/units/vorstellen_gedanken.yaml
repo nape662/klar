@@ -1,0 +1,26 @@
+id: vorstellen_gedanken
+head: sich etwas vorstellen
+pos: verb
+ru: представлять себе что-либо
+forms_line: stellt sich vor · stellte sich vor · hat sich vorgestellt
+gov: 'sich (Dat.): ich stelle mir vor'
+explain: |-
+  *Stell dir vor!* — представляешь! А *ich stelle **mich** vor* — я представляюсь.
+parts: 'vor (перед) + stellen (ставить): поставить картинку перед собой'
+examples: |
+  Ich kann mir das nicht vorstellen. | Не могу себе этого представить.
+  So schwierig habe ich mir die Arbeit nicht vorgestellt. | Я не представлял себе, что работа будет такой трудной.
+context: Das kann ich mir gut vorstellen!
+pick: представлять себе что-либо
+distractors: запоминать что-либо | позволять себе что-либо | откладывать что-либо | записывать что-либо | рассказывать о себе
+forms: vorstellen vorgestellt stelle stell stellst stellt stellen stellte stellten vorzustellen
+syn: denken
+sentences: |
+  Ein Leben ohne Musik kann ich mir nicht [vorstellen]. | представить себе | Жизнь без музыки я себе представить не могу.
+  [Stell/Stelle] dir [vor], wir haben im Lotto gewonnen! | представь себе | Представь себе, мы выиграли в лотерею!
+  Ich habe mir die Stadt viel größer [vorgestellt]. | представлял себе | Я представлял себе этот город гораздо больше.
+  Kannst du dir [vorstellen], in Spanien zu leben? | представить себе | Ты можешь представить себе жизнь в Испании?
+  Wie [stellst] du dir deinen Traumurlaub [vor]? | представляешь себе | Каким ты представляешь себе отпуск мечты?
+  Das war so schön, das kannst du dir nicht [vorstellen]! | представить себе | Это было так красиво, ты себе не представляешь!
+aux: |
+  Das kann ich [r:mir] gut vorstellen. | Это я хорошо могу себе представить. | возвратное местоимение

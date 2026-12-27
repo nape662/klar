@@ -1,0 +1,24 @@
+id: umzug
+head: der Umzug
+pos: noun
+ru: переезд (в другую квартиру)
+forms_line: мн. ч. die Umzüge
+explain: |-
+  Переезжать — *umziehen*. Ещё *Umzug* — праздничное шествие, например на карнавале.
+parts: 'um (пере-) + ziehen (тянуть) → der Zug'
+examples: |
+  Der Umzug ist nächste Woche. | Переезд на следующей неделе.
+  Kannst du mir beim Umzug helfen? | Можешь помочь мне с переездом?
+pick: переезд
+distractors: поезд | ремонт | отъезд | обмен | пожар
+forms: Umzug Umzugs Umzuges Umzüge Umzügen
+syn: Transport
+sentences: |
+  Für den [Umzug] brauchen wir viele Kartons. | переезд | Для переезда нам нужно много коробок.
+  Drei Freunde haben uns beim [Umzug] geholfen. | переезд | С переездом нам помогли трое друзей.
+  Nach dem [Umzug] müssen Sie sich beim Amt anmelden. | переезд | После переезда нужно зарегистрироваться в ведомстве.
+  Ein [Umzug] mit zwei Kindern und Katze ist anstrengend. | переезд | Переезд с двумя детьми и кошкой — дело утомительное.
+  Beim [Umzug] ist der Spiegel kaputtgegangen. | переезд | При переезде разбилось зеркало.
+  Fünf [Umzüge] in zehn Jahren, jetzt reicht es! | переезды | Пять переездов за десять лет, хватит уже!
+aux: |
+  Wir planen [a:den] Umzug für Mai. | Мы планируем переезд на май.

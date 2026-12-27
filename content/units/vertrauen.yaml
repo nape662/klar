@@ -1,0 +1,24 @@
+id: vertrauen
+head: jemandem vertrauen
+pos: verb
+ru: доверять кому-либо
+forms_line: vertraut · vertraute · hat vertraut
+gov: 'jemandem (Dat.)'
+explain: |-
+  Как и по-русски — кому: *Ich vertraue dir.* Доверие — *das Vertrauen*.
+examples: |
+  Ich kenne dich gut. Ich vertraue dir. | Я хорошо тебя знаю. Я тебе доверяю.
+  Ich vertraue meinem Arzt. | Я доверяю своему врачу.
+pick: доверять кому-либо
+distractors: угрожать кому-либо | завидовать кому-либо | мешать кому-либо | грубить кому-либо | нравиться кому-либо
+forms: vertrauen vertraue vertraust vertraut vertraute vertrauten vertrau
+syn: glauben, geglaubt, trauen, verlassen
+sentences: |
+  Du kannst mir [vertrauen], ich sage es niemandem. | доверять, v… | Можешь мне доверять, я никому не скажу.
+  Ich [vertraue] diesem Verkäufer nicht. | доверяю, v… | Я не доверяю этому продавцу.
+  Sie [vertraut] ihrer besten Freundin, denn sie kennen sich schon ewig. | доверяет, v… | Она доверяет лучшей подруге, ведь они знакомы целую вечность.
+  Ich habe ihm [vertraut], und er hat mich belogen. | доверял, v… | Я ему доверял, а он мне солгал.
+  Gute Ärzte hören zu, deshalb [vertrauen] ihnen die Patienten. | доверяют, v… | Хорошие врачи умеют слушать, поэтому пациенты им доверяют.
+  Meine Eltern haben mir immer [vertraut]. | доверяли, v… | Родители всегда мне доверяли.
+aux: |
+  Vertraust du [r:mir]? | Ты мне доверяешь? | мне

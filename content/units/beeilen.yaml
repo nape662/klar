@@ -1,0 +1,23 @@
+id: beeilen
+head: sich beeilen
+pos: verb
+ru: торопиться, спешить
+forms_line: beeilt sich · beeilte sich · hat sich beeilt
+explain: |-
+  Спешка — *die Eile*. *Beeil dich!* — давай скорее!
+examples: |
+  Wir müssen uns beeilen. Sonst verpassen wir den Zug. | Нам надо торопиться. Иначе опоздаем на поезд.
+  Wir müssen uns beeilen. | Нам надо торопиться.
+pick: торопиться
+distractors: медлить | опаздывать | просыпаться | отдыхать | теряться
+forms: beeilen beeile beeilst beeilt beeilte beeilten beeil
+syn: eilen, hetzen
+sentences: |
+  [Beeil/Beeile] dich, der Zug fährt in fünf Minuten! | торопись | Поторопись, поезд через пять минут!
+  Wir müssen uns [beeilen], der Laden schließt gleich. | торопиться | Нам надо торопиться, магазин сейчас закроется.
+  Ich habe mich [beeilt], aber der Bus war schon weg. | торопился | Я торопился, но автобус уже ушёл.
+  Du musst dich nicht [beeilen], wir haben Zeit. | торопиться | Можешь не торопиться, у нас есть время.
+  Sie [beeilt] sich, weil sie Besuch bekommt. | торопится | Она торопится, потому что к ней придут гости.
+  Wenn wir uns [beeilen], schaffen wir es noch. | поторопимся | Если поторопимся, ещё успеем.
+aux: |
+  Ich beeile [r:mich] ja schon! | Да тороплюсь я, тороплюсь! | возвратное местоимение

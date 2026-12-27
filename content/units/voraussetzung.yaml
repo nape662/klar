@@ -1,0 +1,25 @@
+id: voraussetzung
+head: die Voraussetzung
+pos: noun
+ru: необходимое условие, предпосылка
+forms_line: мн. ч. die Voraussetzungen
+gov: 'für + Akk.'
+explain: |-
+  Без чего ничего не выйдет. Частое слово в объявлениях о работе.
+parts: 'voraus (вперёд, заранее) + setzen (ставить)'
+examples: |
+  Gesunde Ernährung ist die Voraussetzung für ein langes Leben. | Здоровое питание — необходимое условие долгой жизни.
+  Welche Voraussetzungen muss ich erfüllen? | Каким условиям я должен соответствовать?
+pick: необходимое условие
+distractors: возможное последствие | точное предсказание | большое преимущество | редкое исключение | особое разрешение
+forms: Voraussetzung Voraussetzungen
+syn: Bedingung, Anforderung
+sentences: |
+  Ein Führerschein ist [Voraussetzung] für diesen Job. | необходимое условие, V… | Водительские права — необходимое условие для этой работы.
+  Was sind die [Voraussetzungen] für den Kurs? | необходимые условия, V… | Какие условия нужно выполнить, чтобы попасть на курс?
+  Die wichtigste [Voraussetzung] ist, dass Sie pünktlich sind. | условие, V… | Самое важное условие — чтобы вы были пунктуальны.
+  Vertrauen ist die [Voraussetzung] für eine gute Freundschaft. | необходимое условие, V… | Доверие — необходимое условие хорошей дружбы.
+  Sie erfüllen leider nicht alle [Voraussetzungen]. | необходимые условия, V… | К сожалению, вы соответствуете не всем условиям.
+  Für diesen Beruf ist Englisch eine wichtige [Voraussetzung]. | необходимое условие, V… | Для этой профессии английский — важное условие.
+aux: |
+  Ein Abschluss ist die Voraussetzung [p:für] diese Arbeit. | Диплом — необходимое условие для этой работы.

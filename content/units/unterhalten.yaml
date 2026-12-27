@@ -1,0 +1,25 @@
+id: unterhalten
+head: sich unterhalten
+pos: verb
+ru: беседовать, разговаривать
+forms_line: unterhält sich · unterhielt sich · hat sich unterhalten
+gov: 'mit + Dat. (с кем) über + Akk. (о чём)'
+explain: |-
+  Приятная беседа. Без *sich* — развлекать: *Er unterhält die Gäste.*
+examples: |
+  Wir haben uns über das Fußballspiel unterhalten. | Мы говорили о футбольном матче.
+  Sie unterhält sich mit der Nachbarin. | Она разговаривает с соседкой.
+pick: беседовать
+distractors: ссориться | молчать | подслушивать | содержаться | шептаться
+forms: unterhalten unterhalte unterhältst unterhält unterhielt unterhielten
+syn: sprechen, gesprochen, reden, geredet, plaudern
+sentences: |
+  Auf der Party habe ich mich gut mit deinem Bruder [unterhalten]. | беседовал, u… | На вечеринке я хорошо поболтал с твоим братом.
+  Wir [unterhalten] uns oft [p:über] Politik. | беседуем | Мы часто беседуем о политике.
+  Oma [unterhält] sich gern mit den Nachbarn. | разговаривает, u… | Бабушка любит поговорить с соседями.
+  Worüber habt ihr euch so lange [unterhalten]? | разговаривали, u… | О чём вы так долго разговаривали?
+  Können wir uns kurz in Ruhe [unterhalten]? | поговорить, u… | Мы можем коротко и спокойно поговорить?
+  Im Kino soll man sich nicht laut [unterhalten]. | разговаривать, u… | В кино не стоит громко разговаривать.
+aux: |
+  Ich habe mich [p:mit] dem Arzt unterhalten. | Я поговорил с врачом.
+  Sie unterhalten sich [p:über] das Wetter. | Они беседуют о погоде.

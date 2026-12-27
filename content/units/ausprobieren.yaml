@@ -1,0 +1,22 @@
+id: ausprobieren
+head: etwas ausprobieren
+pos: verb
+ru: пробовать, испытывать (что-то новое)
+forms_line: probiert aus · probierte aus · hat ausprobiert
+gov: '+ Akk.'
+explain: |-
+  Новое на деле: рецепт, велосипед. Еду на вкус — *probieren*, одежду — *anprobieren*.
+examples: |
+  Hast du das neue Rezept schon ausprobiert? | Ты уже опробовал новый рецепт?
+  Probier es doch einfach aus! | Да просто попробуй!
+pick: пробовать что-то новое
+distractors: примерять одежду | упражняться каждый день | доказывать свою правоту | выбрасывать старые вещи | проверять документы
+forms: ausprobieren probiere probierst probiert probier probieren probierte probierten ausprobiert auszuprobieren
+syn: testen, getestet, probieren, versuchen
+sentences: |
+  Ich möchte ein neues Rezept [ausprobieren]. | попробовать, a… | Я хочу попробовать новый рецепт.
+  Hast du die neue App schon [ausprobiert]? | попробовал, a… | Ты уже попробовал новое приложение?
+  Darf ich dein Fahrrad mal [ausprobieren]? | попробовать, a… | Можно мне попробовать твой велосипед?
+  Im Urlaub [probieren] wir immer etwas Neues [aus]. | пробуем | В отпуске мы всегда пробуем что-то новое.
+  Wir haben gestern das neue Restaurant [ausprobiert]. | попробовали, опробовали, a… | Вчера мы впервые сходили в новый ресторан.
+  Er [probiert] jede Woche eine andere Sportart [aus]. | пробует | Он каждую неделю пробует новый вид спорта.

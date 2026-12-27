@@ -1,0 +1,20 @@
+id: umsonst
+head: umsonst
+pos: adv
+ru: бесплатно; зря, напрасно
+explain: |-
+  Оба значения живы, решает контекст. Только «бесплатно» — *kostenlos*.
+examples: |
+  Ich musste nichts bezahlen. Die Reparatur war umsonst. | Мне не пришлось ничего платить. Ремонт был бесплатный.
+  Ich bin umsonst gekommen, das Amt war zu. | Я зря пришёл, ведомство было закрыто.
+pick: бесплатно или зря
+distractors: дорого или дёшево | рано или поздно | вместе или порознь | вслух или молча | внезапно или постепенно
+forms: umsonst
+syn: kostenlos, gratis, frei, vergeblich
+sentences: |
+  Für Kinder ist der Eintritt [umsonst]. | бесплатно, um… | Для детей вход бесплатный.
+  Ich habe eine Stunde [umsonst] gewartet, er kam nicht. | зря | Я зря прождал час, он не пришёл.
+  Den zweiten Kaffee bekommen Sie heute [umsonst]. | бесплатно, um… | Второй кофе сегодня бесплатно.
+  Die ganze Arbeit war [umsonst], der Computer hat alles gelöscht. | зря, напрасно | Вся работа насмарку: компьютер всё удалил.
+  Wir sind [umsonst] gefahren, das Museum ist montags geschlossen. | зря | Мы зря съездили, музей по понедельникам закрыт.
+  Niemand arbeitet gern [umsonst]. | бесплатно, um… | Никто не любит работать бесплатно.

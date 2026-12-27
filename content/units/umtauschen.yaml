@@ -1,0 +1,22 @@
+id: umtauschen
+head: etwas umtauschen
+pos: verb
+ru: обменивать что-либо (товар, деньги)
+forms_line: tauscht um · tauschte um · hat umgetauscht
+gov: 'gegen / in + Akk.'
+explain: |-
+  В магазине спросят чек: *Umtausch nur mit Kassenbon.*
+examples: |
+  Ich möchte diese Bluse umtauschen. Sie passt mir nicht. | Я хочу обменять эту блузку. Она мне не подходит.
+  Wo kann ich Geld umtauschen? | Где можно обменять деньги?
+pick: обменивать товар
+distractors: покупать товар | заказывать товар | хвалить товар | упаковывать товар | рекламировать товар
+forms: umtauschen umgetauscht tausche tauschst tauscht tauschen tauschte tauschten um umzutauschen umtausche umtauscht
+syn: tauschen, getauscht, wechseln, gewechselt, zurückgeben, zurückgegeben
+sentences: |
+  Die Schuhe sind zu klein, ich möchte sie [umtauschen]. | обменять | Туфли малы, я хочу их обменять.
+  Ohne Quittung können wir nichts [umtauschen]. | обменять | Без чека мы ничего не можем обменять.
+  Sie hat das Kleid gegen ein größeres [umgetauscht]. | обменяла | Она обменяла платье на другое, побольше.
+  Reduzierte Ware [tauschen] wir leider nicht [um]. | обмениваем | Товары со скидкой мы, к сожалению, не обмениваем.
+  Kann ich den Pullover [umtauschen], wenn er nicht passt? | обменять | Можно обменять свитер, если он не подойдёт?
+  Vor der Reise habe ich Euro in Dollar [umgetauscht]. | обменял | Перед поездкой я обменял евро на доллары.

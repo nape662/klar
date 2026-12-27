@@ -1,0 +1,24 @@
+id: loesung
+head: die Lösung
+pos: noun
+ru: решение (задачи, проблемы)
+forms_line: мн. ч. die Lösungen
+gov: 'für + Akk.'
+explain: |-
+  Решение задачи. Решение, которое принимают, — *die Entscheidung*.
+examples: |
+  Wir fahren alle zusammen mit dem Zug. Das ist die beste Lösung. | Поедем все вместе на поезде. Это лучшее решение.
+  Das ist keine gute Lösung. | Это не лучший выход.
+pick: решение задачи
+distractors: условие задачи | ошибка в задаче | сложность задачи | цель задачи | вопрос к задаче
+forms: Lösung Lösungen
+syn: Antwort, Ausweg, Idee
+sentences: |
+  Für jedes Problem gibt es eine [Lösung]. | решение, L… | Для любой проблемы есть решение.
+  Die [Lösungen] stehen hinten im Buch. | решения, ответы, L… | Ответы — в конце книги.
+  Wir müssen schnell eine [Lösung] finden. | решение, L… | Нам нужно быстро найти решение.
+  Deine [Lösung] ist richtig, aber zu kompliziert. | решение, L… | Твоё решение верное, но слишком сложное.
+  Ein Kredit ist auch keine [Lösung]. | решение, выход, L… | Кредит — тоже не выход.
+  Hat jemand die [Lösung] für diese Aufgabe? | решение, L… | У кого-нибудь есть решение этой задачи?
+aux: |
+  Wir suchen eine Lösung [p:für] das Problem. | Мы ищем решение проблемы.

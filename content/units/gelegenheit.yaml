@@ -1,0 +1,24 @@
+id: gelegenheit
+head: die Gelegenheit
+pos: noun
+ru: удобный случай, возможность
+forms_line: мн. ч. die Gelegenheiten
+gov: 'zu + Dat.'
+explain: |-
+  Момент, который подвернулся. Возможность вообще — *die Möglichkeit*.
+examples: |
+  Das Fest ist eine gute Gelegenheit, unsere Freunde zu sehen. | Праздник — хороший случай повидаться с друзьями.
+  Bei der nächsten Gelegenheit rufe ich ihn an. | При первом же случае я ему позвоню.
+pick: удобный случай
+distractors: несчастный случай | дурная привычка | необходимость | обязанность | важное событие
+forms: Gelegenheit Gelegenheiten
+syn: Möglichkeit, Chance
+sentences: |
+  Ich hatte leider noch keine [Gelegenheit], mit ihm zu sprechen. | удобный случай, G… | К сожалению, у меня ещё не было случая с ним поговорить.
+  Das Fest ist eine gute [Gelegenheit], die Nachbarn kennenzulernen. | удобный случай, G… | Праздник — хороший случай познакомиться с соседями.
+  So eine [Gelegenheit] kommt nicht so schnell wieder! | удобный случай, G… | Такой случай не скоро ещё представится!
+  Bei dieser [Gelegenheit] möchte ich mich bei allen bedanken. | случай | Пользуясь случаем, я хочу всех поблагодарить.
+  Er nutzt jede [Gelegenheit], um Gitarre zu spielen. | удобный случай, G… | Он пользуется каждым случаем, чтобы поиграть на гитаре.
+  Im Urlaub hatten wir viele [Gelegenheiten], Italienisch zu sprechen. | удобный случай (мн. ч.), G… | В отпуске у нас не раз был случай поговорить по-итальянски.
+aux: |
+  Das ist [a:die] Gelegenheit, auf die ich gewartet habe! | Это тот самый случай, которого я ждал!

@@ -1,0 +1,24 @@
+id: teilnehmen
+head: an etwas teilnehmen
+pos: verb
+ru: участвовать в чём-либо
+forms_line: nimmt teil · nahm teil · hat teilgenommen
+gov: 'an + Dat.'
+explain: |-
+  Участник — *der Teilnehmer*.
+parts: 'der Teil (часть) + nehmen (брать): «брать часть», у-част-вовать'
+examples: |
+  Leider konnte ich an dem Kurs nicht regelmäßig teilnehmen. | К сожалению, я не мог регулярно посещать курс.
+  Zwanzig Leute haben teilgenommen. | Участвовало двадцать человек.
+distractors: делиться чем-либо | сомневаться в чём-либо | принимать что-либо | работать над чем-либо | проходить мимо чего-либо
+forms: teilnehmen teilgenommen nehme nimmst nimmt nehmen nehmt nahm nahmen teilzunehmen teilnimmt teilnehme teilnehmt teilnahm
+syn: mitmachen, mitgemacht
+sentences: |
+  Möchten Sie an unserem Kurs [teilnehmen]? | участвовать, t… | Хотите принять участие в нашем курсе?
+  Meine Tochter [nimmt] an einem Wettbewerb [teil]. | участвует | Моя дочь участвует в конкурсе.
+  An der Sitzung haben zehn Personen [teilgenommen]. | участвовали | В совещании участвовало десять человек.
+  Ich bin krank und kann nicht am Ausflug [teilnehmen]. | участвовать, t… | Я болен и не могу поехать на экскурсию.
+  Alle Kinder dürfen kostenlos [teilnehmen]. | участвовать, t… | Все дети могут участвовать бесплатно.
+  Wir [nehmen] jedes Jahr am Stadtlauf [teil]. | участвуем | Мы каждый год участвуем в городском забеге.
+aux: |
+  Hast du [p:an] dem Gespräch teilgenommen? | Ты участвовал в разговоре?

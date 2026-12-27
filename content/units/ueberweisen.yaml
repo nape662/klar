@@ -1,0 +1,24 @@
+id: ueberweisen
+head: jemandem etwas überweisen
+pos: verb
+ru: переводить кому-либо деньги (через банк)
+forms_line: überweist · überwies · hat überwiesen
+gov: 'jemandem (Dat.) etwas (Akk.) / auf + Akk.'
+explain: |-
+  Врач тоже *überweist* — направляет к другому врачу.
+examples: |
+  Der Arzt hat mich ins Krankenhaus überwiesen. | Врач направил меня в больницу.
+  Hast du die Miete schon überwiesen? | Ты уже перевёл деньги за квартиру?
+pick: переводить деньги
+distractors: снимать деньги | занимать деньги | терять деньги | обменивать деньги | тратить деньги
+forms: überweisen überweise überweist überwies überwiesen
+syn: schicken, geschickt, zahlen, bezahlen, bezahlt, senden
+sentences: |
+  Bitte [überweisen] Sie den Betrag bis zum 15. Mai. | переведите | Пожалуйста, переведите сумму до 15 мая.
+  Ich habe die Miete gestern [überwiesen]. | перевёл, ü… | Вчера я перевёл деньги за квартиру.
+  Kannst du mir das Geld auf mein Konto [überweisen]? | перевести | Можешь перевести мне деньги на счёт?
+  Mein Chef [überweist] das Gehalt immer am Monatsende. | переводит, ü… | Начальник всегда переводит зарплату в конце месяца.
+  Haben Sie das Geld schon [überwiesen]? Ich sehe es nicht auf dem Konto. | перевели | Вы уже перевели деньги? Я не вижу их на счёте.
+  Der Hausarzt [überweist] mich zu einem Spezialisten. | направляет | Терапевт направляет меня к специалисту.
+aux: |
+  Ich überweise das Geld [p:auf] Ihr Konto. | Я переведу деньги на ваш счёт.

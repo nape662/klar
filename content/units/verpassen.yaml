@@ -1,0 +1,21 @@
+id: verpassen
+head: etwas verpassen
+pos: verb
+ru: пропустить что-либо, опоздать на что-либо
+forms_line: verpasst · verpasste · hat verpasst
+explain: |-
+  Тоже с приставкой, но другое: *vermissen* — скучать.
+examples: |
+  Ich habe den Zug verpasst. | Я опоздал на поезд.
+  Du hast nichts verpasst. | Ты ничего не потерял.
+pick: опоздать на что-либо
+distractors: наткнуться на что-либо | согласиться на что-либо | обидеться на что-либо | попасть на что-либо | накопить на что-либо
+forms: verpassen verpasse verpasst verpasste verpassten
+syn: versäumen, versäumt, verschlafen
+sentences: |
+  Ich habe den Zug um eine Minute [verpasst]! | опоздал на | Я опоздал на поезд на одну минуту!
+  Schnell, sonst [verpassen] wir den Anfang! | пропустим | Быстрее, а то пропустим начало!
+  Diese Chance darfst du nicht [verpassen]. | упустить | Этот шанс нельзя упустить.
+  Er [verpasst] keine Folge seiner Lieblingsserie. | пропускает | Он не пропускает ни одной серии любимого сериала.
+  Du hast gestern eine tolle Party [verpasst]. | пропустил | Ты вчера пропустил отличную вечеринку.
+  Wer die Frist [verpasst], muss eine Strafe zahlen. | пропустит | Кто пропустит срок, заплатит штраф.

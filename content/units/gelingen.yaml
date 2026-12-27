@@ -1,0 +1,24 @@
+id: gelingen
+head: jemandem gelingen
+pos: verb
+ru: удаваться кому-либо
+forms_line: gelingt · gelang · ist gelungen
+gov: 'jemandem (Dat.)'
+explain: |-
+  Удаётся дело, а не человек: *Der Kuchen ist mir gelungen.*
+examples: |
+  Es ist mir gelungen, meinen Chef zu überzeugen. | Мне удалось убедить начальника.
+  Es ist mir nicht gelungen, ihn zu erreichen. | Мне не удалось до него дозвониться.
+pick: удаваться кому-либо
+distractors: надоедать кому-либо | принадлежать кому-либо | подчиняться кому-либо | сниться кому-либо | верить кому-либо
+forms: gelingen gelingt gelang gelangen gelungen gelinge
+syn: klappen, geklappt, schaffen, geschafft
+sentences: |
+  Der Braten ist dir wirklich gut [gelungen]! | удался | Жаркое тебе и правда удалось!
+  Es ist mir endlich [gelungen], einen Termin zu bekommen. | удалось | Мне наконец удалось записаться на приём.
+  Dieses Rezept [gelingt] immer. | удаётся | Этот рецепт всегда удаётся.
+  Hoffentlich [gelingt] uns die Überraschung. | удастся, gel… | Надеюсь, сюрприз нам удастся.
+  Nicht jedes Foto ist gut [gelungen]. | удалась | Не каждая фотография удалась.
+  Ihm [gelingt] einfach alles! | удаётся | Ему просто всё удаётся!
+aux: |
+  Der Salat ist [r:mir] nicht gelungen. | Салат мне не удался. | мне

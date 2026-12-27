@@ -1,0 +1,23 @@
+id: ergebnis
+head: das Ergebnis
+pos: noun
+ru: результат
+forms_line: мн. ч. die Ergebnisse
+explain: |-
+  И анализа, и матча, и задачи.
+examples: |
+  Ein so gutes Ergebnis hat uns alle überrascht. | Такой хороший результат удивил нас всех.
+  Wir sind mit dem Ergebnis zufrieden. | Мы довольны результатом.
+pick: результат
+distractors: событие | расчёт | причина | попытка | опыт
+forms: Ergebnis Ergebnisse Ergebnissen Ergebnisses
+syn: Resultat, Resultate, Erfolg
+sentences: |
+  Wann bekomme ich das [Ergebnis] der Untersuchung? | результат, E… | Когда я получу результат обследования?
+  Das Spiel endete mit dem [Ergebnis] 2:1. | результат, E… | Матч закончился со счётом 2:1.
+  Die [Ergebnisse] der Prüfung hängen im Flur. | результаты, E… | Результаты экзамена висят в коридоре.
+  Ich habe zweimal gerechnet und immer ein anderes [Ergebnis] bekommen. | результат, E… | Я посчитал дважды, и каждый раз выходил другой результат.
+  Nach zwei Stunden Diskussion gab es noch kein [Ergebnis]. | результат, E… | После двух часов обсуждения результата всё ещё не было.
+  Mit diesem [Ergebnis] können wir zufrieden sein. | результат, E… | Этим результатом мы можем быть довольны.
+aux: |
+  Wir warten auf [a:das] Ergebnis. | Мы ждём результата.

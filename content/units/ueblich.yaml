@@ -1,0 +1,20 @@
+id: ueblich
+head: üblich
+pos: adj
+ru: обычный, принятый
+explain: |-
+  Так принято у всех. *Wie üblich* — как всегда.
+examples: |
+  In Deutschland ist es üblich, früh zu Abend zu essen. | В Германии принято рано ужинать.
+  Er kam wie üblich zu spät. | Он, как обычно, опоздал.
+pick: обычный
+distractors: редкий | устаревший | запрещённый | желанный | дурной
+forms: adj üblich üblicher üblichst
+syn: normal, gewöhnlich, typisch, immer
+sentences: |
+  In Deutschland ist es [üblich], pünktlich zu sein. | принято, ü… | В Германии принято приходить вовремя.
+  Er kam wie [üblich] zehn Minuten zu spät. | как обычно, ü… | Он, как обычно, опоздал на десять минут.
+  Zehn Prozent Trinkgeld sind hier [üblich]. | принято, ü… | Здесь принято оставлять десять процентов чаевых.
+  Wir treffen uns zur [üblichen] Zeit am [üblichen] Ort. | обычный, ü… | Встречаемся в обычное время в обычном месте.
+  Ist es bei euch [üblich], die Schuhe auszuziehen? | принято, ü… | У вас принято снимать обувь?
+  Das ist der [übliche] Preis für so eine Reparatur. | обычный, ü… | Это обычная цена за такой ремонт.

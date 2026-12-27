@@ -1,0 +1,21 @@
+id: eigentlich
+head: eigentlich
+pos: adv
+ru: вообще-то, на самом деле
+explain: |-
+  В утверждении — «вообще-то», обычно дальше следует «но». В вопросе — «а кстати».
+examples: |
+  Eigentlich trinke ich keinen Kaffee. | Вообще-то я не пью кофе.
+  Was willst du eigentlich von mir? | Чего ты, собственно, от меня хочешь?
+context: Eigentlich habe ich keine Zeit, aber ich komme trotzdem.
+pick: вообще-то
+distractors: наконец-то | между тем | особенно | возможно | к счастью
+forms: eigentlich eigentliche eigentlichen
+syn: übrigens, denn, tatsächlich
+sentences: |
+  [Eigentlich] wollte ich heute früh schlafen gehen, aber der Film ist so gut. | вообще-то | Вообще-то я хотел сегодня рано лечь, но фильм такой хороший.
+  Ich habe [eigentlich] keinen Hunger, aber der Kuchen sieht lecker aus. | вообще-то | Я вообще-то не голоден, но пирог выглядит вкусно.
+  Wie alt ist [eigentlich] dein Bruder? | собственно | А сколько, собственно, лет твоему брату?
+  [Eigentlich] ist die Wohnung zu teuer für uns. | вообще-то | Вообще-то квартира для нас дороговата.
+  Wir wollten [eigentlich] ans Meer fahren, aber es regnet. | вообще-то | Мы вообще-то хотели поехать на море, но идёт дождь.
+  [Eigentlich] hast du recht. | вообще-то | Вообще-то ты прав.

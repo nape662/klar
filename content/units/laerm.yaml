@@ -1,0 +1,24 @@
+id: laerm
+head: der Lärm
+pos: noun
+ru: шум (неприятный)
+forms_line: без мн. ч.
+gov: 'Lärm machen'
+explain: |-
+  Стройка, соседи, мотоцикл. Тихий звук — *das Geräusch*.
+examples: |
+  Die Flugzeuge machen einen schrecklichen Lärm. | От самолётов ужасный шум.
+  Macht nicht so viel Lärm! | Не шумите так!
+pick: шум
+distractors: тишина | запах | дым | крик души | пыль
+forms: Lärm Lärms Lärmes
+syn: Krach, Geräusch, Geräusche, Musik
+sentences: |
+  Die Baustelle macht den ganzen Tag [Lärm]. | шум, L… | Стройка шумит целый день.
+  Bei diesem [Lärm] kann ich nicht arbeiten. | шум, L… | При таком шуме я не могу работать.
+  Die Nachbarn haben sich über den [Lärm] beschwert. | шум, L… | Соседи пожаловались на шум.
+  Woher kommt denn dieser [Lärm]? | шум, L… | Откуда этот шум?
+  Kinder, macht bitte nicht so viel [Lärm]! | шум, L… | Дети, пожалуйста, не шумите так!
+  Wir sind aufs Land gezogen, weil uns der [Lärm] in der Stadt gestört hat. | шум, L… | Мы переехали за город, потому что нам мешал городской шум.
+aux: |
+  Ich kann [a:den] Lärm nicht mehr hören! | Не могу больше слышать этот шум!

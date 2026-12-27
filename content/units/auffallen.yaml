@@ -1,0 +1,24 @@
+id: auffallen
+head: jemandem auffallen
+pos: verb
+ru: бросаться в глаза кому-либо
+forms_line: fällt auf · fiel auf · ist aufgefallen
+gov: 'jemandem (Dat.)'
+explain: |-
+  *Mir ist aufgefallen, dass…* — я заметил, что…
+examples: |
+  Mir ist aufgefallen, dass Harriett ganz blass ist. | Я заметил, что Харриет очень бледная.
+  Mit dem roten Hut fällt sie überall auf. | В красной шляпе она везде бросается в глаза.
+pick: бросаться в глаза
+distractors: падать в обморок | попадать в точку | действовать на нервы | приходить в голову | выходить из моды
+forms: auffallen aufgefallen falle fällst fällt fallen fiel fielen auf aufzufallen auffällt auffiel
+syn: bemerkt, gemerkt
+sentences: |
+  Mir ist [aufgefallen], dass du heute sehr still bist. | бросилось в глаза | Я заметил, что ты сегодня очень тихий.
+  Mit diesem bunten Hemd [fällst] du sofort [auf]. | бросаешься в глаза | В этой пёстрой рубашке ты сразу бросаешься в глаза.
+  Ist Ihnen etwas Besonderes [aufgefallen]? | бросилось в глаза | Вы заметили что-нибудь особенное?
+  Der Fehler [fällt] gar nicht [auf]. | бросается в глаза | Ошибка совсем не бросается в глаза.
+  Er ist schüchtern und möchte nicht [auffallen]. | бросаться в глаза | Он застенчивый и не хочет привлекать внимание.
+  In der Stadt [fällt] so ein altes Auto sofort [auf]. | бросается в глаза | В городе такая старая машина сразу бросается в глаза.
+aux: |
+  Der Mann ist [r:mir] schon gestern aufgefallen. | Этого мужчину я приметил ещё вчера. | мне

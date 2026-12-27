@@ -1,0 +1,23 @@
+id: ueberzeugen
+head: jemanden von etwas überzeugen
+pos: verb
+ru: убеждать кого-либо в чём-либо
+forms_line: überzeugt · überzeugte · hat überzeugt
+gov: 'jemanden (Akk.) von + Dat.'
+explain: |-
+  Аргументами. Уговорить — *überreden*.
+examples: |
+  Er hat mich von seiner Idee überzeugt. | Он убедил меня, что его идея хорошая.
+  Ich bin fest davon überzeugt, dass meine Entscheidung richtig ist. | Я твёрдо убеждён, что моё решение правильное.
+distractors: предупреждать кого-либо о чём-либо | освобождать кого-либо от чего-либо | отговаривать кого-либо от чего-либо | удивлять кого-либо чем-либо | спрашивать кого-либо о чём-либо
+forms: überzeugen überzeuge überzeugst überzeugt überzeugte überzeugten
+syn: überreden, überredet, sicher
+sentences: |
+  Du kannst mich nicht [überzeugen], ich glaube dir nicht. | убедить | Ты меня не убедишь, я тебе не верю.
+  Der Verkäufer hat uns [p:von] dem neuen Modell [überzeugt]. | убедил в | Продавец убедил нас в достоинствах новой модели.
+  Ich bin [überzeugt], dass alles gut wird. | убеждён, ü… | Я убеждён, что всё будет хорошо.
+  Wie kann ich meine Eltern von meinem Plan [überzeugen]? | убедить | Как мне убедить родителей, что мой план хорош?
+  Seine Antwort [überzeugt] mich nicht. | убеждает | Его ответ меня не убеждает.
+  Mit guten Argumenten hat sie den Chef [überzeugt]. | убедила | Вескими доводами она убедила начальника.
+aux: |
+  Er will mich [p:von] seiner Idee überzeugen. | Он хочет убедить меня, что его идея хорошая.

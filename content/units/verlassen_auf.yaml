@@ -1,0 +1,24 @@
+id: verlassen_auf
+head: sich auf jemanden verlassen
+pos: verb
+ru: полагаться на кого-либо
+forms_line: verlässt sich · verließ sich · hat sich verlassen
+gov: 'auf + Akk.'
+explain: |-
+  Без *sich* и *auf* — покинуть: *jemanden verlassen*.
+context: Du kannst dich immer auf mich verlassen.
+examples: |
+  Du kannst dich auf mich verlassen. Ich helfe dir auf jeden Fall. | Можешь на меня положиться. Я тебе обязательно помогу.
+  Verlass dich nicht auf den Wetterbericht! | Не полагайся на прогноз погоды!
+distractors: покидать кого-либо | жаловаться на кого-либо | сердиться на кого-либо | ждать кого-либо | влюбляться в кого-либо
+forms: verlassen verlasse verlässt verlass verlasst verließ verließen
+sentences: |
+  Du kannst dich immer auf mich [verlassen]. | положиться | Ты всегда можешь на меня положиться.
+  Er ist pünktlich und ehrlich, auf ihn kann man sich [verlassen]. | положиться | Он пунктуальный и честный, на него можно положиться.
+  Ich [verlasse] mich auf dich, bitte vergiss es nicht! | полагаюсь | Я на тебя полагаюсь, пожалуйста, не забудь!
+  Wir haben uns [p:auf] den Bus [verlassen], aber er kam nicht. | положились на | Мы понадеялись на автобус, но он не пришёл.
+  Sie [verlässt] sich nie auf andere, sie macht alles selbst. | полагается | Она никогда не полагается на других, всё делает сама.
+  Auf das Wetter im April kann man sich nicht [verlassen]. | положиться | На апрельскую погоду нельзя положиться.
+aux: |
+  Kann ich mich [p:auf] dich verlassen? | Я могу на тебя положиться?
+  Auf Anna kannst du [r:dich] verlassen. | На Анну ты можешь положиться. | возвратное местоимение

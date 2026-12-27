@@ -1,0 +1,25 @@
+id: entscheiden
+head: sich für etwas entscheiden
+pos: verb
+ru: выбрать что-либо, решиться на что-либо
+forms_line: entscheidet sich · entschied sich · hat sich entschieden
+gov: 'für + Akk., gegen + Akk.'
+explain: |-
+  *Gegen* — отказаться. Решать вопрос, как начальник, — *über etwas entscheiden*, без *sich*.
+examples: |
+  Für welchen Anzug haben Sie sich entschieden? | Какой костюм вы выбрали?
+  Ich kann mich nicht entscheiden. | Я никак не могу решить.
+pick: выбрать что-либо
+distractors: отличить что-либо | заслужить что-либо | отложить что-либо | заметить что-либо | обсудить что-либо
+forms: entscheiden entscheide entscheidest entscheidet entschied entschieden
+syn: entschließen, entschlossen
+sentences: |
+  Rot oder Blau? Ich kann mich nicht [entscheiden]. | решить, выбрать | Красный или синий? Не могу решить.
+  Sie hat sich [p:für] den Job in Berlin [entschieden]. | выбрала | Она выбрала работу в Берлине.
+  Du musst dich heute [entscheiden], morgen ist es zu spät. | решить | Ты должен решить сегодня, завтра будет поздно.
+  Wir haben uns für das billigere Auto [entschieden]. | выбрали | Мы выбрали машину подешевле.
+  Warum [entscheidest] du dich immer für das teuerste Gericht? | выбираешь | Почему ты всегда выбираешь самое дорогое блюдо?
+  Er hat sich gegen die Operation [entschieden]. | решил | Он решил отказаться от операции.
+aux: |
+  Ich habe mich [p:für] den Fisch entschieden. | Я выбрал рыбу. | выбрал
+  Habt ihr [r:euch] schon für ein Hotel entschieden? | Вы уже выбрали отель? | возвратное местоимение

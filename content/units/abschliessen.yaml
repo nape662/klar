@@ -1,0 +1,22 @@
+id: abschliessen
+head: etwas abschließen
+pos: verb
+ru: запирать на ключ; заключать (договор)
+forms_line: schließt ab · schloss ab · hat abgeschlossen
+explain: |-
+  Дверь, договор и учёбу по-немецки *abschließen*. Просто закрыть — *zumachen*.
+parts: 'ab + schließen (закрывать)'
+examples: |
+  Sie sollten eine Versicherung für Ihr Gepäck abschließen. | Вам стоит оформить страховку на багаж.
+  Er hat eine Versicherung abgeschlossen. | Он оформил страховку.
+pick: запирать на ключ
+distractors: стучать в дверь | терять ключ | открывать настежь | звонить в дверь | чинить замок
+forms: abschließen abgeschlossen schließe schließt schließen schloss schlossen ab abzuschließen abschließe abschließt
+syn: zumachen, zugemacht, zuschließen, zugeschlossen, schließen, geschlossen
+sentences: |
+  Vergiss nicht, die Haustür [abzuschließen]! | запереть | Не забудь запереть входную дверь!
+  Hast du das Auto [abgeschlossen]? | запер | Ты запер машину?
+  Nachts [schließen] wir immer die Tür [ab]. | запираем | На ночь мы всегда запираем дверь.
+  Ich habe letzte Woche einen neuen Vertrag [abgeschlossen]. | заключил | На прошлой неделе я заключил новый договор.
+  Möchten Sie eine Reiseversicherung [abschließen]? | оформить, заключить | Хотите оформить туристическую страховку?
+  Sie hat ihr Studium mit sehr guten Noten [abgeschlossen]. | закончила | Она закончила учёбу с отличными оценками.

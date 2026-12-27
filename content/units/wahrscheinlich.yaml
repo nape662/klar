@@ -1,0 +1,21 @@
+id: wahrscheinlich
+head: wahrscheinlich
+pos: adv
+ru: вероятно, скорее всего
+explain: |-
+  Вернее, чем *vielleicht* (может быть), но не наверняка.
+parts: 'wahr (правдивый) + scheinen (казаться)'
+examples: |
+  Wahrscheinlich mache ich im Herbst noch einen Deutschkurs. | Осенью я, вероятно, пойду ещё на один курс немецкого.
+  Wahrscheinlich hat er es vergessen. | Наверное, он забыл.
+pick: скорее всего
+distractors: ни за что | на самом деле | к сожалению | к счастью | без сомнения
+forms: wahrscheinlich wahrscheinliche wahrscheinlichen wahrscheinlicher
+syn: vielleicht, vermutlich, wohl, möglicherweise, sicher
+sentences: |
+  Er ist nicht da, [wahrscheinlich] ist er schon nach Hause gegangen. | вероятно, wahr… | Его нет, наверное, он уже ушёл домой.
+  Ich komme [wahrscheinlich] etwas später. | скорее всего, wahr… | Я, скорее всего, приду чуть позже.
+  [Wahrscheinlich] schneit es morgen. | вероятно, wahr… | Завтра, вероятно, пойдёт снег.
+  Sie hat [wahrscheinlich] den Bus verpasst. | вероятно, wahr… | Она, наверное, опоздала на автобус.
+  Im Sommer fahren wir [wahrscheinlich] nach Italien. | скорее всего, wahr… | Летом мы, скорее всего, поедем в Италию.
+  Es ist sehr [wahrscheinlich], dass wir gewinnen. | вероятно, wahr… | Очень вероятно, что мы выиграем.

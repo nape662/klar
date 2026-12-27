@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.pytest_cache/
+node_modules/
+web/dist/
+data/
+content/candidates/
+pipeline/goethe-b1/
+content/build/content.json

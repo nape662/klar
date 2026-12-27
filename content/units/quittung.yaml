@@ -1,0 +1,24 @@
+id: quittung
+head: die Quittung
+pos: noun
+ru: чек, квитанция (об оплате)
+forms_line: мн. ч. die Quittungen
+explain: |-
+  Подтверждает, что уже заплачено. Счёт, который ещё надо оплатить, — *die Rechnung*.
+examples: |
+  Brauchen Sie eine Quittung? | Вам нужен чек?
+  Ohne Quittung können Sie die Schuhe nicht umtauschen. | Без чека вы не сможете обменять туфли.
+pick: квитанция
+distractors: гарантия | инструкция | распродажа | скидка | сдача
+forms: Quittung Quittungen
+syn: Rechnung, Kassenbon, Bon, Kassenzettel, Beleg
+sentences: |
+  Kann ich bitte eine [Quittung] haben? | чек, Q… | Можно мне чек, пожалуйста?
+  Heben Sie die [Quittung] bitte gut auf. | чек, Q… | Сохраните, пожалуйста, чек.
+  Ich möchte die Jacke zurückgeben, aber ich finde die [Quittung] nicht. | чек, Q… | Я хочу вернуть куртку, но не могу найти чек.
+  Der Taxifahrer hat mir eine [Quittung] gegeben. | чек, Q… | Таксист дал мне чек.
+  Für die Steuer sammle ich alle [Quittungen]. | чеки, Q… | Для налоговой я собираю все чеки.
+  Auf der [Quittung] steht das Datum. | чек, Q… | На чеке указана дата.
+aux: |
+  Hier ist [a:die] Quittung für die Lampe. | Вот чек на лампу.
+image: Category:Receipts of Germany

@@ -1,0 +1,21 @@
+id: rechtzeitig
+head: rechtzeitig
+pos: adv
+ru: вовремя, заблаговременно
+explain: |-
+  С запасом, чтобы успеть. Точно в назначенную минуту — *pünktlich*.
+parts: 'recht (правильный) + die Zeit (время) + -ig'
+examples: |
+  Bitte weck mich rechtzeitig. Ich muss pünktlich sein. | Пожалуйста, разбуди меня вовремя. Мне нельзя опаздывать.
+  Der Arzt ist zum Glück rechtzeitig gekommen. | Врач, к счастью, пришёл вовремя.
+pick: вовремя
+distractors: одновременно | слишком поздно | быстро | в последнее время | на время
+forms: rechtzeitig rechtzeitige rechtzeitigen
+syn: pünktlich, früh, frühzeitig
+sentences: |
+  Bitte geben Sie mir [rechtzeitig] Bescheid. | вовремя, заранее, r… | Пожалуйста, сообщите мне заблаговременно.
+  Wir sind [rechtzeitig] losgefahren und hatten keinen Stress. | вовремя, r… | Мы выехали вовремя и доехали спокойно, без спешки.
+  Kaufen Sie die Tickets [rechtzeitig], sie sind schnell weg. | вовремя, заранее, r… | Покупайте билеты заранее, их быстро разбирают.
+  Zum Glück haben wir das Feuer [rechtzeitig] bemerkt. | вовремя, r… | К счастью, мы вовремя заметили огонь.
+  Er steht nie [rechtzeitig] auf und verpasst oft den Bus. | вовремя, r… | Он никогда не встаёт вовремя и часто опаздывает на автобус.
+  Bist du [rechtzeitig] zum Zug gekommen? | вовремя, r… | Ты успел на поезд?

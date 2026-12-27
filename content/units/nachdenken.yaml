@@ -1,0 +1,24 @@
+id: nachdenken
+head: über etwas nachdenken
+pos: verb
+ru: обдумывать что-либо, размышлять о чём-либо
+forms_line: denkt nach · dachte nach · hat nachgedacht
+gov: 'über + Akk.'
+explain: |-
+  Думать долго и всерьёз. Просто помнить о ком-то — *denken an*.
+examples: |
+  Ich weiß nicht, was ich machen soll. Ich muss nachdenken. | Не знаю, что мне делать. Надо подумать.
+  Denk gut nach! | Подумай хорошенько!
+pick: размышлять о чём-либо
+distractors: забывать о чём-либо | сообщать о чём-либо | мечтать о чём-либо | сожалеть о чём-либо | заботиться о чём-либо
+forms: nachdenken nachgedacht denke denkst denkt denken denk dachte dachten nach nachzudenken nachdenke
+syn: überlegen, überlegt, gedacht, grübeln
+sentences: |
+  Ich muss erst [p:über] Ihr Angebot [nachdenken]. | подумать | Мне нужно сначала подумать над вашим предложением.
+  Hast du über meine Frage [nachgedacht]? | подумал | Ты подумал над моим вопросом?
+  Er [denkt] lange [nach], bevor er antwortet. | думает, размышляет | Он долго думает, прежде чем ответить.
+  Beim Spazieren kann ich am besten [nachdenken]. | размышлять | Лучше всего мне думается на прогулке.
+  Sie hat sofort Ja gesagt, ohne [nachzudenken]. | раздумывая | Она сразу сказала «да», не раздумывая.
+  Wir haben lange [nachgedacht] und dann das Haus gekauft. | думали | Мы долго думали, а потом купили дом.
+aux: |
+  Denk mal [p:über] meinen Vorschlag nach! | Подумай-ка над моим предложением!

@@ -1,0 +1,20 @@
+id: heimlich
+head: heimlich
+pos: adj
+ru: тайный, тайком
+explain: |-
+  Чтобы никто не заметил. Секретный документ — *geheim*.
+examples: |
+  Gestern habe ich gehört, dass mein Sohn heimlich raucht. | Вчера я узнал, что мой сын тайком курит.
+  Sie haben heimlich geheiratet. | Они тайно поженились.
+pick: тайком
+distractors: вслух | по-домашнему | нехотя | наугад | всерьёз
+forms: adj heimlich heimlicher heimlichst
+syn: geheim, leise, still
+sentences: |
+  Mein Sohn hat [heimlich] die Schokolade gegessen. | тайком | Сын тайком съел шоколад.
+  Er raucht [heimlich] auf dem Balkon, aber seine Frau weiß es. | тайком | Он тайком курит на балконе, но жена знает.
+  Sie haben [heimlich] geheiratet und es keinem gesagt. | тайно | Они тайно поженились и никому не сказали.
+  Wir planen [heimlich] eine Party für Papa. | тайком | Мы тайком готовим вечеринку для папы.
+  Sie liest [heimlich] seine Nachrichten. | тайком | Она тайком читает его сообщения.
+  Meine [heimliche] Liebe war die Lehrerin. | тайный | Моей тайной любовью была учительница.

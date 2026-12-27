@@ -1,0 +1,24 @@
+id: gewoehnen
+head: sich an etwas gewöhnen
+pos: verb
+ru: привыкать к чему-либо
+forms_line: gewöhnt sich · gewöhnte sich · hat sich gewöhnt
+gov: 'an + Akk.'
+explain: |-
+  Уже привык — *ich bin daran gewöhnt*.
+parts: 'родня слова die Gewohnheit (привычка)'
+examples: |
+  Wir haben uns an das Leben hier gewöhnt. | Мы привыкли к здешней жизни.
+  Man gewöhnt sich an alles. | Ко всему привыкаешь.
+distractors: надеяться на что-либо | заботиться о чём-либо | интересоваться чем-либо | отказываться от чего-либо | вспоминать о чём-либо
+forms: gewöhnen gewöhne gewöhnst gewöhnt gewöhnte gewöhnten
+sentences: |
+  Ich muss mich erst an das Wetter hier [gewöhnen]. | привыкнуть | Мне сначала нужно привыкнуть к здешней погоде.
+  Hast du dich schon an die neue Wohnung [gewöhnt]? | привык | Ты уже привык к новой квартире?
+  An den Lärm von der Straße [gewöhnt] man sich schnell. | привыкаешь | К шуму с улицы быстро привыкаешь.
+  Unser Hund kann sich nicht [p:an] die Katze [gewöhnen]. | привыкнуть к | Наша собака не может привыкнуть к кошке.
+  Am Anfang war das Essen fremd, aber ich habe mich daran [gewöhnt]. | привык | Поначалу еда была непривычной, но я к ней привык.
+  Die Augen müssen sich erst an die Dunkelheit [gewöhnen]. | привыкнуть | Глаза сначала должны привыкнуть к темноте.
+aux: |
+  Ich habe mich schnell [p:an] die neue Arbeit gewöhnt. | Я быстро привык к новой работе.
+  Du musst [r:dich] an die neue Brille gewöhnen. | Тебе нужно привыкнуть к новым очкам. | возвратное местоимение

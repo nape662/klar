@@ -1,0 +1,25 @@
+id: freuen_ueber
+head: sich über etwas freuen
+pos: verb
+ru: радоваться чему-либо (уже случившемуся)
+forms_line: freut sich · freute sich · hat sich gefreut
+gov: 'über + Akk.'
+explain: |-
+  *Über* — то, что уже есть или случилось. *Auf* — то, что ещё будет.
+context: Danke! Ich freue mich sehr über dein Geschenk.
+examples: |
+  Ich habe mich über Ihr Geschenk sehr gefreut. | Я очень обрадовался вашему подарку.
+  Ich habe mich sehr über deinen Brief gefreut. | Я очень обрадовался твоему письму.
+pick: радоваться случившемуся
+distractors: с радостью ждать чего-либо | смеяться над чем-либо | жаловаться на что-либо | беспокоиться о чём-либо | удивляться чему-либо
+forms: freuen freue freust freut freute freuten gefreut
+sentences: |
+  Danke, ich habe mich sehr [p:über] dein Geschenk [gefreut]! | обрадовался | Спасибо, я очень обрадовался твоему подарку!
+  Mein Vater [freut] sich über jeden Anruf von mir. | радуется | Мой отец радуется каждому моему звонку.
+  Sie [freut] sich [p:über] die gute Note im Test. | радуется | Она радуется хорошей оценке за тест.
+  Wir haben uns über die schnelle Antwort [gefreut]. | обрадовались | Мы обрадовались быстрому ответу.
+  Warum [freust] du dich nicht über den neuen Job? | радуешься | Почему ты не радуешься новой работе?
+  Das Baby ist da! Alle [freuen] sich [p:über] die gute Nachricht. | радуются | Малыш родился! Все радуются хорошей новости.
+aux: |
+  Vielen Dank! Ich habe mich sehr [p:über] die Blumen gefreut. | Большое спасибо! Я очень обрадовалась цветам. | обрадовалась
+  Er hat [r:sich] über den Brief gefreut. | Он обрадовался письму. | возвратное местоимение

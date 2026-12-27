@@ -1,0 +1,23 @@
+id: schaden
+head: der Schaden
+pos: noun
+ru: ущерб, повреждение
+forms_line: мн. ч. die Schäden
+explain: |-
+  Глагол *schaden* — вредить: *Rauchen schadet der Gesundheit.*
+examples: |
+  Ich hatte einen Unfall mit dem Auto. Jetzt muss ich den Schaden der Versicherung melden. | Я попал в аварию. Теперь нужно сообщить об ущербе в страховую.
+  Die Versicherung zahlt den Schaden. | Страховка оплатит ущерб.
+pick: ущерб
+distractors: штраф | долг | обман | налог | риск
+forms: Schaden Schadens Schäden
+syn: Defekt, Kratzer
+sentences: |
+  Nach dem Unfall hat die Versicherung den [Schaden] bezahlt. | ущерб | После аварии страховка оплатила ущерб.
+  Zum Glück ist der [Schaden] am Auto nicht groß. | повреждение | К счастью, машина пострадала несильно.
+  Der Sturm hat große [Schäden] verursacht. | ущерб (мн. ч.) | Буря нанесла большой ущерб.
+  Wie hoch ist der [Schaden]? | ущерб | Каков размер ущерба?
+  Bitte melden Sie jeden [Schaden] sofort dem Vermieter. | повреждение | О любом повреждении сразу сообщайте хозяину квартиры.
+  Wer bezahlt mir jetzt den [Schaden]? | ущерб | Кто теперь возместит мне ущерб?
+aux: |
+  Haben Sie [a:den] Schaden schon gemeldet? | Вы уже сообщили об ущербе?

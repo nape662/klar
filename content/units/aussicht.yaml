@@ -1,0 +1,25 @@
+id: aussicht
+head: die Aussicht
+pos: noun
+ru: вид (из окна, с горы)
+forms_line: мн. ч. die Aussichten
+gov: 'auf + Akk.'
+explain: |-
+  Во множественном числе — перспективы и прогноз погоды: *die Aussichten für morgen*.
+parts: 'aus (из) + die Sicht (видимость)'
+examples: |
+  Von diesem Turm hat man eine tolle Aussicht. | С этой башни открывается потрясающий вид.
+  Ein Zimmer mit Aussicht aufs Meer, bitte. | Номер с видом на море, пожалуйста.
+pick: вид из окна
+distractors: свет в окне | цветы на окне | стук в окно | шум за окном | трещина в стекле
+forms: Aussicht Aussichten
+syn: Blick, Ausblick, Sicht
+sentences: |
+  Vom Turm hat man eine schöne [Aussicht] auf die Stadt. | вид, Au… | С башни открывается красивый вид на город.
+  Unser Hotelzimmer hatte eine tolle [Aussicht]. | вид, Au… | Из нашего номера был отличный вид.
+  Wir sind auf den Berg gestiegen und haben die [Aussicht] genossen. | вид, Au… | Мы поднялись на гору и наслаждались видом.
+  Wegen des Nebels gab es oben keine [Aussicht]. | вид, Au… | Из-за тумана наверху ничего не было видно.
+  Die Wohnung ist teuer, aber die [Aussicht] ist fantastisch. | вид, Au… | Квартира дорогая, зато вид фантастический.
+  Und hier die [Aussichten] für morgen: Sonne und 25 Grad. | прогноз (мн. ч.) | А вот прогноз на завтра: солнце и 25 градусов.
+aux: |
+  Ich möchte ein Zimmer mit Aussicht [p:auf] den See. | Я хочу номер с видом на озеро.

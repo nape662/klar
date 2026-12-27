@@ -1,0 +1,23 @@
+id: neugierig
+head: neugierig
+pos: adj
+ru: любопытный
+gov: 'auf + Akk.'
+explain: |-
+  *Ich bin neugierig auf…* — мне очень интересно, что там.
+parts: 'neu (новый) + die Gier (жадность)'
+examples: |
+  Die Nachbarn sind ziemlich neugierig. | Соседи довольно любопытные.
+  Ich bin neugierig auf dein neues Haus. | Мне очень интересно увидеть твой новый дом.
+distractors: новенький | жадный | нервный | осторожный | удивительный
+forms: adj neugierig neugieriger neugierigst
+syn: interessiert, gespannt
+sentences: |
+  Unsere Nachbarin ist sehr [neugierig], sie will immer alles wissen. | любопытный | Наша соседка очень любопытная, она вечно хочет всё знать.
+  Kleine Kinder sind [neugierig] und fragen viel. | любопытный | Маленькие дети любопытны и много спрашивают.
+  Sei nicht so [neugierig]! Das ist ein Geheimnis. | любопытный | Не будь таким любопытным! Это секрет.
+  Die Katze ist [neugierig] und schaut in jede Tasche. | любопытный | Кошка любопытная и заглядывает в каждую сумку.
+  Der Junge stellt viele Fragen, er ist ein [neugieriges] Kind. | любопытный | Мальчик задаёт много вопросов, он любопытный ребёнок.
+  Jetzt hast du mich [neugierig] gemacht. Erzähl weiter! | любопытный | Теперь ты разбудил моё любопытство. Рассказывай дальше!
+aux: |
+  Ich bin neugierig [p:auf] die neue Wohnung. | Мне очень интересно посмотреть новую квартиру.

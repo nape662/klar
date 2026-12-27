@@ -1,0 +1,24 @@
+id: bescheid
+head: jemandem Bescheid sagen
+pos: phrase
+ru: сообщить кому-либо, дать знать
+forms_line: sagt Bescheid · sagte Bescheid · hat Bescheid gesagt
+gov: 'jemandem (Dat.)'
+explain: |-
+  Без артикля. *Bescheid geben* — то же, но официальнее. Быть в курсе — *Bescheid wissen*.
+examples: |
+  Sag mir bitte Bescheid, wenn du da bist. | Дай мне знать, когда будешь на месте.
+  Kannst du mir bis morgen Bescheid geben? | Можешь дать мне знать до завтра?
+pick: сообщить кому-либо
+distractors: помочь кому-либо | поверить кому-либо | отказать кому-либо | позавидовать кому-либо | надоесть кому-либо
+forms: Bescheid sagen sag sage sagst sagt sagte gesagt geben gib gebe gibst gibt gab gegeben
+syn: Info
+sentences: |
+  [Sag/Sage/Gib] mir bitte [Bescheid], wenn du zu Hause bist. | дай знать | Дай мне знать, когда будешь дома.
+  Können Sie mir bis Freitag [Bescheid] [geben/sagen]? | сообщить, дать знать | Можете дать мне знать до пятницы?
+  Wenn du Hilfe brauchst, [sag/sage/gib] einfach [Bescheid]! | дай знать | Если понадобится помощь, просто скажи!
+  Hast du dem Chef schon [Bescheid] [gesagt/gegeben], dass du krank bist? | сообщил | Ты уже сообщил начальнику, что болен?
+  Niemand hat mir [Bescheid] [gesagt/gegeben], dass der Kurs ausfällt. | сообщил | Никто не предупредил меня, что занятия не будет.
+  Ich weiß es noch nicht, aber ich [sage/gebe] dir morgen [Bescheid]. | сообщу | Пока не знаю, но завтра дам тебе знать.
+aux: |
+  Sag [r:mir] bitte Bescheid, wenn du fertig bist. | Дай мне знать, когда закончишь. | мне

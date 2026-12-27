@@ -1,0 +1,22 @@
+id: missverstaendnis
+head: das Missverständnis
+pos: noun
+ru: недоразумение
+forms_line: мн. ч. die Missverständnisse
+explain: |-
+  Понять неправильно — *missverstehen* или *falsch verstehen*.
+parts: 'miss- (плохо, неверно) + verstehen (понимать)'
+examples: |
+  Das ist ein Missverständnis. Das habe ich nicht gesagt. | Это недоразумение. Я этого не говорил.
+  So entstehen Missverständnisse. | Вот так и возникают недоразумения.
+pick: недоразумение
+distractors: преступление | разочарование | совпадение | исключение | согласие
+forms: Missverständnis Missverständnisse Missverständnissen Missverständnisses
+syn: Fehler, Irrtum
+sentences: |
+  Rufen Sie ihn an und klären Sie das [Missverständnis]! | недоразумение | Позвоните ему и проясните это недоразумение!
+  Wir haben über das [Missverständnis] gelacht. | недоразумение | Мы посмеялись над этим недоразумением.
+  Durch ein [Missverständnis] kamen wir am falschen Tag. | недоразумение | По недоразумению мы пришли не в тот день.
+  Schreib es lieber auf, dann gibt es keine [Missverständnisse]. | недоразумения | Лучше запиши, тогда не будет недоразумений.
+  Der ganze Streit war nur ein [Missverständnis]. | недоразумение | Вся ссора была простым недоразумением.
+  Am Telefon kommt es leicht zu [Missverständnissen]. | недоразумения | По телефону легко возникают недоразумения.

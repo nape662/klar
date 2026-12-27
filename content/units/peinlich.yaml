@@ -1,0 +1,23 @@
+id: peinlich
+head: peinlich
+pos: adj
+ru: неловкий, стыдный
+gov: '+ Dat.: das ist mir peinlich'
+explain: |-
+  Когда хочется провалиться сквозь землю.
+examples: |
+  Ich habe seinen Namen vergessen. Das war mir so peinlich! | Я забыл, как его зовут. Мне было так неловко!
+  Das war eine peinliche Situation. | Это была неловкая ситуация.
+pick: неловкий
+distractors: болезненный | скучный | обидный | опасный | неуклюжий
+forms: adj peinlich peinlicher peinlichst
+syn: unangenehm
+sentences: |
+  Ich habe den Geburtstag meiner Frau vergessen. Das ist mir so [peinlich]! | стыдно, неловко, p… | Я забыл про день рождения жены. Мне так стыдно!
+  Mein Handy hat im Kino laut geklingelt, das war [peinlich]. | неловко, p… | Мой телефон громко зазвонил в кино, было неловко.
+  Tanzen vor allen Leuten? Nein, das ist mir zu [peinlich]. | неловко, p… | Танцевать при всех? Нет, мне неловко.
+  Wie [peinlich]! Ich habe zwei verschiedene Schuhe an. | стыдно, неловко, p… | Какой стыд! На мне разные ботинки.
+  Es war eine [peinliche] Situation: Keiner konnte die Rechnung bezahlen. | неловкий, p… | Ситуация была неловкая: никто не мог оплатить счёт.
+  Der Fehler war dem Kellner sehr [peinlich]. | неловко, p… | Официанту было очень неловко за ошибку.
+aux: |
+  Ich bin zu spät gekommen. Das ist [r:mir] sehr peinlich. | Я опоздал. Мне очень неловко. | мне

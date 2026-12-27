@@ -1,0 +1,24 @@
+id: vorstellen_namen
+head: sich vorstellen
+pos: verb
+ru: представляться
+forms_line: stellt sich vor · stellte sich vor · hat sich vorgestellt
+gov: 'sich (Akk.): ich stelle mich vor'
+explain: |-
+  Представить другого: *Ich möchte dir meine Frau vorstellen.*
+parts: 'vor (перед) + stellen (ставить): поставить себя перед кем-то'
+examples: |
+  Ich möchte mich vorstellen: Mein Name ist Schuster. | Разрешите представиться: моя фамилия Шустер.
+  Er stellt sich den neuen Kollegen vor. | Он представляется новым коллегам.
+context: Guten Tag, ich möchte mich vorstellen. Mein Name ist Weber.
+distractors: прощаться | притворяться | предупреждать | представлять себе | здороваться
+forms: vorstellen vorgestellt stell stelle stellst stellt stellen stellte stellten vorzustellen
+sentences: |
+  Darf ich mich kurz [vorstellen]? Ich heiße Thomas. | представиться | Разрешите коротко представиться? Меня зовут Томас.
+  Guten Tag, ich [stelle] mich kurz [vor]: Ich bin Ihr neuer Nachbar. | представлюсь | Здравствуйте, коротко представлюсь: я ваш новый сосед.
+  Am ersten Tag haben sich alle Schüler [vorgestellt]. | представились | В первый день все ученики представились.
+  Der neue Chef [stellt] sich heute dem Team [vor]. | представляется | Новый начальник сегодня представляется команде.
+  Entschuldigung, ich habe vergessen, mich [vorzustellen]. | представиться | Простите, я забыл представиться.
+  Bitte [stellen] Sie sich mit Namen und Beruf [vor]. | представьтесь | Пожалуйста, представьтесь: имя и профессия.
+aux: |
+  Ich möchte [r:mich] kurz vorstellen: Ich heiße Paul. | Я хотел бы коротко представиться: меня зовут Пауль. | возвратное местоимение

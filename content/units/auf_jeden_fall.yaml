@@ -1,0 +1,21 @@
+id: auf_jeden_fall
+head: auf jeden Fall
+pos: phrase
+ru: обязательно, в любом случае
+explain: |-
+  Наоборот — *auf keinen Fall*, ни в коем случае.
+parts: 'der Fall — случай'
+examples: |
+  Rufen Sie auf jeden Fall vorher noch einmal an. | Обязательно позвоните перед этим ещё раз.
+  „Kommst du mit?“ – „Auf jeden Fall!“ | — Пойдёшь с нами? — Обязательно!
+pick: обязательно
+distractors: ни в коем случае | в крайнем случае | может быть | по случаю | как придётся
+forms: auf jeden Fall Fälle keinen
+syn: bestimmt, sicher, unbedingt, natürlich
+sentences: |
+  Den Film musst du [p:auf] jeden [Fall] sehen! | в любом случае, обязательно | Этот фильм обязательно посмотри!
+  Wir kommen auf [jeden] [Fall], auch wenn es regnet. | в любом случае, обязательно | Мы придём в любом случае, даже если будет дождь.
+  „Hilfst du mir morgen?“ – „Ja, [p:auf] [jeden] [Fall]!“ | обязательно | — Поможешь мне завтра? — Да, обязательно!
+  Ruf mich auf jeden [Fall] an, wenn du ankommst. | в любом случае, обязательно | Обязательно позвони мне, когда приедешь.
+  Nimm auf [jeden] [Fall] eine Jacke mit! | в любом случае, обязательно | Обязательно возьми с собой куртку!
+  Hier darfst du auf keinen [Fall] rauchen. | ни в коем случае | Здесь ни в коем случае нельзя курить.

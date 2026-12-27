@@ -1,0 +1,24 @@
+id: gewitter
+head: das Gewitter
+pos: noun
+ru: гроза
+forms_line: мн. ч. die Gewitter
+explain: |-
+  Гром — *der Donner*, молния — *der Blitz*.
+parts: 'Ge- + Witter, родня слова Wetter'
+examples: |
+  Es wird gleich ein Gewitter geben. | Сейчас будет гроза.
+  Unser Hund hat Angst vor Gewittern. | Наша собака боится грозы.
+distractors: погода | ветер | ливень | мороз | град
+forms: Gewitter Gewitters Gewittern
+syn: Unwetter, Sturm
+sentences: |
+  Mach bitte die Fenster zu, gleich kommt ein [Gewitter]. | гроза | Закрой, пожалуйста, окна, сейчас будет гроза.
+  Bei einem [Gewitter] soll man nicht unter einem Baum stehen. | гроза | Во время грозы нельзя стоять под деревом.
+  Nach dem [Gewitter] war die Luft wieder frisch. | гроза | После грозы воздух снова стал свежим.
+  Hast du das [Gewitter] heute Nacht gehört? Es war sehr laut! | гроза | Ты слышал грозу сегодня ночью? Было очень громко!
+  Wegen des [Gewitters] konnten wir nicht schwimmen gehen. | гроза | Из-за грозы мы не смогли пойти купаться.
+  Im Sommer gibt es hier viele [Gewitter]. | гроза | Летом здесь часто бывают грозы.
+aux: |
+  [a:Das] Gewitter hat die ganze Nacht gedauert. | Гроза продолжалась всю ночь.
+image: Category:Quality images of lightning

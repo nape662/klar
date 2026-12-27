@@ -1,0 +1,22 @@
+id: erfahrung
+head: die Erfahrung
+pos: noun
+ru: опыт
+forms_line: мн. ч. die Erfahrungen
+gov: 'mit + Dat.'
+explain: |-
+  *Gute Erfahrungen machen* — остаться довольным. Научный опыт — *der Versuch*.
+examples: |
+  Ich habe zehn Jahre Erfahrung in diesem Beruf. | У меня десять лет опыта в этой профессии.
+  Ich habe mit dieser Firma gute Erfahrungen gemacht. | У меня хороший опыт с этой фирмой.
+distractors: эксперимент | знание | образование | поездка | успех
+forms: Erfahrung Erfahrungen
+sentences: |
+  Für diese Arbeit braucht man viel [Erfahrung]. | опыт | Для этой работы нужен большой опыт.
+  Haben Sie schon [Erfahrung] als Fahrer? | опыт | У вас уже есть опыт работы водителем?
+  Die Ärztin hat dreißig Jahre [Erfahrung]. | опыт | У этого врача тридцать лет опыта.
+  Er ist noch jung und hat wenig [Erfahrung]. | опыт | Он ещё молод, и опыта у него мало.
+  Das weiß ich aus eigener [Erfahrung]. | опыт | Это я знаю по собственному опыту.
+  Wir haben mit diesem Hotel gute [Erfahrungen] gemacht. | опыт (мн. ч.) | У нас хорошие впечатления от этого отеля.
+aux: |
+  Hast du Erfahrung [p:mit] Computern? | У тебя есть опыт работы с компьютерами?

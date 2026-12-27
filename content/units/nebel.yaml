@@ -1,0 +1,24 @@
+id: nebel
+head: der Nebel
+pos: noun
+ru: туман
+forms_line: мн. ч. die Nebel (редко)
+explain: |-
+  Густой туман — *dichter Nebel*. Туманно — *neblig*.
+mnemonic: Дальний родственник слова «небо».
+examples: |
+  Fahren Sie bei Nebel besonders vorsichtig! | В туман водите особенно осторожно!
+  Fahr langsam, bei Nebel sieht man nichts! | Езжай медленно, в тумане ничего не видно!
+distractors: облако | дождь | иней | дым | сумерки
+forms: Nebel Nebels Nebeln
+syn: Dunst
+sentences: |
+  Wegen des dichten [Nebels] konnte ich kaum etwas sehen. | туман | Из-за густого тумана я почти ничего не видел.
+  Im Herbst gibt es hier morgens oft [Nebel]. | туман | Осенью здесь по утрам часто бывает туман.
+  Der [Nebel] war so dicht, dass wir die Brücke nicht sehen konnten. | туман | Туман был таким густым, что мы не видели моста.
+  Bei [Nebel] muss man das Licht am Auto einschalten. | туман | В тумане нужно включать фары.
+  Unser Flug hatte wegen [Nebel] zwei Stunden Verspätung. | туман | Наш рейс задержался на два часа из-за тумана.
+  Gegen Mittag kam die Sonne und der [Nebel] war weg. | туман | К полудню вышло солнце, и тумана как не бывало.
+aux: |
+  Siehst du [a:den] Nebel über dem See? | Видишь туман над озером?
+image: fog road morning

@@ -1,0 +1,20 @@
+id: gemuetlich
+head: gemütlich
+pos: adj
+ru: уютный
+explain: |-
+  Не только про комнату, но и про вечер или темп: без спешки.
+examples: |
+  Es ist sehr gemütlich bei dir. | У тебя очень уютно.
+  Wir haben gemütlich gefrühstückt. | Мы не спеша позавтракали.
+pick: уютный
+distractors: просторный | пустой | шумный | роскошный | грустный
+forms: adj gemütlich gemütlicher gemütlichst
+syn: bequem, angenehm, schön, nett
+sentences: |
+  Mit Kerzen ist das Zimmer viel [gemütlicher]. | уютнее | Со свечами в комнате гораздо уютнее.
+  Das kleine Café an der Ecke ist sehr [gemütlich]. | уютный | Маленькое кафе на углу очень уютное.
+  Wir machen uns heute einen [gemütlichen] Abend zu Hause. | уютный | Сегодня устроим себе уютный вечер дома.
+  Am Sonntag frühstücken wir lange und [gemütlich]. | не спеша, ge… | По воскресеньям мы завтракаем долго и не спеша.
+  Draußen stürmt es, aber hier drin ist es [gemütlich]. | уютный | На улице буря, а здесь, внутри, уютно.
+  Eine [gemütliche] Küche ist mir wichtiger als eine große. | уютный | Уютная кухня для меня важнее большой.

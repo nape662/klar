@@ -1,0 +1,23 @@
+id: frist
+head: die Frist
+pos: noun
+ru: срок (до которого надо успеть)
+forms_line: мн. ч. die Fristen
+explain: |-
+  Опоздать к сроку — *die Frist verpassen*.
+examples: |
+  Die Frist für die Anmeldung zum Deutschkurs ist abgelaufen. | Срок записи на курс немецкого истёк.
+  Halten Sie bitte die Frist ein! | Соблюдайте, пожалуйста, срок!
+pick: срок
+distractors: штраф | запись | праздник | перерыв | отпуск
+forms: Frist Fristen
+syn: Deadline, Termin, Zeit
+sentences: |
+  Die [Frist] für die Anmeldung endet am Freitag. | срок | Срок подачи заявок истекает в пятницу.
+  Wir müssen uns beeilen, die [Frist] läuft morgen ab. | срок | Надо спешить, срок истекает завтра.
+  Leider haben Sie die [Frist] verpasst. | срок | К сожалению, вы пропустили срок.
+  Für die Steuererklärung gibt es eine feste [Frist]. | срок | Для налоговой декларации есть твёрдый срок.
+  Können Sie mir die [Frist] um eine Woche verlängern? | срок | Вы можете продлить мне срок на неделю?
+  Beim Amt sind [Fristen] sehr wichtig. | сроки | В ведомствах сроки очень важны.
+aux: |
+  Ich habe [a:die] Frist vergessen. | Я забыл про срок.

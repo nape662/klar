@@ -1,0 +1,21 @@
+id: bemerken
+head: etwas bemerken
+pos: verb
+ru: замечать что-либо
+forms_line: bemerkt · bemerkte · hat bemerkt
+explain: |-
+  Увидеть или услышать. *Sich etwas merken* — запомнить.
+examples: |
+  Ich habe nicht bemerkt, dass das Fenster offen ist. | Я не заметил, что окно открыто.
+  Niemand hat mich bemerkt. | Никто меня не заметил.
+pick: замечать что-либо
+distractors: забывать что-либо | скрывать что-либо | запоминать что-либо | записывать что-либо | терять что-либо
+forms: bemerken bemerke bemerkst bemerkt bemerkte bemerkten
+syn: merken, gemerkt, sehen, gesehen, entdecken, entdeckt, auffallen, aufgefallen
+sentences: |
+  Erst zu Hause habe ich [bemerkt], dass mein Schlüssel weg ist. | заметил, be… | Только дома я заметил, что ключа нет.
+  Er ging so leise, dass ihn niemand [bemerkte]. | заметил, be… | Он шёл так тихо, что его никто не заметил.
+  Haben Sie den Fehler in der Rechnung [bemerkt]? | заметили, be… | Вы заметили ошибку в счёте?
+  Sie [bemerkt] sofort, wenn etwas nicht stimmt. | замечает, be… | Она сразу замечает, если что-то не так.
+  Der Dieb kam ins Haus, ohne dass wir ihn [bemerkt] haben. | заметили, be… | Вор проник в дом так, что мы его не заметили.
+  Wenn Sie einen Schaden [bemerken], rufen Sie uns bitte an. | заметите, be… | Если заметите повреждение, позвоните нам, пожалуйста.

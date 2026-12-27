@@ -1,0 +1,22 @@
+id: sobald
+head: sobald
+pos: adv
+ru: как только
+gov: 'глагол в конец: sobald ich da bin'
+explain: |-
+  После *sobald* глагол в конце. *So bald wie möglich* — как можно скорее, тут уже раздельно.
+parts: 'so (так) + bald (скоро)'
+examples: |
+  Sobald ich den Termin weiß, gebe ich Ihnen Bescheid. | Как только узнаю дату, я вам сообщу.
+  Sobald es dunkel wird, gehen die Lampen an. | Как только темнеет, зажигаются фонари.
+pick: как только
+distractors: прежде чем | до тех пор | с тех пор как | потому что | как будто
+forms: sobald
+syn: wenn, als, sowie
+sentences: |
+  Ich sage dir Bescheid, [sobald] ich etwas weiß. | как только, so… | Я дам тебе знать, как только что-нибудь узнаю.
+  [Sobald] der Regen aufhört, gehen wir los. | как только, so… | Как только дождь кончится, мы выходим.
+  Ruf mich an, [sobald] du angekommen bist! | как только, so… | Позвони мне, как только доедешь!
+  [Sobald] ich Geld habe, kaufe ich ein neues Rad. | как только, so… | Как только появятся деньги, куплю новый велосипед.
+  Wir essen, [sobald] alle da sind. | как только, so… | Сядем за стол, как только все соберутся.
+  Der Hund freut sich, [sobald] er die Leine sieht. | как только, so… | Пёс радуется, как только видит поводок.

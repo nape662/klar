@@ -1,0 +1,22 @@
+id: ablehnen
+head: etwas ablehnen
+pos: verb
+ru: отклонять что-либо, отказываться от чего-либо
+forms_line: lehnt ab · lehnte ab · hat abgelehnt
+explain: |-
+  Наоборот — *annehmen*, принимать.
+parts: 'ab (прочь) + lehnen (прислонять)'
+examples: |
+  Er hat mein Angebot, ihm zu helfen, abgelehnt. | Он отказался от моего предложения помочь.
+  Ich lehne das ab. | Я против.
+pick: отклонять что-либо
+distractors: принимать что-либо | обсуждать что-либо | подписывать что-либо | одобрять что-либо | изучать что-либо
+forms: ablehnen abgelehnt lehne lehnst lehnt lehnen lehnte lehnten ab abzulehnen ablehne ablehnt
+syn: absagen, abgesagt, verweigern, zurückweisen
+sentences: |
+  Mein Antrag wurde leider [abgelehnt]. | отклонено | Моё заявление, к сожалению, отклонили.
+  Er hat die neue Stelle [abgelehnt], weil sie zu weit weg ist. | отказался от | Он отказался от новой работы, потому что она слишком далеко.
+  So ein gutes Angebot kann man nicht [ablehnen]. | отклонить | От такого хорошего предложения нельзя отказаться.
+  Der Chef [lehnt] jede Änderung [ab]. | отклоняет | Начальник отвергает любые перемены.
+  Warum [lehnen] Sie meinen Vorschlag [ab]? | отклоняете | Почему вы отклоняете моё предложение?
+  Es ist unhöflich, eine Einladung ohne Grund [abzulehnen]. | отклонить | Невежливо отказываться от приглашения без причины.

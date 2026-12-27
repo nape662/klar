@@ -1,0 +1,24 @@
+id: erkundigen
+head: sich nach etwas erkundigen
+pos: verb
+ru: справляться о чём-либо, наводить справки
+forms_line: erkundigt sich · erkundigte sich · hat sich erkundigt
+gov: 'bei + Dat. (у кого) nach + Dat. (о чём)'
+explain: |-
+  Официальнее, чем *fragen*.
+examples: |
+  Hast du dich schon nach einem Zug erkundigt? | Ты уже узнал насчёт поезда?
+  Erkundigen Sie sich bitte beim Amt. | Узнайте, пожалуйста, в ведомстве.
+pick: справляться о чём-либо
+distractors: умалчивать о чём-либо | мечтать о чём-либо | забывать о чём-либо | рассказывать о чём-либо | жалеть о чём-либо
+forms: erkundigen erkundige erkundigst erkundigt erkundigte erkundigten
+syn: fragen, gefragt, informieren, informiert
+sentences: |
+  Ich möchte mich nach dem Zug nach Bremen [erkundigen]. | справиться, узнать, erk… | Я хочу узнать насчёт поезда на Бремен.
+  Hast du dich schon nach dem Preis [erkundigt]? | справился, узнал, erk… | Ты уже узнал, какая цена?
+  Bitte [erkundigen] Sie sich direkt bei der Behörde. | узнайте, erk… | Пожалуйста, узнайте прямо в ведомстве.
+  Sie [erkundigt] sich jeden Tag [p:nach] meiner Gesundheit. | справляется | Она каждый день справляется о моём здоровье.
+  Ich habe mich überall [erkundigt], aber niemand wusste etwas. | наводил справки, erk… | Я везде узнавал, но никто ничего не знал.
+  Vor der Reise sollte man sich nach dem Wetter [erkundigen]. | навести справки, erk… | Перед поездкой стоит узнать о погоде.
+aux: |
+  Er hat sich [p:nach] dem Weg erkundigt. | Он спросил дорогу.

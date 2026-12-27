@@ -1,0 +1,25 @@
+id: bedanken
+head: sich für etwas bedanken
+pos: verb
+ru: благодарить за что-либо
+forms_line: bedankt sich · bedankte sich · hat sich bedankt
+gov: 'bei + Dat. (кого) für + Akk. (за что)'
+explain: |-
+  *Danken* — без *sich* и с Dativ: *Ich danke dir.*
+examples: |
+  Ich möchte mich noch einmal sehr herzlich für Ihre Hilfe bedanken. | Я хотел бы ещё раз сердечно поблагодарить вас за помощь.
+  Hast du dich für das Geschenk bedankt? | Ты поблагодарил за подарок?
+pick: благодарить за что-либо
+distractors: извиняться за что-либо | ругать за что-либо | наказывать за что-либо | голосовать за что-либо | платить за что-либо
+forms: bedanken bedanke bedankst bedankt bedankte bedankten
+syn: danken, gedankt
+sentences: |
+  Ich möchte mich herzlich für Ihre Hilfe [bedanken]. | поблагодарить | Я хочу сердечно поблагодарить вас за помощь.
+  Hast du dich bei Oma schon [bedankt]? | поблагодарил | Ты уже сказал бабушке спасибо?
+  Er [bedankt] sich [p:für] die Einladung. | благодарит | Он благодарит за приглашение.
+  Wir [bedanken] uns [p:bei] allen Gästen! | благодарим | Мы благодарим всех гостей!
+  Sie ist gegangen, ohne sich zu [bedanken]. | поблагодарить | Она ушла, даже не поблагодарив.
+  Ich [bedanke] mich für das nette Gespräch. | благодарю | Благодарю за приятную беседу.
+aux: |
+  Ich bedanke mich [p:für] die Blumen. | Благодарю за цветы.
+  Bedank dich bitte [p:bei] deinem Bruder! | Поблагодари, пожалуйста, брата!

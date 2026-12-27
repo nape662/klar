@@ -1,0 +1,22 @@
+id: umleitung
+head: die Umleitung
+pos: noun
+ru: объезд (по знакам)
+forms_line: мн. ч. die Umleitungen
+explain: |-
+  Жёлтый знак со словом *Umleitung* ведёт в объезд, пока дорога закрыта.
+parts: 'um (вокруг) + leiten (вести)'
+examples: |
+  Es gibt wegen des Unfalls eine Umleitung. | Из-за аварии организован объезд.
+  Folgen Sie der Umleitung! | Следуйте по объезду!
+pick: объезд
+distractors: обгон | съезд | тупик | мост | переход
+forms: Umleitung Umleitungen
+syn: Umweg
+sentences: |
+  Die Straße ist gesperrt, bitte folgen Sie der [Umleitung]. | объезд, Uml… | Улица перекрыта, следуйте, пожалуйста, по объезду.
+  Wegen der Baustelle gibt es hier eine [Umleitung]. | объезд, Uml… | Из-за стройки здесь объезд.
+  Die [Umleitung] führt durch drei kleine Dörfer. | объезд, Uml… | Объезд идёт через три деревушки.
+  Durch die [Umleitung] kam der Bus zwanzig Minuten später. | объезд, Uml… | Из-за объезда автобус пришёл на двадцать минут позже.
+  Ich habe das Schild mit der [Umleitung] nicht gesehen. | объезд, Uml… | Я не заметил знак объезда.
+  Im Sommer gibt es überall Baustellen und [Umleitungen]. | объезды, Uml… | Летом повсюду стройки и объезды.

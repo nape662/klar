@@ -1,0 +1,22 @@
+id: versprechen
+head: jemandem etwas versprechen
+pos: verb
+ru: обещать кому-либо что-либо
+forms_line: verspricht · versprach · hat versprochen
+gov: 'jemandem (Dat.) etwas (Akk.)'
+explain: |-
+  *Versprochen!* — обещаю! А *ich habe mich versprochen* — я оговорился.
+examples: |
+  Meine Mutter hat mir versprochen, mich abzuholen. | Мама обещала меня забрать.
+  Das hast du mir versprochen! | Ты мне это обещал!
+distractors: объяснять кому-либо что-либо | прощать кому-либо что-либо | разрешать кому-либо что-либо | желать кому-либо чего-либо | возражать кому-либо
+forms: versprechen verspreche versprichst verspricht versprecht versprach versprachen versprochen versprich
+sentences: |
+  Ich [verspreche] dir, dass ich pünktlich bin. | обещаю | Я обещаю тебе, что буду вовремя.
+  Papa hat uns ein Eis [versprochen]. | обещал | Папа пообещал нам мороженое.
+  Du musst mir [versprechen], dass du vorsichtig fährst. | обещать | Ты должен пообещать мне, что поедешь осторожно.
+  Er [verspricht] viel, aber er macht wenig. | обещает | Он много обещает, но мало делает.
+  Ich kann dir nichts [versprechen], aber ich versuche es. | обещать | Не могу ничего тебе обещать, но попробую.
+  Sie haben mir doch [versprochen], dass das Auto heute fertig ist! | обещали | Вы же обещали мне, что машина будет готова сегодня!
+aux: |
+  Ich habe [r:ihm] versprochen, dass ich komme. | Я пообещал ему, что приду. | ему

@@ -1,0 +1,21 @@
+id: behaupten
+head: etwas behaupten
+pos: verb
+ru: утверждать что-либо
+forms_line: behauptet · behauptete · hat behauptet
+explain: |-
+  Часто с сомнением: говорит, но правда ли это?
+examples: |
+  Er behauptet, unsere Meinung sei nicht wichtig. | Он утверждает, что наше мнение не важно.
+  Das habe ich nie behauptet! | Я этого никогда не утверждал!
+pick: утверждать что-либо
+distractors: отрицать что-либо | скрывать что-либо | спрашивать о чём-либо | доказывать что-либо | обещать что-либо
+forms: behaupten behaupte behauptest behauptet behauptete behaupteten
+syn: sagen, sagt, gesagt, meinen, meint, gemeint
+sentences: |
+  Er [behauptet], dass er mich nicht kennt. | утверждает | Он утверждает, что не знает меня.
+  Wie kannst du so etwas [behaupten]? | утверждать | Как ты можешь такое утверждать?
+  Der Nachbar hat [behauptet], wir wären zu laut. | утверждал | Сосед утверждал, что мы слишком шумим.
+  Viele Leute [behaupten], dass Deutsch schwer ist. | утверждают | Многие утверждают, что немецкий трудный.
+  Sie [behauptet], sie hätte den Brief nie bekommen. | утверждает | Она утверждает, что письма не получала.
+  Ich [behaupte] nicht, dass es leicht ist. | утверждаю | Я не утверждаю, что это легко.

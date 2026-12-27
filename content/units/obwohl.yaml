@@ -1,0 +1,21 @@
+id: obwohl
+head: obwohl
+pos: adv
+ru: хотя
+gov: 'глагол в конец: obwohl es regnet'
+explain: |-
+  После *obwohl* глагол уходит в конец. Обратная сторона — *trotzdem*: *Es regnet, trotzdem gehe ich raus.*
+examples: |
+  Obwohl meine Kollegin krank ist, geht sie arbeiten. | Хотя моя коллега больна, она ходит на работу.
+  Obwohl ich müde bin, kann ich nicht schlafen. | Хотя я устал, я не могу уснуть.
+pick: хотя
+distractors: потому что | чтобы | пока | если | поэтому
+forms: obwohl
+syn: obgleich, trotzdem, wenn, auch wenn
+sentences: |
+  Er arbeitet, [obwohl] er krank ist. | хотя | Он работает, хотя болен.
+  [Obwohl] die Sonne scheint, ist es kalt. | хотя | Хотя светит солнце, холодно.
+  Sie hat den Mantel gekauft, [obwohl] er sehr teuer war. | хотя | Она купила пальто, хотя оно было очень дорогое.
+  Ich habe den Zug verpasst, [obwohl] ich gerannt bin. | хотя | Я опоздал на поезд, хотя бежал.
+  [Obwohl] wir Nachbarn sind, sehen wir uns selten. | хотя | Хотя мы соседи, видимся мы редко.
+  Er sagt nichts, [obwohl] er die Antwort kennt. | хотя | Он молчит, хотя знает ответ.

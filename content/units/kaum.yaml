@@ -1,0 +1,20 @@
+id: kaum
+head: kaum
+pos: adv
+ru: едва, почти не
+explain: |-
+  Отрицание уже внутри, *nicht* не нужно: *Ich habe kaum geschlafen.*
+examples: |
+  Es hat letzte Woche kaum geregnet. | На прошлой неделе дождя почти не было.
+  Es gibt kaum noch Karten. | Билетов почти не осталось.
+pick: почти не
+distractors: почти всегда | часто | слишком | вовсю | как раз
+forms: kaum
+syn: fast, wenig, selten, nicht
+sentences: |
+  Sprich lauter, ich kann dich [kaum] verstehen. | едва, почти не | Говори громче, я тебя еле понимаю.
+  Ich bin müde, ich habe [kaum] geschlafen. | почти не | Я устал, я почти не спал.
+  Im August ist [kaum] jemand im Büro. | почти не, едва | В августе в офисе почти никого нет.
+  Der Koffer ist so schwer, dass ich ihn [kaum] tragen kann. | едва | Чемодан такой тяжёлый, что я его еле несу.
+  Seit dem Umzug sehen wir uns [kaum] noch. | почти не | После переезда мы почти не видимся.
+  Das ist ja [kaum] zu glauben! | едва, с трудом | В это просто трудно поверить!

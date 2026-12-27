@@ -1,0 +1,20 @@
+id: ungefaehr
+head: ungefähr
+pos: adv
+ru: примерно, приблизительно
+explain: |-
+  Так же часто говорят *etwa* и *circa*.
+examples: |
+  Wie weit ist es bis zum Bahnhof? – Nicht weit, ungefähr zehn Minuten zu Fuß. | Далеко ли до вокзала? — Недалеко, примерно десять минут пешком.
+  Ich weiß ungefähr, wo das ist. | Я примерно знаю, где это.
+pick: примерно
+distractors: ровно | как минимум | безопасно | обычно | почти никогда
+forms: ungefähr ungefähre ungefähren
+syn: etwa, circa, ca, rund, zirka
+sentences: |
+  Der Weg zum Bahnhof dauert [ungefähr] zehn Minuten. | примерно, u… | Дорога до вокзала занимает примерно десять минут.
+  Wie viel kostet das [ungefähr]? | примерно, u… | Сколько это примерно стоит?
+  In unserem Dorf wohnen [ungefähr] tausend Menschen. | примерно, u… | В нашей деревне живёт примерно тысяча человек.
+  Er ist [ungefähr] so groß wie ich. | примерно, u… | Он примерно такого же роста, как я.
+  Wann [ungefähr] kommst du nach Hause? | примерно, u… | Когда примерно ты придёшь домой?
+  Wir brauchen [ungefähr] ein Kilo Kartoffeln. | примерно, u… | Нам нужен примерно килограмм картошки.

@@ -1,0 +1,24 @@
+id: stoeren
+head: jemanden stören
+pos: verb
+ru: мешать кому-либо
+forms_line: stört · störte · hat gestört
+gov: 'jemanden (Akk.)'
+explain: |-
+  По-немецки кого, а не кому: *Du störst mich.*
+examples: |
+  Du kannst das Radio anlassen. Das stört mich nicht. | Можешь не выключать радио. Мне оно не мешает.
+  Bitte nicht stören! | Просьба не беспокоить!
+pick: мешать кому-либо
+distractors: помогать кому-либо | угождать кому-либо | подчиняться кому-либо | верить кому-либо | подражать кому-либо
+forms: stören störe störst stört störte störten gestört
+syn: ärgern, unterbrechen, nerven, nervt
+sentences: |
+  Entschuldigung, darf ich kurz [stören]? | помешать, побеспокоить | Извините, можно вас на минутку побеспокоить?
+  Der Lärm [stört] mich beim Schlafen. | мешает, s… | Шум мешает мне спать.
+  [Stört] es Sie, wenn ich das Fenster öffne? | мешает (вежливый вопрос) | Вы не против, если я открою окно?
+  Papa arbeitet, wir wollen ihn nicht [stören]. | мешать | Папа работает, не будем ему мешать.
+  Das Telefon hat uns beim Essen [gestört]. | помешал | Телефонный звонок помешал нам за едой.
+  Bleiben Sie ruhig sitzen, Sie [stören] nicht! | мешаете | Сидите-сидите, вы не мешаете!
+aux: |
+  Störe ich [r:dich] gerade? | Я тебе сейчас не мешаю? | тебя / тебе

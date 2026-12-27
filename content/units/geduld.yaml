@@ -1,0 +1,22 @@
+id: geduld
+head: die Geduld
+pos: noun
+ru: терпение
+forms_line: только ед. ч.
+gov: 'mit + Dat.'
+explain: |-
+  Терпеливый — *geduldig*. Потерять терпение — *die Geduld verlieren*.
+examples: |
+  Bitte haben Sie etwas Geduld. | Пожалуйста, наберитесь терпения.
+  Mit Kindern braucht man viel Geduld. | С детьми нужно много терпения.
+distractors: вина | сила | осторожность | спокойствие | внимание
+forms: Geduld
+sentences: |
+  Einen Moment [Geduld], bitte! | терпение | Минутку терпения, пожалуйста!
+  Als Lehrer braucht man viel [Geduld]. | терпение | Учителю нужно много терпения.
+  Er hat keine [Geduld] und will immer alles sofort haben. | терпение | У него нет терпения, он всегда хочет всё и сразу.
+  Meine Oma hatte viel [Geduld] mit uns Kindern. | терпение | Бабушка была очень терпелива с нами, детьми.
+  Nach einer Stunde am Telefon habe ich die [Geduld] verloren. | терпение | Через час разговора по телефону я потерял терпение.
+  Eine neue Sprache lernt man mit Zeit und [Geduld]. | терпение | Чтобы выучить новый язык, нужны время и терпение.
+aux: |
+  Du musst mehr Geduld [p:mit] ihm haben. | Тебе нужно быть с ним терпеливее.

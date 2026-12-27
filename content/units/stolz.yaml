@@ -1,0 +1,22 @@
+id: stolz
+head: auf etwas stolz sein
+pos: adj
+ru: гордый, гордиться чем-либо
+gov: 'auf + Akk.'
+explain: |-
+  Гордость — *der Stolz*, пишется так же, но с большой буквы.
+examples: |
+  Ich bin stolz auf dich. Das hast du sehr gut gemacht. | Я тобой горжусь. Ты отлично справился.
+  Er ist stolz auf seinen Garten. | Он гордится своим садом.
+pick: гордиться чем-либо
+distractors: стыдиться чего-либо | завидовать чему-либо | бояться чего-либо | делиться чем-либо | лишиться чего-либо
+forms: adj stolz stolzer stolzest
+sentences: |
+  Du hast die Prüfung geschafft, wir sind sehr [stolz] auf dich! | гордый | Ты сдал экзамен, мы тобой очень гордимся!
+  Oma ist [stolz] [p:auf] ihre Enkel. | гордый | Бабушка гордится внуками.
+  Er zeigt uns [stolz] sein neues Auto. | гордо | Он с гордостью показывает нам свою новую машину.
+  Auf dieses Ergebnis kannst du wirklich [stolz] sein. | гордый | Этим результатом ты действительно можешь гордиться.
+  Die [stolzen] Eltern machten hundert Fotos. | гордый | Гордые родители сделали сотню снимков.
+  Sie war zu [stolz], um Hilfe zu bitten. | гордый | Она была слишком гордой, чтобы просить о помощи.
+aux: |
+  Ich bin stolz [p:auf] meine Tochter. | Я горжусь своей дочерью.

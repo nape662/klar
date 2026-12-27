@@ -1,0 +1,20 @@
+id: anstrengend
+head: anstrengend
+pos: adj
+ru: утомительный, требующий сил
+explain: |-
+  О деле, дороге, иногда о человеке. Сам усталый — *müde*. Стараться — *sich anstrengen*.
+examples: |
+  Ich finde diese Arbeit sehr anstrengend. | По-моему, эта работа очень утомительная.
+  Kleine Kinder können anstrengend sein. | Маленькие дети бывают утомительными.
+pick: утомительный
+distractors: усталый | строгий | увлекательный | опасный | срочный
+forms: adj anstrengend anstrengender anstrengendst
+syn: schwer, stressig, hart, ermüdend
+sentences: |
+  Heute war ein [anstrengender] Tag, ich gehe früh ins Bett. | утомительный | Сегодня был тяжёлый день, я рано лягу спать.
+  Die Arbeit auf der Baustelle ist körperlich [anstrengend]. | утомительный | Работа на стройке физически тяжёлая.
+  Zehn Stunden Autofahrt sind mir zu [anstrengend]. | утомительный | Десять часов за рулём для меня слишком утомительно.
+  Der Weg nach oben war [anstrengend], aber die Aussicht war toll. | утомительный | Подъём был утомительным, зато вид — отличным.
+  Meine Kinder sind lieb, aber manchmal auch [anstrengend]. | утомительный | Дети у меня милые, но иногда утомляют.
+  Den ganzen Tag Deutsch zu sprechen, ist für mich [anstrengend]. | утомительный | Говорить целый день по-немецки для меня утомительно.

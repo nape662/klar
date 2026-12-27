@@ -1,0 +1,23 @@
+id: muskelkater
+head: der Muskelkater
+pos: noun
+ru: боль в мышцах (после нагрузки), крепатура
+forms_line: без мн. ч.
+gov: 'Muskelkater haben'
+explain: |-
+  Буквально «мышечный кот». Без артикля: *Ich habe Muskelkater.*
+parts: 'der Muskel (мышца) + der Kater (кот; похмелье)'
+examples: |
+  Nach dem Training hatte ich drei Tage Muskelkater. | После тренировки у меня три дня болели мышцы.
+  Gegen Muskelkater hilft ein warmes Bad. | От боли в мышцах помогает тёплая ванна.
+pick: боль в мышцах
+distractors: боль в горле | боль в животе | зубная боль | боль в ушах | судорога в ноге
+forms: Muskelkater Muskelkaters
+syn: Schmerzen
+sentences: |
+  Gestern war ich im Fitnessstudio, heute habe ich [Muskelkater]. | боль в мышцах | Вчера я был в спортзале, сегодня болят мышцы.
+  Vom Umzug habe ich [Muskelkater] in den Armen. | боль в мышцах | После переезда у меня болят руки.
+  Ein warmes Bad hilft gegen [Muskelkater]. | боль в мышцах | Тёплая ванна помогает от боли в мышцах.
+  Nach der Wanderung hatte sie zwei Tage lang [Muskelkater]. | боль в мышцах | После похода у неё два дня болели мышцы.
+  Vor lauter [Muskelkater] konnte er kaum Treppen steigen. | боль в мышцах | Мышцы так болели, что он еле поднимался по лестнице.
+  Wer regelmäßig Sport macht, bekommt seltener [Muskelkater]. | боль в мышцах | У того, кто регулярно занимается спортом, мышцы болят реже.

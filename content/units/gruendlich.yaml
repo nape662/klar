@@ -1,0 +1,21 @@
+id: gruendlich
+head: gründlich
+pos: adj
+ru: тщательный, основательный
+explain: |-
+  Как следует, до последнего угла.
+parts: 'der Grund (основа, дно) + -lich'
+examples: |
+  Waschen Sie sich gründlich die Hände. | Тщательно вымойте руки.
+  Der Arzt hat mich gründlich untersucht. | Врач тщательно меня осмотрел.
+pick: тщательный
+distractors: быстрый | поверхностный | зелёный | главный | грубый
+forms: adj gründlich gründlicher gründlichst
+syn: genau, ordentlich, sorgfältig, gut, aufmerksam
+sentences: |
+  Vor dem Essen soll man sich [gründlich] die Hände waschen. | тщательно, gr… | Перед едой нужно тщательно мыть руки.
+  Am Samstag putzen wir die Wohnung [gründlich]. | основательно, gr… | В субботу мы основательно уберём квартиру.
+  Der Mechaniker hat das Auto [gründlich] geprüft. | тщательно, gr… | Механик тщательно проверил машину.
+  Lesen Sie den Vertrag [gründlich], bevor Sie unterschreiben. | тщательно, gr… | Внимательно прочтите договор, прежде чем подписывать.
+  Er arbeitet langsam, aber sehr [gründlich]. | тщательно, gr… | Он работает медленно, но очень тщательно.
+  Sie hat sich [gründlich] auf die Prüfung vorbereitet. | основательно, gr… | Она основательно подготовилась к экзамену.

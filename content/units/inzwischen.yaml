@@ -1,0 +1,22 @@
+id: inzwischen
+head: inzwischen
+pos: adv
+ru: за это время, теперь уже
+explain: |-
+  Что-то изменилось, пока шло время. Ещё — «тем временем»: *Ich koche, du deckst inzwischen den Tisch.*
+parts: 'in + zwischen (между)'
+examples: |
+  Inzwischen wohnt sie in Hamburg. | Теперь она уже живёт в Гамбурге.
+  Herr Müller kommt gleich zurück. Sie können inzwischen in seinem Büro warten. | Господин Мюллер сейчас вернётся. А пока можете подождать у него в кабинете.
+context: Früher war er Student. Inzwischen ist er Arzt.
+pick: за это время
+distractors: в последний раз | между прочим | скоро | сначала | до сих пор
+forms: inzwischen
+syn: mittlerweile, jetzt, unterdessen, nun, schon, bereits, solange, währenddessen
+sentences: |
+  Früher hatte ich Angst vor Hunden. [Inzwischen] habe ich selbst einen. | теперь уже, i… | Раньше я боялся собак. Теперь у меня и самого есть собака.
+  Der Kaffee ist [inzwischen] kalt geworden. | за это время, i… | Кофе за это время остыл.
+  Ich wohne seit zehn Jahren hier und kenne [inzwischen] alle Nachbarn. | теперь уже, i… | Я живу здесь десять лет и теперь уже знаю всех соседей.
+  Ihre Tochter ist [inzwischen] schon zwanzig Jahre alt. | теперь уже, i… | Её дочери теперь уже двадцать лет.
+  Ich hole das Auto und du packst [inzwischen] die Koffer. | тем временем, i… | Я пригоню машину, а ты тем временем собери чемоданы.
+  Am Anfang war die Arbeit schwer, aber [inzwischen] gefällt sie mir. | теперь уже, i… | Сначала работа была трудной, но теперь она мне уже нравится.

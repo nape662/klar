@@ -1,0 +1,23 @@
+id: zufrieden
+head: mit etwas zufrieden sein
+pos: adj
+ru: довольный чем-либо
+gov: 'mit + Dat.'
+explain: |-
+  Внутри спрятан мир: *der Frieden*. Недовольный — *unzufrieden*.
+examples: |
+  Ich bin mit der Wohnung zufrieden. Sie ist nicht so groß, aber sie hat einen Balkon. | Я доволен квартирой. Она не очень большая, но с балконом.
+  Der Chef ist sehr zufrieden. | Начальник очень доволен.
+pick: довольный чем-либо
+distractors: занятый чем-либо | виноватый в чём-либо | равнодушный к чему-либо | похожий на что-либо | уставший от чего-либо
+forms: adj zufrieden zufriedener zufriedenst
+syn: glücklich, froh
+sentences: |
+  Ich bin mit meiner neuen Wohnung sehr [zufrieden]. | довольный, z… | Я очень доволен новой квартирой.
+  Waren Sie [p:mit] dem Service [zufrieden]? | довольный | Вы остались довольны обслуживанием?
+  Er ist nie [zufrieden], immer findet er einen Fehler. | довольный | Он вечно недоволен, всегда найдёт ошибку.
+  Unsere Kunden sind [zufrieden] und kommen gern wieder. | довольный | Наши клиенты довольны и охотно возвращаются.
+  Ein [zufriedenes] Baby schläft gut. | довольный | Довольный малыш хорошо спит.
+  Der Lehrer war mit meinem Text nicht ganz [zufrieden]. | довольный | Учитель был не совсем доволен моим текстом.
+aux: |
+  Bist du [p:mit] dem neuen Handy zufrieden? | Ты доволен новым телефоном?

@@ -1,0 +1,24 @@
+id: ueberraschen
+head: jemanden überraschen
+pos: verb
+ru: удивлять кого-либо, делать сюрприз
+forms_line: überrascht · überraschte · hat überrascht
+gov: 'jemanden (Akk.) mit + Dat.'
+explain: |-
+  Сюрприз — *die Überraschung*, удивлён — *überrascht*.
+examples: |
+  Ich bin ganz überrascht, dass die Wohnung so billig ist. | Я очень удивлён, что квартира такая дешёвая.
+  Das hat mich überrascht. | Это меня удивило.
+pick: удивлять кого-либо
+distractors: обижать кого-либо | пугать кого-либо | утешать кого-либо | ругать кого-либо | убеждать кого-либо
+forms: überraschen überrasche überraschst überrascht überraschte überraschten
+syn: wundern, gewundert, verwundert, erstaunt
+sentences: |
+  Wir wollen Papa zum Geburtstag mit einer Reise [überraschen]. | сделать сюрприз | Мы хотим сделать папе сюрприз на день рождения: поездку.
+  Deine Frage [überrascht] mich, das ist doch klar. | удивляет, ü… | Твой вопрос меня удивляет, это же ясно.
+  Seine Antwort hat mich [überrascht]. | удивил, ü… | Его ответ меня удивил.
+  Der Regen hat uns mitten im Wald [überrascht]. | застал врасплох | Дождь застал нас посреди леса.
+  Ich war [überrascht], wie gut er Deutsch spricht. | удивлён, ü… | Я был удивлён, как хорошо он говорит по-немецки.
+  Lass dich einfach [überraschen]! | сюрприз (глагол) | Пусть это будет для тебя сюрпризом!
+aux: |
+  Sie überrascht ihn [p:mit] Frühstück im Bett. | Она делает ему сюрприз: завтрак в постель.

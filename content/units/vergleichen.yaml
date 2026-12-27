@@ -1,0 +1,22 @@
+id: vergleichen
+head: etwas mit etwas vergleichen
+pos: verb
+ru: сравнивать что-либо с чем-либо
+forms_line: vergleicht · verglich · hat verglichen
+gov: 'etwas (Akk.) mit + Dat.'
+explain: |-
+  По сравнению с — *im Vergleich zu*.
+examples: |
+  Vergleichen Sie die Angebote. | Сравните предложения.
+  Man kann Äpfel nicht mit Birnen vergleichen. | Нельзя сравнивать яблоки с грушами (= совсем разные вещи).
+distractors: смешивать что-либо с чем-либо | связывать что-либо с чем-либо | путать что-либо с чем-либо | заменять что-либо чем-либо | выравнивать что-либо по чему-либо
+forms: vergleichen vergleiche vergleichst vergleicht vergleich verglich verglichen
+sentences: |
+  Vor dem Kauf sollte man die Preise [vergleichen]. | сравнить | Перед покупкой стоит сравнить цены.
+  Du kannst Berlin nicht [p:mit] unserem Dorf [vergleichen]. | сравнивать с | Нельзя сравнивать Берлин с нашей деревней.
+  Wir haben drei Angebote [verglichen] und das billigste genommen. | сравнили | Мы сравнили три предложения и выбрали самое дешёвое.
+  Meine Mutter [vergleicht] mich immer mit meinem Bruder. | сравнивает | Мама вечно сравнивает меня с братом.
+  [Vergleichen] Sie Ihre Antworten mit der Lösung. | сравните | Сравните свои ответы с решением.
+  Es macht keinen Sinn, sich immer mit anderen zu [vergleichen]. | сравнивать | Нет смысла постоянно сравнивать себя с другими.
+aux: |
+  Vergleichen Sie dieses Foto [p:mit] dem Original. | Сравните это фото с оригиналом.

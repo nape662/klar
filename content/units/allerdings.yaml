@@ -1,0 +1,20 @@
+id: allerdings
+head: allerdings
+pos: adv
+ru: правда, однако (с оговоркой)
+explain: |-
+  Сначала хорошее, потом оговорка. Как ответ — «ещё бы!»: *„Ist das teuer?“ – „Allerdings!“*
+examples: |
+  Wir können uns morgen treffen, allerdings habe ich erst ab Mittag Zeit. | Можем встретиться завтра, правда, я свободен только после обеда.
+  Ich komme gern, allerdings erst um acht. | Я с удовольствием приду, правда, только в восемь.
+pick: правда, …
+distractors: поэтому… | кстати… | например… | сначала… | наконец…
+forms: allerdings
+syn: aber, jedoch, doch, nur
+sentences: |
+  Das Essen war gut, [allerdings] ziemlich teuer. | правда, al… | Еда была хорошая, правда, довольно дорогая.
+  Ich kann dir helfen, [allerdings] erst am Samstag. | правда, al… | Я могу тебе помочь, правда, только в субботу.
+  Das Auto fährt noch, [allerdings] ist es sehr alt. | правда, al… | Машина ещё ездит, правда, она очень старая.
+  Er spricht gut Deutsch, [allerdings] mit Akzent. | правда, al… | Он хорошо говорит по-немецки, правда, с акцентом.
+  „War die Prüfung schwer?“ – „[Allerdings]!“ | ещё бы, al… | — Экзамен был трудный? — Ещё бы!
+  Der Kurs ist kostenlos, [allerdings] müssen Sie das Buch selbst kaufen. | правда, al… | Курс бесплатный, правда, учебник надо купить самим.

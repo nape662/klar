@@ -1,0 +1,24 @@
+id: fehlen
+head: jemandem fehlen
+pos: verb
+ru: недоставать, не хватать кому-либо
+forms_line: fehlt · fehlte · hat gefehlt
+gov: 'jemandem (Dat.)'
+explain: |-
+  *Du fehlst mir* — мне тебя не хватает. Врач спрашивает *Was fehlt Ihnen?* — что вас беспокоит?
+examples: |
+  Hast du Kleingeld? Mir fehlt ein Euro. | У тебя есть мелочь? Мне не хватает одного евро.
+  Auf dem Konto fehlen 50 Euro. | На счёте не хватает 50 евро.
+pick: недоставать
+distractors: ошибаться | проваливаться | доставаться | надоедать | мешать
+forms: fehlen fehle fehlst fehlt fehlte fehlten gefehlt
+syn: vermissen, vermisst
+sentences: |
+  Wann kommst du nach Hause? Du [fehlst] mir! | не хватает (тебя) | Когда ты приедешь домой? Мне тебя не хватает!
+  In der Suppe [fehlt] Salz. | не хватает | В супе не хватает соли.
+  Es [fehlen] noch zwei Unterschriften. | не хватает | Не хватает ещё двух подписей.
+  Guten Tag, was [fehlt] Ihnen denn? | беспокоит (вопрос врача) | Здравствуйте, что вас беспокоит?
+  Nach dem Umzug haben mir meine Freunde sehr [gefehlt]. | не хватало | После переезда мне очень не хватало друзей.
+  Heute [fehlen] im Kurs drei Leute. | отсутствуют | Сегодня на курсе не хватает трёх человек.
+aux: |
+  Meine Familie fehlt [r:mir] sehr. | Мне очень не хватает семьи. | мне

@@ -1,0 +1,24 @@
+id: beschweren
+head: sich über etwas beschweren
+pos: verb
+ru: жаловаться на что-либо
+forms_line: beschwert sich · beschwerte sich · hat sich beschwert
+gov: 'über + Akk., bei + Dat.'
+explain: |-
+  *Über* — на что, *bei* — кому.
+examples: |
+  Die Nachbarn haben sich über die Musik beschwert. | Соседи пожаловались на музыку.
+  Wo können wir uns beschweren? | Куда мы можем пожаловаться?
+distractors: шутить над чем-либо | радоваться чему-либо | говорить о чём-либо | договариваться о чём-либо | смеяться над чем-либо
+forms: beschweren beschwere beschwerst beschwert beschwerte beschwerten
+syn: ärgern, geärgert, klagen, beklagen
+sentences: |
+  Das Essen war kalt, ich möchte mich [beschweren]. | пожаловаться | Еда была холодной, я хочу пожаловаться.
+  Die Nachbarn haben sich [p:über] die laute Musik [beschwert]. | пожаловались на | Соседи пожаловались на громкую музыку.
+  Er [beschwert] sich jeden Tag über das Wetter. | жалуется | Он каждый день жалуется на погоду.
+  Warum [beschwerst] du dich immer? Es ist doch alles gut! | жалуешься | Почему ты вечно жалуешься? Всё же хорошо!
+  Im Hotel war es schmutzig, viele Gäste haben sich [beschwert]. | пожаловались | В отеле было грязно, многие гости пожаловались.
+  Sie können sich beim Chef [beschweren]. | пожаловаться | Вы можете пожаловаться начальнику.
+aux: |
+  Viele Kunden beschweren sich [p:über] den Service. | Многие клиенты жалуются на обслуживание.
+  Ich habe [r:mich] beim Kellner beschwert. | Я пожаловался официанту. | возвратное местоимение

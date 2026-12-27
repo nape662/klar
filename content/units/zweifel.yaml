@@ -1,0 +1,23 @@
+id: zweifel
+head: der Zweifel
+pos: noun
+ru: сомнение
+forms_line: мн. ч. die Zweifel
+gov: 'an + Dat.'
+explain: |-
+  Сомневаться — *zweifeln*, тоже с *an*. *Ohne Zweifel* — без сомнения.
+examples: |
+  Allmählich bekomme ich Zweifel daran. | Постепенно я начинаю в этом сомневаться.
+  Im Zweifel frag lieber nach. | Если сомневаешься, лучше переспроси.
+pick: сомнение
+distractors: двойник | доверие | решение | надежда | обида
+forms: Zweifel Zweifels Zweifeln
+syn: Bedenken, Sorgen
+sentences: |
+  Er ist ohne [Zweifel] der beste Koch der Stadt. | сомнение | Он, без сомнения, лучший повар в городе.
+  Ich habe große [Zweifel], ob das funktioniert. | сомнения | Я сильно сомневаюсь, что это сработает.
+  An seiner Ehrlichkeit gibt es keinen [Zweifel]. | сомнение | В его честности нет сомнений.
+  Im [Zweifel] rufen Sie bitte den Arzt an. | сомнение | Если сомневаетесь, позвоните врачу.
+  Vor der Hochzeit bekam sie plötzlich [Zweifel]. | сомнения | Перед свадьбой у неё вдруг появились сомнения.
+aux: |
+  Ich habe keinen Zweifel [p:an] deinem Talent. | Я не сомневаюсь в твоём таланте.

@@ -1,0 +1,21 @@
+id: luegen
+head: lügen
+pos: verb
+ru: лгать, врать
+forms_line: lügt · log · hat gelogen
+explain: |-
+  Обмануть кого-то — *jemanden anlügen*. Ложь — *die Lüge*.
+examples: |
+  Du sollst nicht lügen. | Нельзя врать.
+  Er hat gelogen. | Он соврал.
+pick: врать
+distractors: лежать | молчать | шутить | хвастаться | смеяться
+forms: lügen lüg lüge lügst lügt log logen gelogen
+syn: schwindeln, geschwindelt, betrügen
+sentences: |
+  Glaub ihm nicht, er [lügt]! | врёт | Не верь ему, он врёт!
+  Ich habe [gelogen], und jetzt ist es mir peinlich. | соврал | Я соврал, и теперь мне стыдно.
+  Sag die Wahrheit und [lüg/lüge] nicht! | ври | Говори правду и не ври!
+  Kinder [lügen] manchmal, wenn sie Angst haben. | врут | Дети иногда врут, когда боятся.
+  Sie wird rot, wenn sie [lügt]. | врёт | Она краснеет, когда врёт.
+  Ich will nicht [lügen]: Der Kuchen schmeckt mir nicht. | врать | Не буду врать: пирог мне не нравится.

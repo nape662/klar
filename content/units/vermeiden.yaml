@@ -1,0 +1,21 @@
+id: vermeiden
+head: etwas vermeiden
+pos: verb
+ru: избегать чего-либо
+forms_line: vermeidet · vermied · hat vermieden
+gov: '+ Akk., без предлога'
+explain: |-
+  Не допускать: ошибок, стресса, пробок.
+examples: |
+  Der Arzt sagt, ich soll Stress vermeiden. | Врач говорит, что мне нужно избегать стресса.
+  So kann man Fehler vermeiden. | Так можно избежать ошибок.
+distractors: сообщать о чём-либо | скрывать что-либо | сдавать что-либо внаём | запрещать что-либо | откладывать что-либо
+forms: vermeiden vermeide vermeidest vermeidet vermied vermieden vermeidend
+syn: verhindern, meiden
+sentences: |
+  Wenn wir früh losfahren, [vermeiden] wir den Stau. | избежим | Если выедем пораньше, избежим пробки.
+  Fahren Sie früh los, dann [vermeiden] Sie den Stau. | избежите | Выезжайте рано, тогда избежите пробки.
+  Diesen Fehler kann man leicht [vermeiden]. | избежать | Этой ошибки легко избежать.
+  Sie [vermeidet] das Thema, wenn ihre Eltern da sind. | избегает | Она избегает этой темы, когда рядом родители.
+  Mit einer Brille hätte er den Unfall [vermieden]. | избежал бы | В очках он избежал бы аварии.
+  Wer abnehmen will, sollte Zucker [vermeiden]. | избегать | Кто хочет похудеть, должен избегать сахара.

@@ -1,0 +1,25 @@
+id: antrag
+head: der Antrag
+pos: noun
+ru: заявление, ходатайство (в ведомство)
+forms_line: мн. ч. die Anträge
+gov: 'einen Antrag stellen / auf + Akk.'
+explain: |-
+  Заявление подают глаголом *stellen*. Предложение руки и сердца — тоже *Antrag*.
+examples: |
+  Haben Sie schon einen Antrag für das Wohngeld ausgefüllt? | Вы уже заполнили заявление на жилищное пособие?
+  Der Antrag wurde abgelehnt. | Заявление отклонили.
+pick: заявление
+distractors: договор | счёт | отказ | разрешение | расписание
+forms: Antrag Antrags Antrages Anträge Anträgen
+syn: Formular
+sentences: |
+  Wo kann ich einen [Antrag] auf Wohngeld stellen? | заявление | Где можно подать заявление на жилищное пособие?
+  Ihr [Antrag] wurde leider abgelehnt. | заявление | Ваше заявление, к сожалению, отклонили.
+  Die Bearbeitung des [Antrags] dauert sechs Wochen. | заявление | Рассмотрение заявления занимает шесть недель.
+  Bitte unterschreiben Sie den [Antrag] hier unten. | заявление | Подпишите, пожалуйста, заявление вот здесь внизу.
+  Das Amt bekommt jeden Tag hundert [Anträge]. | заявления | Ведомство получает сто заявлений каждый день.
+  Ich habe vor zwei Monaten einen [Antrag] gestellt und noch nichts gehört. | заявление | Два месяца назад я подал заявление, и до сих пор тишина.
+aux: |
+  Sie hat einen Antrag [p:auf] Elterngeld gestellt. | Она подала заявление на родительское пособие.
+  Haben Sie [a:den] Antrag schon abgegeben? | Вы уже сдали заявление?

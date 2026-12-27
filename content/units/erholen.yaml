@@ -1,0 +1,24 @@
+id: erholen
+head: sich erholen
+pos: verb
+ru: отдыхать, восстанавливать силы
+forms_line: erholt sich · erholte sich · hat sich erholt
+gov: 'von + Dat.'
+explain: |-
+  После отпуска, болезни, шока. *Gute Erholung!* — хорошего отдыха!
+examples: |
+  Im Urlaub habe ich mich sehr gut erholt. | В отпуске я очень хорошо отдохнул.
+  Er erholt sich von der Operation. | Он восстанавливается после операции.
+pick: восстанавливать силы
+distractors: терять терпение | выходить из себя | работать без отдыха | тратить время | прыгать от радости
+forms: erholen erhole erholst erholt erholte erholten
+syn: ausruhen, ausgeruht, entspannen, entspannt
+sentences: |
+  Am Meer kann ich mich am besten [erholen]. | отдохнуть, er… | Лучше всего я отдыхаю у моря.
+  Hast du dich im Urlaub gut [erholt]? | отдохнул, er… | Ты хорошо отдохнул в отпуске?
+  Sie muss sich noch von der Krankheit [erholen]. | восстановиться | Ей ещё нужно оправиться после болезни.
+  Nach der Operation hat er sich schnell [erholt]. | восстановился | После операции он быстро восстановился.
+  Wir [erholen] uns am Wochenende im Garten. | отдыхаем, er… | На выходных мы отдыхаем в саду.
+  Ich habe mich noch nicht [p:von] dem Schreck [erholt]. | пришёл в себя | Я ещё не отошёл от испуга.
+aux: |
+  Er erholt sich langsam [p:von] der Grippe. | Он потихоньку оправляется от гриппа.

@@ -1,0 +1,20 @@
+id: vorsichtig
+head: vorsichtig
+pos: adj
+ru: осторожный
+explain: |-
+  Крикнуть «Осторожно!» — *Vorsicht!*
+parts: 'vor (вперёд) + die Sicht (взгляд, видимость)'
+examples: |
+  Bitte fahr vorsichtig, die Straße ist glatt. | Пожалуйста, езжай осторожно, дорога скользкая.
+  Sei vorsichtig, der Teller ist heiß. | Осторожно, тарелка горячая.
+distractors: медленный | предварительный | внезапный | близорукий | спокойный
+forms: adj vorsichtig vorsichtiger vorsichtigst
+syn: langsam, achtsam, leise
+sentences: |
+  Mach die Tür [vorsichtig] auf, der Hund schläft dahinter. | осторожно | Открывай дверь осторожно, за ней спит собака.
+  Sei [vorsichtig] mit dem Messer, es ist scharf. | осторожный | Осторожнее с ножом, он острый.
+  Sie öffnet [vorsichtig] die Tür, denn das Baby schläft. | осторожно | Она осторожно открывает дверь, потому что ребёнок спит.
+  Mein Vater ist ein sehr [vorsichtiger] Fahrer. | осторожный | Мой отец — очень осторожный водитель.
+  Mit Medikamenten muss man [vorsichtig] sein. | осторожный | С лекарствами нужно быть осторожным.
+  Tragen Sie die Kiste bitte [vorsichtig], da sind Gläser drin. | осторожно | Несите коробку осторожно, там стаканы.

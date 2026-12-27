@@ -1,0 +1,24 @@
+id: verabschieden
+head: sich verabschieden
+pos: verb
+ru: прощаться
+forms_line: verabschiedet sich · verabschiedete sich · hat sich verabschiedet
+gov: 'von + Dat.'
+explain: |-
+  Прощание — *der Abschied*. Внутри *scheiden* — расставаться.
+examples: |
+  Es ist schon 23 Uhr. Ich möchte mich verabschieden. | Уже 23 часа. Я хотел бы попрощаться.
+  Er hat sich von allen verabschiedet. | Он со всеми попрощался.
+pick: прощаться
+distractors: здороваться | договариваться | знакомиться | опаздывать | возвращаться
+forms: verabschieden verabschiede verabschiedest verabschiedet verabschiedete verabschiedeten
+syn: tschüs, gehen
+sentences: |
+  Es ist spät, ich muss mich leider [verabschieden]. | попрощаться | Уже поздно, мне пора прощаться.
+  Sie hat sich [p:von] allen Kollegen [verabschiedet]. | попрощалась | Она попрощалась со всеми коллегами.
+  Am Bahnhof [verabschieden] sich viele Menschen. | прощаются | На вокзале прощается много людей.
+  Er ging, ohne sich zu [verabschieden]. | попрощаться | Он ушёл не попрощавшись.
+  Habt ihr euch schon von Oma [verabschiedet]? | попрощались | Вы уже попрощались с бабушкой?
+  Ich [verabschiede] mich und wünsche allen einen schönen Abend! | прощаюсь | Я прощаюсь и желаю всем приятного вечера!
+aux: |
+  Wir verabschieden uns [p:von] unseren Gästen. | Мы прощаемся с гостями.

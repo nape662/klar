@@ -1,0 +1,20 @@
+id: bequem
+head: bequem
+pos: adj
+ru: удобный (для тела)
+explain: |-
+  Про диван и обувь. О подходящем времени — *Passt es Ihnen?* О человеке — ленивый.
+examples: |
+  Diesen Sessel finde ich sehr bequem. | По-моему, это кресло очень удобное.
+  Zieh bequeme Schuhe an! | Надень удобную обувь!
+pick: удобный
+distractors: тесный | модный | красивый | прочный | мягкий
+forms: adj bequem bequemer bequemst
+syn: gemütlich, angenehm, komfortabel, praktisch
+sentences: |
+  Der Sessel ist so [bequem], dass ich eingeschlafen bin. | удобный, b… | Кресло такое удобное, что я уснул.
+  Für die Wanderung brauchst du [bequeme] Schuhe. | удобный, b… | Для похода тебе нужна удобная обувь.
+  Sitzen Sie [bequem]? | удобный, b… | Вам удобно сидеть?
+  In diesem Bett liegt man nicht besonders [bequem]. | удобный, b… | В этой кровати лежать не очень-то удобно.
+  Zu Hause trage ich am liebsten eine [bequeme] Hose. | удобный, b… | Дома я больше всего люблю ходить в удобных штанах.
+  Machen Sie es sich [bequem], ich hole Kaffee! | удобный, b… | Располагайтесь поудобнее, я принесу кофе!

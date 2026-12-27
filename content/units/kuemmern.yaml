@@ -1,0 +1,25 @@
+id: kuemmern
+head: sich um etwas kümmern
+pos: verb
+ru: заботиться о чём-либо, заниматься чем-либо
+forms_line: kümmert sich · kümmerte sich · hat sich gekümmert
+gov: 'um + Akk.'
+explain: |-
+  И о ребёнке, и о деле: *Ich kümmere mich darum* — я этим займусь.
+examples: |
+  Ich kann nicht arbeiten. Ich muss mich um die Kinder kümmern. | Я не могу работать. Мне нужно заниматься детьми.
+  Wer kümmert sich um die Getränke? | Кто займётся напитками?
+pick: заботиться о чём-либо
+distractors: просить о чём-либо | спорить о чём-либо | забывать о чём-либо | договариваться о чём-либо | сообщать о чём-либо
+forms: kümmern kümmere kümmerst kümmert kümmerte kümmerten gekümmert
+syn: sorgen, gesorgt
+sentences: |
+  Am Wochenende [kümmert] sich der Vater um die Kinder. | заботится | По выходным о детях заботится отец.
+  Mach dir keine Sorgen, ich [kümmere] mich darum. | займусь | Не волнуйся, я этим займусь.
+  Wer kann sich im Urlaub [p:um] unsere Katze [kümmern]? | позаботиться о | Кто может присмотреть за нашей кошкой, пока мы в отпуске?
+  Sie hat sich lange um ihre kranke Mutter [gekümmert]. | заботилась | Она долго заботилась о больной маме.
+  Ein Techniker [kümmert] sich um das Problem. | занимается | Проблемой занимается техник.
+  Du musst dich mehr um deine Gesundheit [kümmern]. | заботиться | Тебе нужно больше заботиться о своём здоровье.
+aux: |
+  Kümmerst du dich [p:um] die Getränke? | Ты займёшься напитками?
+  Ich kümmere [r:mich] um den Garten. | Я занимаюсь садом. | возвратное местоимение

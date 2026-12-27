@@ -1,0 +1,23 @@
+id: verzichten
+head: auf etwas verzichten
+pos: verb
+ru: отказываться от чего-либо, обходиться без чего-либо
+forms_line: verzichtet · verzichtete · hat verzichtet
+gov: 'auf + Akk.'
+explain: |-
+  Добровольно. Отклонить чужое предложение — *ablehnen*.
+examples: |
+  Ich verzichte heute auf den Kaffee. | Сегодня я обойдусь без кофе.
+  Auf mein Handy kann ich nicht verzichten. | Без телефона я обойтись не могу.
+pick: отказываться от чего-либо
+distractors: надеяться на что-либо | ждать чего-либо | обращать внимание на что-либо | реагировать на что-либо | жаловаться на что-либо
+forms: verzichten verzichte verzichtest verzichtet verzichtete verzichteten
+sentences: |
+  Ich muss abnehmen und [verzichte] deshalb auf Süßes. | отказываюсь | Мне надо похудеть, поэтому я отказываюсь от сладкого.
+  Auf meinen Kaffee am Morgen kann ich nicht [verzichten]. | отказаться | От утреннего кофе я отказаться не могу.
+  Meine Schwester [verzichtet] seit einem Jahr [p:auf] Fleisch. | отказывается от | Моя сестра уже год не ест мяса.
+  Wir haben dieses Jahr auf den Urlaub [verzichtet]. | отказались | В этом году мы отказались от отпуска.
+  Kannst du einen Tag auf dein Handy [verzichten]? | обойтись без | Ты можешь один день обойтись без телефона?
+  Er muss sparen und [verzichtet] auf ein eigenes Auto. | отказывается | Ему нужно экономить, и он обходится без своей машины.
+aux: |
+  Der Arzt sagt, ich soll [p:auf] Alkohol verzichten. | Врач говорит, что мне нужно отказаться от алкоголя.

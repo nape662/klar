@@ -1,0 +1,21 @@
+id: nebenwirkung
+head: die Nebenwirkung
+pos: noun
+ru: побочное действие (лекарства)
+forms_line: мн. ч. die Nebenwirkungen
+explain: |-
+  Обычно во множественном числе, как в рекламе лекарств: *Zu Risiken und Nebenwirkungen…*
+parts: 'neben (рядом) + die Wirkung (действие)'
+examples: |
+  Hat das Medikament Nebenwirkungen? | У этого лекарства есть побочные действия?
+  Müdigkeit ist eine häufige Nebenwirkung. | Усталость — частое побочное действие.
+pick: побочное действие
+distractors: медицинский осмотр | срок годности | дневная доза | острая боль | срочная операция
+forms: Nebenwirkung Nebenwirkungen
+sentences: |
+  Diese Tabletten haben fast keine [Nebenwirkungen]. | побочные действия | У этих таблеток почти нет побочных действий.
+  Kopfschmerzen sind eine häufige [Nebenwirkung]. | побочное действие | Головная боль — частое побочное действие.
+  Fragen Sie den Arzt nach den [Nebenwirkungen]. | побочные действия | Спросите врача о побочных действиях.
+  Wegen der [Nebenwirkungen] nehme ich das Mittel nicht mehr. | побочные действия | Из-за побочных действий я больше не принимаю это средство.
+  Welche [Nebenwirkungen] stehen auf dem Zettel? | побочные действия | Какие побочные действия указаны на листке?
+  Die einzige [Nebenwirkung] ist, dass man müde wird. | побочное действие | Единственное побочное действие — сонливость.

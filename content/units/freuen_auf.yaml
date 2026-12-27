@@ -1,0 +1,25 @@
+id: freuen_auf
+head: sich auf etwas freuen
+pos: verb
+ru: с радостью ждать чего-либо (впереди)
+forms_line: freut sich · freute sich · hat sich gefreut
+gov: 'auf + Akk.'
+explain: |-
+  *Auf* — то, что ещё будет. *Über* — то, что уже есть или случилось.
+context: Wir freuen uns auf euren Besuch!
+examples: |
+  Ich freue mich schon auf meinen nächsten Urlaub. | Я уже жду не дождусь следующего отпуска.
+  Die Kinder freuen sich auf Weihnachten. | Дети с радостью ждут Рождества.
+pick: с радостью ждать чего-либо
+distractors: радоваться случившемуся | со страхом ждать чего-либо | с трудом вспоминать что-либо | с гордостью показывать что-либо | с грустью вспоминать что-либо
+forms: freuen freue freust freut freute freuten gefreut
+sentences: |
+  Ich [freue] mich schon [p:auf] den Urlaub nächste Woche! | с радостью жду | Жду не дождусь отпуска на следующей неделе!
+  Die Kinder [freuen] sich auf die Ferien. | с радостью ждут | Дети с радостью ждут каникул.
+  [Freust] du dich [p:auf] das Konzert morgen? | с радостью ждёшь | Ты с нетерпением ждёшь завтрашнего концерта?
+  Sie hat sich so auf die Party [gefreut], und jetzt ist sie krank. | с радостью ждала | Она так ждала вечеринки, а теперь заболела.
+  Wir [freuen] uns [p:auf] Ihren Besuch am Montag. | с радостью ждём | Будем рады видеть вас в понедельник.
+  Oma [freut] sich auf ihre Enkel, die morgen kommen. | с радостью ждёт | Бабушка с радостью ждёт внуков, которые приедут завтра.
+aux: |
+  Morgen habe ich Geburtstag. Ich freue mich schon [p:auf] die Gäste! | Завтра у меня день рождения. Уже жду гостей!
+  Wir freuen uns [p:auf] das nächste Wochenende. | Мы с нетерпением ждём следующих выходных.

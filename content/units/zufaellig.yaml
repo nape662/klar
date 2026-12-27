@@ -1,0 +1,19 @@
+id: zufaellig
+head: zufällig
+pos: adv
+ru: случайно
+explain: |-
+  Случайность — *der Zufall*. Нечаянно, не нарочно — *aus Versehen*.
+examples: |
+  Wir haben uns zufällig am Bahnhof getroffen. | Мы случайно встретились на вокзале.
+  Hast du zufällig einen Stift? | У тебя случайно нет ручки?
+pick: случайно
+distractors: нарочно | регулярно | внезапно | осторожно | тайно
+forms: zufällig zufällige zufälligen zufälliger zufälliges
+sentences: |
+  Ich habe ihn [zufällig] in der Stadt getroffen. | случайно | Я случайно встретил его в городе.
+  Haben Sie [zufällig] meine Brille gesehen? | случайно | Вы случайно не видели мои очки?
+  Das Foto habe ich ganz [zufällig] beim Aufräumen gefunden. | случайно | Эту фотографию я совершенно случайно нашёл, когда убирался.
+  Weißt du [zufällig], wie spät es ist? | случайно | Ты случайно не знаешь, который час?
+  Es war kein Plan, es ist [zufällig] passiert. | случайно | Это не было задумано, это вышло случайно.
+  Ich habe [zufällig] gehört, dass du umziehst. | случайно | Я случайно услышал, что ты переезжаешь.

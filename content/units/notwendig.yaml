@@ -1,0 +1,20 @@
+id: notwendig
+head: notwendig
+pos: adj
+ru: необходимый
+explain: |-
+  То же, что *nötig*, но чуть официальнее.
+parts: 'die Not (нужда) + wenden (отвернуть)'
+examples: |
+  Muss ich nochmal wiederkommen? – Nein, das ist nicht notwendig. | Мне нужно прийти ещё раз? — Нет, в этом нет необходимости.
+  Ist das wirklich notwendig? | Это действительно необходимо?
+distractors: возможный | полезный | срочный | бедный | достаточный
+forms: adj notwendig notwendiger notwendigst
+syn: nötig, wichtig, erforderlich
+sentences: |
+  Der Arzt sagt, eine Operation ist nicht [notwendig]. | необходимый, not… | Врач говорит, что операция не нужна.
+  Sie müssen nicht anrufen, das ist nicht [notwendig]. | необходимый, not… | Вам не нужно звонить, в этом нет необходимости.
+  Bringen Sie bitte alle [notwendigen] Papiere mit. | необходимый, not… | Принесите, пожалуйста, все необходимые бумаги.
+  Für diese Reise ist ein Visum [notwendig]. | необходимый, not… | Для этой поездки необходима виза.
+  Ich kaufe nur, was wirklich [notwendig] ist. | необходимый, not… | Я покупаю только то, что действительно необходимо.
+  Die Reparatur war teuer, aber [notwendig]. | необходимый, not… | Ремонт был дорогим, но необходимым.

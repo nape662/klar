@@ -1,0 +1,24 @@
+id: nachteil
+head: der Nachteil
+pos: noun
+ru: недостаток, минус
+forms_line: мн. ч. die Nachteile
+explain: |-
+  Плюс — *der Vorteil*. «Плюсы и минусы» — *Vor- und Nachteile*.
+parts: 'nach (позади) + der Teil (часть)'
+examples: |
+  Einen Nachteil hat die Wohnung. Sie liegt nicht zentral. | Один недостаток у квартиры есть. Она не в центре.
+  Alles hat Vor- und Nachteile. | У всего есть плюсы и минусы.
+pick: недостаток
+distractors: преимущество | ошибка | половина | остаток | отказ
+forms: Nachteil Nachteils Nachteile Nachteilen
+syn: Minus, Problem, Haken, Minuspunkt
+sentences: |
+  Die Wohnung ist schön, aber sie hat einen [Nachteil]: Sie ist teuer. | недостаток | Квартира хорошая, но у неё есть недостаток: она дорогая.
+  Ein [Nachteil] auf dem Land ist, dass selten ein Bus fährt. | недостаток | Один из минусов жизни в деревне — автобусы ходят редко.
+  Welche Vorteile und [Nachteile] hat ein Elektroauto? | недостатки | Какие плюсы и минусы у электромобиля?
+  Der größte [Nachteil] an meinem Job ist der lange Weg. | недостаток | Самый большой минус моей работы — долгая дорога.
+  Ich sehe bei diesem Plan keinen [Nachteil]. | недостаток | Я не вижу в этом плане недостатков.
+  Das Handy ist gut, aber der schwache Akku ist ein [Nachteil]. | недостаток | Телефон хороший, но слабая батарея — это минус.
+aux: |
+  Das ist [a:der] größte Nachteil an diesem Auto. | Это самый большой недостаток этой машины.

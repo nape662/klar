@@ -1,0 +1,21 @@
+id: neulich
+head: neulich
+pos: adv
+ru: недавно, на днях
+explain: |-
+  О случае, который был на днях. В последнее время — *in letzter Zeit*.
+parts: 'neu (новый) + -lich'
+examples: |
+  Ich war neulich bei der Bank und habe einen alten Freund getroffen. | На днях я был в банке и встретил старого друга.
+  Wir haben neulich darüber gesprochen. | Мы недавно об этом говорили.
+pick: на днях
+distractors: на рассвете | когда-нибудь | давным-давно | впервые | скоро
+forms: neulich
+syn: kürzlich, letztens, vor kurzem, gestern
+sentences: |
+  [Neulich] habe ich im Zug einen alten Freund getroffen. | на днях, n… | На днях я встретил в поезде старого друга.
+  Ich habe [neulich] einen interessanten Film gesehen. | недавно, n… | Недавно я посмотрел интересный фильм.
+  Wie hieß das Restaurant, in dem wir [neulich] waren? | недавно, n… | Как назывался ресторан, где мы недавно были?
+  [Neulich] ist mir etwas Lustiges passiert. | на днях, n… | На днях со мной приключилась забавная история.
+  Hast du die Frau von [neulich] wiedergesehen? | на днях, n… | Ты ещё раз видел ту женщину, что была на днях?
+  Der Nachbar hat mich [neulich] zum Kaffee eingeladen. | недавно, n… | Недавно сосед пригласил меня на кофе.

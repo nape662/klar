@@ -1,0 +1,23 @@
+id: kreuzung
+head: die Kreuzung
+pos: noun
+ru: перекрёсток
+forms_line: мн. ч. die Kreuzungen
+explain: |-
+  Внутри *das Kreuz* — крест.
+examples: |
+  Fahren Sie an der nächsten Kreuzung rechts. | На следующем перекрёстке поверните направо.
+  Die Kreuzung ist gefährlich. | Перекрёсток опасный.
+pick: перекрёсток
+distractors: светофор | тротуар | поворот | мост | пешеход
+forms: Kreuzung Kreuzungen
+syn: Ecke, Ampel
+sentences: |
+  Halten Sie bitte erst hinter der [Kreuzung]. | перекрёсток | Остановитесь, пожалуйста, уже за перекрёстком.
+  An dieser [Kreuzung] gibt es keine Ampel. | перекрёсток | На этом перекрёстке нет светофора.
+  Der Unfall ist mitten auf der [Kreuzung] passiert. | перекрёсток | Авария случилась прямо посреди перекрёстка.
+  Vor der [Kreuzung] müssen Sie langsamer fahren. | перекрёсток | Перед перекрёстком нужно ехать медленнее.
+  Nach der zweiten [Kreuzung] sehen Sie die Post. | перекрёсток | После второго перекрёстка вы увидите почту.
+  In der Stadt gibt es viele gefährliche [Kreuzungen]. | перекрёстки | В городе много опасных перекрёстков.
+aux: |
+  Biegen Sie [p:an] der Kreuzung ab. | Поверните на перекрёстке.

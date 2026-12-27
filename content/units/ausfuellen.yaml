@@ -1,0 +1,22 @@
+id: ausfuellen
+head: etwas ausfüllen
+pos: verb
+ru: заполнять что-либо (анкету, бланк)
+forms_line: füllt aus · füllte aus · hat ausgefüllt
+explain: |-
+  Только про бланки. Налить полный стакан — *füllen*.
+parts: 'aus (до конца) + füllen (наполнять)'
+examples: |
+  Füllen Sie bitte dieses Formular aus! | Заполните, пожалуйста, этот бланк!
+  Ich habe alles ausgefüllt. | Я всё заполнил.
+pick: заполнять бланк
+distractors: подписывать бланк | терять бланк | копировать бланк | отправлять бланк | рвать бланк
+forms: ausfüllen ausgefüllt fülle füllst füllt füllen füllte füllten aus auszufüllen ausfülle ausfüllt
+syn: schreiben, eintragen, ergänzen
+sentences: |
+  Können Sie mir helfen, dieses Formular [auszufüllen]? | заполнить | Вы поможете мне заполнить этот бланк?
+  Bitte [füllen] Sie beide Seiten [aus]. | заполните | Пожалуйста, заполните обе страницы.
+  Ich habe das Formular falsch [ausgefüllt] und brauche ein neues. | заполнил | Я неправильно заполнил бланк, нужен новый.
+  Vor der Untersuchung müssen Sie einen Fragebogen [ausfüllen]. | заполнить | Перед обследованием нужно заполнить анкету.
+  Meine Tochter [füllt] für mich immer die Papiere [aus]. | заполняет | Дочь всегда заполняет за меня бумаги.
+  Der Antrag ist nicht vollständig [ausgefüllt]. | заполнено | Заявление заполнено не полностью.

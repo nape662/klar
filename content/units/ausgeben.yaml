@@ -1,0 +1,24 @@
+id: ausgeben
+head: Geld ausgeben
+pos: verb
+ru: тратить деньги
+forms_line: gibt aus · gab aus · hat ausgegeben
+gov: 'für + Akk.'
+explain: |-
+  *Ich gebe einen aus!* — я угощаю! (выпивкой)
+examples: |
+  Carola gibt viel Geld für ihr Hobby aus. | Карола тратит много денег на своё хобби.
+  Wie viel hast du ausgegeben? | Сколько ты потратил?
+pick: тратить деньги
+distractors: копить деньги | зарабатывать деньги | считать деньги | прятать деньги | одалживать деньги
+forms: ausgeben ausgegeben gebe gibst gibt geben gab gaben aus auszugeben ausgibt ausgebe
+syn: zahlen, bezahlen, bezahlt, verbrauchen, verbraucht
+sentences: |
+  Ich möchte nicht mehr als 50 Euro [ausgeben]. | потратить | Я не хочу тратить больше 50 евро.
+  Im Urlaub haben wir viel Geld [ausgegeben]. | потратили | В отпуске мы потратили много денег.
+  Er [gibt] sein ganzes Geld für Autos [aus]. | тратит | Он тратит все деньги на машины.
+  Wie viel [geben] Sie im Monat für Essen [aus]? | тратите | Сколько вы тратите в месяц на еду?
+  Sie spart lieber, als Geld [auszugeben]. | тратить | Она лучше накопит, чем потратит.
+  Gestern habe ich im Supermarkt 80 Euro [ausgegeben]. | потратил | Вчера я потратил в супермаркете 80 евро.
+aux: |
+  Sie gibt viel Geld [p:für] Bücher aus. | Она тратит много денег на книги.

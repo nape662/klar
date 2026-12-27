@@ -1,0 +1,24 @@
+id: streiten
+head: sich streiten
+pos: verb
+ru: ссориться, спорить
+forms_line: streitet sich · stritt sich · hat sich gestritten
+gov: 'mit + Dat. (с кем) über / um + Akk. (о чём)'
+explain: |-
+  Ссора — *der Streit*.
+examples: |
+  Die Kinder streiten sich oft. | Дети часто ссорятся.
+  Wir haben uns gestern gestritten. | Мы вчера поссорились.
+pick: ссориться
+distractors: мириться | знакомиться | обниматься | прощаться | стесняться
+forms: streiten streite streitest streitet stritt stritten gestritten
+syn: zanken, diskutieren, kämpfen
+sentences: |
+  Meine Nachbarn [streiten] sich jeden Abend. | ссорятся | Мои соседи ссорятся каждый вечер.
+  Wir haben uns wegen des Geldes [gestritten]. | поссорились | Мы поссорились из-за денег.
+  Hört auf, euch zu [streiten]! | ссориться | Перестаньте ссориться!
+  Er [streitet] sich oft [p:mit] seinem Bruder. | ссорится | Он часто ссорится с братом.
+  Darüber kann man lange [streiten]. | спорить, st… | Об этом можно долго спорить.
+  Sie haben sich [gestritten] und reden nicht mehr miteinander. | поссорились | Они поссорились и больше не разговаривают.
+aux: |
+  Ich will mich nicht [p:mit] dir streiten. | Я не хочу с тобой ссориться.

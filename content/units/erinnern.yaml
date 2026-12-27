@@ -1,0 +1,24 @@
+id: erinnern
+head: sich an etwas erinnern
+pos: verb
+ru: помнить, вспоминать о чём-либо
+forms_line: erinnert sich · erinnerte sich · hat sich erinnert
+gov: 'an + Akk.'
+explain: |-
+  Без *sich* — напоминать: *Erinnere mich an den Termin!*
+examples: |
+  Ich erinnere mich noch genau an Francescos Vater. | Я ещё хорошо помню отца Франческо.
+  Erinnerst du dich an unseren ersten Urlaub? | Ты помнишь наш первый отпуск?
+pick: вспоминать о чём-либо
+distractors: забывать о чём-либо | мечтать о чём-либо | спорить о чём-либо | заботиться о чём-либо | сообщать о чём-либо
+forms: erinnern erinnere erinnerst erinnert erinnerte erinnerten
+sentences: |
+  Ich kann mich nicht an seinen Namen [erinnern]. | вспомнить | Не могу вспомнить, как его зовут.
+  [Erinnerst] du dich noch an unsere alte Lehrerin? | помнишь | Ты ещё помнишь нашу старую учительницу?
+  Oma [erinnert] sich gern an ihre Hochzeit. | вспоминает | Бабушка любит вспоминать свою свадьбу.
+  Ich [erinnere] mich gut [p:an] diesen Tag. | помню | Я хорошо помню этот день.
+  Er hat sich plötzlich an den Termin [erinnert]. | вспомнил | Он вдруг вспомнил о назначенной встрече.
+  Wir [erinnern] uns noch gut an die Reise nach Rom. | помним | Мы ещё хорошо помним поездку в Рим.
+aux: |
+  Ich erinnere mich gern [p:an] meine Kindheit. | Я люблю вспоминать своё детство.
+  Sie erinnert [r:sich] nicht an mich. | Она меня не помнит. | возвратное местоимение

@@ -1,0 +1,21 @@
+id: nacherzaehlen
+head: nacherzählen
+pos: verb
+ru: пересказывать
+forms_line: erzählt nach · erzählte nach · hat nacherzählt
+explain: |-
+  Своими словами — то, что услышал, прочитал или увидел.
+parts: 'nach (вслед, после) + erzählen (рассказывать)'
+examples: |
+  Kannst du mir die Geschichte kurz nacherzählen? | Можешь коротко пересказать мне эту историю?
+  Er erzählt den Film nach. | Он пересказывает фильм.
+distractors: рассчитывать | переспрашивать | пересчитывать | выдумывать | переводить
+forms: nacherzählen nacherzählt erzähle erzählst erzählt erzählen erzählte erzählten nacherzähle nacherzählst nachzuerzählen
+syn: erzählen, wiedergeben, zusammenfassen, zusammengefasst
+sentences: |
+  Lest den Text und [erzählt] ihn dann mit eigenen Worten [nach]. | перескажите | Прочитайте текст, а потом перескажите его своими словами.
+  Kannst du mir den Film kurz [nacherzählen]? Ich habe ihn nicht gesehen. | пересказать | Можешь коротко пересказать мне фильм? Я его не видел.
+  Die Schüler müssen die Geschichte [nacherzählen]. | пересказать | Ученики должны пересказать историю.
+  Meine Tochter hat mir das ganze Buch [nacherzählt]. | пересказала | Дочь пересказала мне всю книгу.
+  Es ist schwer, einen Witz auf Deutsch [nachzuerzählen]. | пересказать | Трудно пересказать анекдот по-немецки.
+  Sie [erzählt] mir jede Folge ihrer Lieblingsserie [nach]. | пересказывает | Она пересказывает мне каждую серию своего любимого сериала.

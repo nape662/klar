@@ -1,0 +1,24 @@
+id: ufer
+head: das Ufer
+pos: noun
+ru: берег (реки, озера)
+forms_line: мн. ч. die Ufer
+explain: |-
+  На берегу — *am Ufer*. Берег моря — *die Küste*, пляж — *der Strand*.
+examples: |
+  Er schwimmt ans Ufer zurück. | Он плывёт обратно к берегу.
+  Das Hotel liegt direkt am Ufer. | Отель стоит прямо на берегу.
+pick: берег
+distractors: мост | волна | остров | дно | течение
+forms: Ufer Ufers Ufern
+syn: Strand
+sentences: |
+  Am [Ufer] des Rheins kann man schön spazieren gehen. | берег | По берегу Рейна приятно гулять.
+  Das Boot liegt am [Ufer]. | берег реки, озера | Лодка стоит у берега.
+  Sie ist bis zum anderen [Ufer] geschwommen. | берег | Она доплыла до другого берега.
+  Am [Ufer] des Sees stehen viele Bäume. | берег | На берегу озера растёт много деревьев.
+  Unser Zelt stand direkt am [Ufer]. | берег реки, озера | Наша палатка стояла прямо на берегу.
+  Der Fluss ist hier breit, man sieht das andere [Ufer] kaum. | берег | Река здесь широкая, другой берег едва виден.
+aux: |
+  Siehst du [a:das] Ufer auf der anderen Seite? | Видишь берег на той стороне?
+image: Category:Staffelsee

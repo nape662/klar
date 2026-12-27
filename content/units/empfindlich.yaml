@@ -1,0 +1,23 @@
+id: empfindlich
+head: empfindlich
+pos: adj
+ru: чувствительный
+gov: 'gegen + Akk.'
+explain: |-
+  О коже, зубах, технике. О человеке — обидчивый.
+parts: 'empfinden (ощущать) + -lich'
+examples: |
+  Meine Haut ist sehr empfindlich. | У меня очень чувствительная кожа.
+  Sei nicht so empfindlich, das war nur ein Witz! | Не будь таким обидчивым, это просто шутка!
+distractors: чувственный | равнодушный | рекомендованный | терпеливый | крепкий
+forms: adj empfindlich empfindlicher empfindlichst
+syn: sensibel
+sentences: |
+  Ich brauche eine Creme für [empfindliche] Haut. | чувствительный, e… | Мне нужен крем для чувствительной кожи.
+  Meine Zähne sind [empfindlich], ich kann kein Eis essen. | чувствительный, e… | У меня чувствительные зубы, я не могу есть мороженое.
+  Sei nicht so [empfindlich], ich habe doch nur Spaß gemacht! | обидчивый, e… | Не будь таким обидчивым, я же просто пошутил!
+  Vorsicht mit der Kamera, sie ist sehr [empfindlich]. | чувствительный, e… | Осторожнее с камерой, её легко повредить.
+  Meine Augen sind [empfindlich], ich trage immer eine Sonnenbrille. | чувствительный, e… | У меня чувствительные глаза, я всегда ношу тёмные очки.
+  Ein weißes Sofa ist mit Kindern zu [empfindlich]. | чувствительный (маркий), e… | Белый диван при детях — вещь слишком маркая.
+aux: |
+  Diese Pflanze ist empfindlich [p:gegen/gegenüber] Kälte. | Это растение чувствительно к холоду.

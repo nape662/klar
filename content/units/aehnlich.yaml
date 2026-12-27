@@ -1,0 +1,23 @@
+id: aehnlich
+head: jemandem ähnlich sein
+pos: adj
+ru: похожий на кого-либо
+gov: '+ Dat.: Er ist seinem Vater ähnlich'
+explain: |-
+  Без предлога: *dem Vater ähnlich*. Похоже выглядеть — *ähnlich sehen*.
+examples: |
+  Oleg sieht seinem Bruder sehr ähnlich. | Олег очень похож на брата.
+  Ich hatte ein ähnliches Problem. | У меня была похожая проблема.
+pick: похожий на кого-либо
+distractors: злой на кого-либо | одинаковый для всех | чужой для кого-либо | влюблённый в кого-либо | недовольный кем-либо
+forms: adj ähnlich ähnlicher ähnlichst
+syn: gleich, vergleichbar
+sentences: |
+  Die Schwestern sehen sich sehr [ähnlich]. | похожий | Сёстры очень похожи друг на друга.
+  Meine Tochter ist mir [ähnlich]: Sie redet auch gern. | похожий | Дочь похожа на меня: тоже любит поговорить.
+  Wir haben einen [ähnlichen] Geschmack. | похожий | У нас похожие вкусы.
+  Mir ist etwas [Ähnliches] passiert. | похожее | Со мной случилось нечто похожее.
+  Spanisch und Italienisch sind sich ziemlich [ähnlich]. | похожий | Испанский и итальянский довольно похожи.
+  Haben Sie diese Jacke in einer [ähnlichen] Farbe? | похожий | У вас есть эта куртка похожего цвета?
+aux: |
+  Er ist [a:dem] Vater sehr ähnlich. | Он очень похож на отца.

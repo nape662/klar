@@ -1,0 +1,20 @@
+id: dringend
+head: dringend
+pos: adj
+ru: срочный
+explain: |-
+  Нужно ещё вчера.
+examples: |
+  Bitte kommen Sie schnell. Es ist dringend. | Пожалуйста, приезжайте скорее. Это срочно.
+  Ich brauche dringend Urlaub. | Мне срочно нужен отпуск.
+pick: срочный
+distractors: важный | секретный | трудный | обычный | точный
+forms: adj dringend dringender dringendst
+syn: eilig, sofort, unbedingt, schnell, wichtig
+sentences: |
+  Rufen Sie mich bitte zurück, es ist [dringend]! | срочный, d… | Перезвоните мне, пожалуйста, это срочно!
+  Wir suchen [dringend] eine neue Wohnung. | срочно, d… | Мы срочно ищем новую квартиру.
+  Ich brauche [dringend] einen Termin beim Zahnarzt. | срочно, d… | Мне срочно нужно к зубному.
+  Entschuldigen Sie, ich habe eine [dringende] Frage. | срочный, d… | Извините, у меня срочный вопрос.
+  Das Dach muss [dringend] repariert werden. | срочно, d… | Крышу нужно срочно чинить.
+  Der Chef ist nur in [dringenden] Fällen erreichbar. | срочный, d… | С начальником можно связаться только в срочных случаях.

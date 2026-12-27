@@ -1,0 +1,23 @@
+id: ehrlich
+head: ehrlich
+pos: adj
+ru: честный
+gov: 'zu + Dat.'
+explain: |-
+  *Ehrlich gesagt* — честно говоря. *Ehrlich?* — правда?
+parts: 'die Ehre (честь) + -lich'
+examples: |
+  Ehrlich gesagt habe ich keine Lust. | Честно говоря, мне не хочется.
+  Bitte sei in dieser Sache ehrlich. | Пожалуйста, будь честен в этом деле.
+distractors: добрый | гордый | строгий | серьёзный | почётный
+forms: adj ehrlich ehrlicher ehrlichst
+syn: offen, aufrichtig
+sentences: |
+  [Ehrlich] gesagt, der Film war langweilig. | честно | Честно говоря, фильм был скучный.
+  Der [ehrliche] Mann hat das gefundene Geld zur Polizei gebracht. | честный | Честный мужчина отнёс найденные деньги в полицию.
+  Sag mir [ehrlich]: Gefällt dir mein Kleid? | честно | Скажи честно: тебе нравится моё платье?
+  Ich möchte eine [ehrliche] Antwort. | честный | Я хочу честного ответа.
+  Er lügt nie, er ist immer [ehrlich]. | честный | Он никогда не врёт, он всегда честный.
+  Gute Freunde müssen [ehrlich] sein. | честный | Хорошие друзья должны быть честными.
+aux: |
+  Du kannst ehrlich [p:zu/mit] mir sein. | Со мной ты можешь быть честным.

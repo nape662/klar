@@ -1,0 +1,23 @@
+id: lohnen
+head: sich lohnen
+pos: verb
+ru: стоить того, окупаться
+forms_line: lohnt sich · lohnte sich · hat sich gelohnt
+explain: |-
+  Внутри *der Lohn* — зарплата, награда: усилия вознаграждаются.
+examples: |
+  Für drei Tage zu meinen Eltern fahren lohnt sich nicht. Es ist zu weit. | Ехать к родителям на три дня нет смысла. Слишком далеко.
+  Die Reparatur lohnt sich nicht mehr. | Чинить уже нет смысла.
+pick: стоить того
+distractors: стоить дорого | кончиться плохо | казаться сложным | остаться прежним | быть даром
+forms: lohnen lohnt lohnte lohnten gelohnt
+syn: wert, rentieren, rentiert
+sentences: |
+  Der Film ist toll, es [lohnt] sich, ihn zu sehen. | стоит того | Фильм отличный, его стоит посмотреть.
+  Das Auto ist zu alt, eine Reparatur [lohnt] sich nicht. | стоит того | Машина слишком старая, ремонт того не стоит.
+  Die lange Reise hat sich [gelohnt]. | стоила того | Долгая поездка того стоила.
+  [Lohnt] es sich, so früh aufzustehen? | стоит ли | Стоит ли вставать так рано?
+  Fleiß muss sich [lohnen]. | окупаться | Усердие должно окупаться.
+  Für nur einen Tag [lohnt] sich das Hotel nicht. | стоит того | Ради одного дня гостиница того не стоит.
+aux: |
+  Das Warten hat [r:sich] gelohnt. | Ждать стоило. | возвратное местоимение

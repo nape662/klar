@@ -1,0 +1,22 @@
+id: absagen
+head: etwas absagen
+pos: verb
+ru: отменять что-либо (встречу, визит)
+forms_line: sagt ab · sagte ab · hat abgesagt
+explain: |-
+  Перенести на другой день — *verschieben*.
+parts: 'ab (прочь) + sagen (говорить)'
+examples: |
+  Ich muss unser Treffen leider absagen, ich bin krank. | К сожалению, мне придётся отменить нашу встречу, я заболел.
+  Das Konzert wurde abgesagt. | Концерт отменили.
+pick: отменять что-либо
+distractors: обещать что-либо | переносить что-либо | подтверждать что-либо | договариваться о чём-либо | пересказывать что-либо
+forms: absagen abgesagt sage sagst sagt sagen sagte sagten ab abzusagen absage absagt
+syn: streichen, gestrichen, stornieren, storniert, canceln
+sentences: |
+  Ich bin krank und muss den Termin leider [absagen]. | отменить | Я заболел и вынужден, к сожалению, отменить встречу.
+  Das Fußballspiel wurde wegen Regen [abgesagt]. | отменён | Футбольный матч отменили из-за дождя.
+  Sie [sagt] immer im letzten Moment [ab]. | отменяет, отказывается | Она всегда отказывается в последний момент.
+  Warum hast du die Party [abgesagt]? | отменил | Почему ты отменил вечеринку?
+  Bitte [sagen] Sie den Termin rechtzeitig [ab]. | отмените | Пожалуйста, отмените запись заранее.
+  Es tut mir leid, aber ich muss für heute Abend [absagen]. | отказаться (от встречи) | Мне жаль, но сегодня вечером я не смогу.

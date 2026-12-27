@@ -1,0 +1,21 @@
+id: verhindern
+head: etwas verhindern
+pos: verb
+ru: предотвращать что-либо
+forms_line: verhindert · verhinderte · hat verhindert
+explain: |-
+  Не дать случиться. Обойти стороной — *vermeiden*, помешать — *stören*.
+examples: |
+  Wir konnten den Unfall nicht verhindern. | Мы не смогли предотвратить аварию.
+  Das müssen wir verhindern! | Этого нельзя допустить!
+pick: предотвращать что-либо
+distractors: ускорять что-либо | предсказывать что-либо | предлагать что-либо | вызывать что-либо | допускать что-либо
+forms: verhindern verhindere verhinderst verhindert verhinderte verhinderten
+syn: vermeiden, vermieden, stoppen, gestoppt
+sentences: |
+  Der Busfahrer hat schnell gebremst und so einen Unfall [verhindert]. | предотвратил | Водитель автобуса быстро затормозил и так предотвратил аварию.
+  Wir konnten den Streit leider nicht [verhindern]. | предотвратить | К сожалению, мы не смогли предотвратить ссору.
+  Wer sich oft die Hände wäscht, kann viele Krankheiten [verhindern]. | предотвратить | Кто часто моет руки, может предотвратить многие болезни.
+  Das Gitter [verhindert], dass Kinder in den Brunnen fallen. | не даёт (случиться) | Решётка не даёт детям упасть в колодец.
+  Die Polizei hat den Diebstahl [verhindert]. | предотвратила | Полиция предотвратила кражу.
+  Mit einem guten Schloss kann man Einbrüche [verhindern]. | предотвратить | Хороший замок помогает предотвратить взлом.

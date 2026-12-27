@@ -1,0 +1,21 @@
+id: gegend
+head: die Gegend
+pos: noun
+ru: местность, район
+forms_line: мн. ч. die Gegenden
+explain: |-
+  Граница неточная: «где-то тут». Район города официально — *der Stadtteil*.
+examples: |
+  Der Schwarzwald ist eine sehr schöne Gegend. | Шварцвальд — очень красивые места.
+  Kennst du die Gegend? | Ты знаешь эти места?
+pick: местность
+distractors: граница | противник | погода | дорога | площадь
+forms: Gegend Gegenden
+syn: Umgebung, Nähe, Region, Gebiet, Viertel
+sentences: |
+  Wir suchen eine Wohnung in einer ruhigen [Gegend]. | район, G… | Мы ищем квартиру в тихом районе.
+  Gibt es in dieser [Gegend] einen Supermarkt? | местность, G… | В этих местах есть супермаркет?
+  Die [Gegend] um den See ist wunderschön. | местность, G… | Места вокруг озера чудесные.
+  Ich bin nicht aus der [Gegend], ich kann Ihnen leider nicht helfen. | местность, G… | Я не местный, к сожалению, не могу вам помочь.
+  In unserer [Gegend] regnet es oft. | местность, G… | В наших краях часто идут дожди.
+  Am Sonntag fahren wir gern mit dem Rad durch die [Gegend]. | местность, G… | По воскресеньям мы любим кататься на велосипедах по округе.

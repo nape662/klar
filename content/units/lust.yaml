@@ -1,0 +1,24 @@
+id: lust
+head: Lust auf etwas haben
+pos: phrase
+ru: хотеть чего-либо (по настроению)
+forms_line: hat Lust · hatte Lust · hat Lust gehabt
+gov: 'auf + Akk. / zu + Infinitiv'
+explain: |-
+  Говори, на что именно: голое *Ich habe Lust* может прозвучать двусмысленно.
+examples: |
+  Hast du Lust auf einen Tee? | Хочешь чаю?
+  Ich habe heute keine Lust zu kochen. | Мне сегодня неохота готовить.
+pick: хотеть чего-либо
+distractors: бояться чего-либо | достигать чего-либо | стыдиться чего-либо | лишиться чего-либо | избегать чего-либо
+forms: Lust haben habe hast hat hatte hättest gehabt
+syn: Appetit
+sentences: |
+  [Hast/Hättest] du [Lust] auf einen Spaziergang? | хочешь | Хочешь прогуляться?
+  Ich [habe] heute keine [Lust] zu kochen. | хочется | Мне сегодня не хочется готовить.
+  Es ist so heiß, ich habe [Lust] [p:auf] ein Eis. | хочется | Так жарко, мне хочется мороженого.
+  Hättest du [Lust], am Samstag ins Kino zu gehen? | желание | Не хочешь в субботу сходить в кино?
+  Er [hat] nie [Lust] aufzuräumen. | хочется | Ему никогда не хочется убираться.
+  Nach der Arbeit habe ich oft keine [Lust] mehr [p:auf] Sport. | хочется | После работы мне часто уже не хочется заниматься спортом.
+aux: |
+  Habt ihr Lust [p:auf] Pizza? | Хотите пиццы?

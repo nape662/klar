@@ -1,0 +1,24 @@
+id: werkstatt
+head: die Werkstatt
+pos: noun
+ru: мастерская, автосервис
+forms_line: мн. ч. die Werkstätten
+explain: |-
+  Про машину обычно говорят просто: *Das Auto ist in der Werkstatt.*
+parts: 'das Werk (работа) + die Statt (место)'
+examples: |
+  Mein Wagen ist zurzeit in der Werkstatt. | Моя машина сейчас в сервисе.
+  Die Werkstatt hat bis 18 Uhr offen. | Мастерская открыта до шести вечера.
+pick: мастерская
+distractors: заправка | стоянка | стройка | свалка | прихожая
+forms: Werkstatt Werkstätten
+syn: Garage
+sentences: |
+  Die Bremsen sind kaputt, das Auto muss in die [Werkstatt]. | мастерская, автосервис | Тормоза сломались, машину надо в сервис.
+  Kennst du eine gute [Werkstatt] für Fahrräder? | мастерская | Знаешь хорошую веломастерскую?
+  Die [Werkstatt] hat angerufen: Das Auto ist fertig. | мастерская, автосервис | Звонили из сервиса: машина готова.
+  Mein Opa hatte im Keller eine kleine [Werkstatt]. | мастерская | У дедушки в подвале была маленькая мастерская.
+  In dieser [Werkstatt] kostet der Ölwechsel nur 80 Euro. | мастерская, автосервис | В этом сервисе замена масла стоит всего 80 евро.
+  Er vergleicht die Preise von drei [Werkstätten]. | мастерские | Он сравнивает цены трёх мастерских.
+aux: |
+  Ich bringe das Auto in [a:die] Werkstatt. | Я отвезу машину в сервис.

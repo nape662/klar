@@ -1,0 +1,23 @@
+id: gebuehr
+head: die Gebühr
+pos: noun
+ru: сбор, плата (за услугу ведомства, банка)
+forms_line: мн. ч. die Gebühren
+explain: |-
+  Платишь ведомству или банку. Цена товара — *der Preis*.
+examples: |
+  Die Gebühr liegt bei 60 Euro. | Сбор составляет 60 евро.
+  Das Konto ist ohne Gebühren. | Счёт без комиссии.
+pick: сбор
+distractors: скидка | зарплата | долг | сдача | прибыль
+forms: Gebühr Gebühren
+syn: Kosten, Preis
+sentences: |
+  Für den neuen Pass müssen Sie eine [Gebühr] bezahlen. | сбор, G… | За новый паспорт нужно заплатить сбор.
+  Die [Gebühr] für den Kurs beträgt 120 Euro. | плата, G… | Плата за курс составляет 120 евро.
+  Meine Bank nimmt keine [Gebühren] für das Konto. | плата, комиссия (мн. ч.) | Мой банк не берёт комиссию за ведение счёта.
+  Wer das Buch zu spät zurückgibt, zahlt eine [Gebühr]. | сбор, G… | Кто поздно возвращает книгу, платит сбор.
+  Die [Gebühren] für den Müll sind wieder gestiegen. | сборы, G… | Сборы за вывоз мусора опять выросли.
+  Gegen eine kleine [Gebühr] können Sie hier parken. | плата, G… | За небольшую плату здесь можно припарковаться.
+aux: |
+  Haben Sie [a:die] Gebühr schon bezahlt? | Вы уже оплатили сбор?

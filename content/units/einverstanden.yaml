@@ -1,0 +1,23 @@
+id: einverstanden
+head: mit etwas einverstanden sein
+pos: adj
+ru: согласный с чем-либо
+gov: 'mit + Dat.'
+explain: |-
+  Одно слово в ответ: *Einverstanden!* — договорились!
+examples: |
+  Bist du einverstanden, wenn wir bald nach Hause gehen? | Ты не против, если мы скоро пойдём домой?
+  Ich bin mit dem Preis einverstanden. | Цена меня устраивает.
+pick: согласный с чем-либо
+distractors: знакомый с чем-либо | связанный с чем-либо | понятный для всех | незнакомый с чем-либо | равный чему-либо
+forms: einverstanden
+syn: okay, zufrieden, ok
+sentences: |
+  Wir treffen uns um acht. Bist du [einverstanden]? | согласный | Встречаемся в восемь. Ты согласен?
+  Mein Vermieter ist mit dem Hund nicht [einverstanden]. | согласный | Хозяин квартиры не согласен на собаку.
+  Wenn alle [einverstanden] sind, fangen wir an. | согласный | Если все согласны, начинаем.
+  Ich bin [p:mit] diesem Plan [einverstanden]. | согласный | Я согласен с этим планом.
+  „Du kochst, ich spüle ab.“ – „[Einverstanden]!“ | согласен, договорились, ei… | — Ты готовишь, я мою посуду. — Договорились!
+  Seine Eltern waren mit der Hochzeit [einverstanden]. | согласный | Его родители были согласны на свадьбу.
+aux: |
+  Sind Sie [p:mit] dem Termin einverstanden? | Вас устраивает это время?

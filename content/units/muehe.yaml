@@ -1,0 +1,25 @@
+id: muehe
+head: sich Mühe geben
+pos: phrase
+ru: стараться, прилагать усилия
+forms_line: gibt sich Mühe · gab sich Mühe · hat sich Mühe gegeben
+gov: 'sich (Dat.): ich gebe mir Mühe'
+explain: |-
+  Дословно «давать себе труд». *Danke für Ihre Mühe!* — спасибо за хлопоты!
+examples: |
+  Er gibt sich in der Schule viel Mühe. | Он очень старается в школе.
+  Mit ein bisschen mehr Mühe können wir das schaffen. | Если ещё немного постараться, мы справимся.
+pick: стараться
+distractors: уставать | отдыхать | сдаваться | скучать | сомневаться
+forms: Mühe Mühen geben gebe gibst gibt gib gab gegeben
+syn: Arbeit, Hilfe
+sentences: |
+  Du musst dir mehr [Mühe] [geben], dann schaffst du die Prüfung. | стараться | Тебе нужно больше стараться, тогда сдашь экзамен.
+  Sie hat sich beim Kochen viel [Mühe] [gegeben]. | стараться | Она очень старалась, когда готовила.
+  Danke für das schöne Fest, ihr habt euch viel [Mühe] [gegeben]! | стараться | Спасибо за прекрасный праздник, вы так постарались!
+  Der Schüler [gibt] sich keine [Mühe]. | стараться | Этот ученик совсем не старается.
+  Ich [gebe] mir [Mühe], langsam und klar zu sprechen. | стараться | Я стараюсь говорить медленно и чётко.
+  Vielen Dank für Ihre [Mühe]! | хлопоты, труд | Большое спасибо за ваши хлопоты!
+aux: |
+  Ich gebe [r:mir] wirklich Mühe! | Я правда стараюсь! | возвратное местоимение
+  Er hat [r:sich] viel Mühe gegeben. | Он очень постарался. | возвратное местоимение

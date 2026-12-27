@@ -1,0 +1,21 @@
+id: merkwuerdig
+head: merkwürdig
+pos: adj
+ru: странный
+explain: |-
+  Чуть загадочнее, чем *komisch*.
+parts: 'merken (заметить) + würdig (достойный): «достойный внимания»'
+examples: |
+  Das ist eine merkwürdige Geschichte. | Это странная история.
+  Ich hatte einen merkwürdigen Traum. | Мне приснился странный сон.
+pick: странный
+distractors: забывчивый | известный | достойный | внимательный | скучный
+forms: adj merkwürdig merkwürdiger merkwürdigst
+syn: komisch, seltsam, sonderbar, eigenartig
+sentences: |
+  Das Auto macht ein [merkwürdiges] Geräusch. | странный, m… | Машина издаёт странный звук.
+  Es ist [merkwürdig], dass er nicht anruft. | странный, m… | Странно, что он не звонит.
+  Heute Nacht hatte ich einen [merkwürdigen] Traum. | странный, m… | Сегодня ночью мне приснился странный сон.
+  Die Suppe schmeckt irgendwie [merkwürdig]. | странный, m… | У супа какой-то странный вкус.
+  Ich habe einen [merkwürdigen] Brief bekommen, ohne Absender. | странный, m… | Я получил странное письмо без отправителя.
+  Er hat mich so [merkwürdig] angesehen. | странно, m… | Он так странно на меня посмотрел.

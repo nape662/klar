@@ -1,0 +1,22 @@
+id: erledigen
+head: etwas erledigen
+pos: verb
+ru: сделать, уладить (дело)
+forms_line: erledigt · erledigte · hat erledigt
+gov: '+ Akk.'
+explain: |-
+  То, что можно вычеркнуть из списка. *Erledigt!* — готово!
+examples: |
+  Diese zwei Pakete müssen zur Post. Könntest du das für mich erledigen? | Эти две посылки нужно отнести на почту. Мог бы ты сделать это за меня?
+  Das ist schon erledigt. | Это уже сделано.
+pick: уладить дело
+distractors: начать дело | освободить место | объяснить правило | пережить событие | разрешить спор
+forms: erledigen erledige erledigst erledigt erledigte erledigten
+syn: machen, gemacht, tun, getan, gelöst
+sentences: |
+  Ich muss heute in der Stadt noch etwas [erledigen]. | сделать, уладить, e… | Мне сегодня в городе нужно ещё уладить одно дело.
+  Kannst du den Einkauf für mich [erledigen]? | сделать, e… | Можешь сделать за меня покупки?
+  Hast du alles [erledigt], was auf der Liste steht? | сделал, e… | Ты сделал всё, что в списке?
+  Keine Sorge, ich [erledige] das morgen früh. | сделаю, улажу, e… | Не волнуйся, я улажу это завтра утром.
+  Am Vormittag [erledigt] sie die Post, danach hat sie frei. | делает, разбирает, e… | До обеда она разбирает почту, а потом свободна.
+  Die Papiere sind fertig, das Problem ist [erledigt]. | улажено, e… | Бумаги готовы, проблема улажена.

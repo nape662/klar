@@ -1,0 +1,21 @@
+id: giessen
+head: etwas gießen
+pos: verb
+ru: поливать; лить, наливать
+forms_line: gießt · goss · hat gegossen
+explain: |-
+  *Es gießt!* — льёт как из ведра.
+examples: |
+  Es hat nicht geregnet. Ich muss meine Blumen gießen. | Дождя не было. Мне нужно полить цветы.
+  Sie gießt Milch in den Kaffee. | Она наливает молоко в кофе.
+pick: поливать
+distractors: сажать | рвать | сеять | сушить | удобрять
+forms: gießen gieße gießt goss gossen gegossen gieß
+syn: schütten, geschüttet, bewässern, tun
+sentences: |
+  Im Sommer muss man die Blumen jeden Tag [gießen]. | поливать | Летом цветы нужно поливать каждый день.
+  Hast du die Pflanzen schon [gegossen]? | полил | Ты уже полил растения?
+  Die Nachbarin [gießt] unsere Tomaten, wenn wir weg sind. | поливает | Соседка поливает наши помидоры, когда нас нет.
+  Ich [gieße] mir noch etwas Milch in den Kaffee. | наливаю | Я подолью себе ещё немного молока в кофе.
+  Nimm einen Schirm, es [gießt]! | льёт как из ведра, g… | Возьми зонт, льёт как из ведра!
+  [Gieß/Gieße] den Kaktus bitte nur einmal im Monat. | поливай | Кактус поливай, пожалуйста, только раз в месяц.

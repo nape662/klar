@@ -1,0 +1,22 @@
+id: erleichtert
+head: erleichtert
+pos: adj
+ru: чувствующий облегчение
+gov: 'über + Akk.'
+explain: |-
+  Когда камень упал с души.
+parts: 'leicht (лёгкий) → er-leicht-ert'
+examples: |
+  Ich bin erleichtert, dass alles so gut geklappt hat. | У меня гора с плеч, что всё так хорошо получилось.
+  Sie atmete erleichtert auf. | Она вздохнула с облегчением.
+pick: с облегчением
+distractors: с разочарованием | с раздражением | с удивлением | с сожалением | с отвращением
+forms: adj erleichtert erleichterter
+syn: froh, glücklich
+sentences: |
+  Der Test war negativ. Wir waren alle [erleichtert]. | облегчение (прил.) | Тест отрицательный. Мы все вздохнули с облегчением.
+  „Zum Glück ist nichts passiert“, sagte sie [erleichtert]. | с облегчением | «К счастью, ничего не случилось», — сказала она с облегчением.
+  Ich bin [erleichtert], dass du gut angekommen bist. | облегчение (прил.), erl… | У меня гора с плеч, что ты хорошо доехал.
+  Nach der Prüfung war er müde, aber [erleichtert]. | облегчение (прил.), erl… | После экзамена он был уставшим, но у него отлегло от сердца.
+  Der Schlüssel war doch in der Tasche! [Erleichtert] machte er die Tür auf. | с облегчением | Ключ всё-таки был в сумке! С облегчением он открыл дверь.
+  Du kannst dir nicht vorstellen, wie [erleichtert] ich bin! | облегчение (прил.), erl… | Ты не представляешь, какое это облегчение!

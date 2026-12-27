@@ -1,0 +1,24 @@
+id: unterschied
+head: der Unterschied
+pos: noun
+ru: разница, различие
+forms_line: мн. ч. die Unterschiede
+gov: 'zwischen + Dat.'
+explain: |-
+  «Какая разница!» в смысле «всё равно» — *Ist doch egal!*
+examples: |
+  Können Sie mir sagen, was der Unterschied ist? | Можете сказать мне, в чём разница?
+  Das macht keinen Unterschied. | Это не имеет значения.
+pick: разница
+distractors: сходство | сравнение | расстояние | подпись | развод
+forms: Unterschied Unterschieds Unterschiedes Unterschiede Unterschieden
+syn: Differenz, Gegensatz
+sentences: |
+  Zwischen den zwei Hotels gibt es einen großen [Unterschied]. | разница | Между этими двумя отелями большая разница.
+  Kannst du mir den [Unterschied] erklären? | разница | Можешь объяснить мне разницу?
+  Ich schmecke keinen [Unterschied] zwischen den beiden Weinen. | разница | Я не чувствую разницы между этими двумя винами.
+  Beim Preis gibt es fast keinen [Unterschied]. | разница | В цене почти нет разницы.
+  Im [Unterschied] zu meinem Bruder koche ich gern. | «в отличие от» | В отличие от брата, я люблю готовить.
+  Wo sind die [Unterschiede] zwischen den beiden Bildern? | различия | В чём различия между этими двумя картинками?
+aux: |
+  Was ist der Unterschied [p:zwischen] Kaffee und Espresso? | В чём разница между кофе и эспрессо?

@@ -1,0 +1,21 @@
+id: streng
+head: streng
+pos: adj
+ru: строгий
+gov: 'zu / mit + Dat.'
+explain: |-
+  *Streng verboten!* — строго воспрещается!
+examples: |
+  Unsere Tochter hat einen sehr strengen Lehrer. | У нашей дочери очень строгий учитель.
+  Rauchen ist hier streng verboten. | Курить здесь строго запрещено.
+pick: строгий
+distractors: сильный | добрый | справедливый | странный | сердитый
+forms: adj streng strenger strengst
+syn: hart
+sentences: |
+  Unsere Lehrerin war [streng], aber gerecht. | строгий | Наша учительница была строгой, но справедливой.
+  Das Betreten der Baustelle ist [streng] verboten. | строго | Вход на стройку строго запрещён.
+  Sei nicht so [streng] mit dem Kind! | строгий | Не будь так строг с ребёнком!
+  Der Arzt hat mir eine [strenge] Diät verordnet. | строгий | Врач прописал мне строгую диету.
+  In diesem Haus gibt es sehr [strenge] Regeln. | строгий | В этом доме очень строгие правила.
+  Früher waren die Eltern viel [strenger] als heute. | строже | Раньше родители были гораздо строже, чем сейчас.

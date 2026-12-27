@@ -1,0 +1,23 @@
+id: geheimnis
+head: das Geheimnis
+pos: noun
+ru: тайна, секрет
+forms_line: мн. ч. die Geheimnisse
+explain: |-
+  Тайный — *geheim*.
+examples: |
+  Das kann ich dir nicht sagen. Das ist ein Geheimnis. | Этого я тебе сказать не могу. Это секрет.
+  Das ist kein Geheimnis. | Это не секрет.
+pick: тайна
+distractors: правда | загадка | сплетня | ошибка | мечта
+forms: Geheimnis Geheimnisse Geheimnissen Geheimnisses
+syn: Rätsel
+sentences: |
+  Ich verrate dir ein [Geheimnis], aber sag es keinem! | тайна, секрет | Открою тебе секрет, только никому не говори!
+  Das Rezept bleibt mein [Geheimnis]. | тайна, секрет | Рецепт останется моей тайной.
+  Gute Freunde haben keine [Geheimnisse] voreinander. | тайны, секреты | У хороших друзей нет секретов друг от друга.
+  Was ist das [Geheimnis] Ihres Erfolgs? | тайна, секрет | В чём секрет вашего успеха?
+  Er kann einfach kein [Geheimnis] für sich behalten. | тайна, секрет | Он просто не умеет хранить секреты.
+  Es ist kein [Geheimnis], dass sie sich nicht mögen. | тайна, секрет | Не секрет, что они друг друга недолюбливают.
+aux: |
+  Kennst du [a:das] Geheimnis? | Ты знаешь тайну?

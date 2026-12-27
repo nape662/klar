@@ -1,0 +1,24 @@
+id: stau
+head: der Stau
+pos: noun
+ru: пробка (на дороге)
+forms_line: мн. ч. die Staus
+gov: 'im Stau stehen'
+explain: |-
+  Пробка от бутылки — *der Korken*.
+examples: |
+  Wir standen eine Stunde im Stau. | Мы час простояли в пробке.
+  Auf der A3 ist Stau. | На автобане A3 пробка.
+pick: пробка на дороге
+distractors: авария на дороге | лужа на дороге | яма на дороге | лёд на дороге | знак на дороге
+forms: Stau Staus Staues
+syn: Verkehr
+sentences: |
+  Ich komme später, ich stehe im [Stau]. | пробка | Я приеду позже, стою в пробке.
+  Auf der Autobahn gibt es zehn Kilometer [Stau]. | пробка | На автобане пробка десять километров.
+  Fahr lieber früh los, dann gibt es keinen [Stau]. | пробка | Выезжай лучше пораньше, тогда не будет пробки.
+  Wegen des Unfalls hat sich ein langer [Stau] gebildet. | пробка | Из-за аварии образовалась длинная пробка.
+  Im Sommer sind die [Staus] besonders lang. | пробки | Летом пробки особенно длинные.
+  Im Radio haben sie vor einem [Stau] bei Ulm gewarnt. | пробка | По радио предупредили о пробке под Ульмом.
+aux: |
+  Wir stehen seit einer Stunde [p:im] Stau. | Мы уже час стоим в пробке. | предлог с артиклем

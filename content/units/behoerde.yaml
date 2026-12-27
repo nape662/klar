@@ -1,0 +1,23 @@
+id: behoerde
+head: die Behörde
+pos: noun
+ru: ведомство, госучреждение
+forms_line: мн. ч. die Behörden
+explain: |-
+  В разговоре чаще *das Amt*: *Ich muss aufs Amt.*
+examples: |
+  Sie erhalten ein Schreiben von der zuständigen Behörde. | Вы получите письмо из соответствующего ведомства.
+  Behörden schreiben gern Briefe. | Ведомства любят писать письма.
+pick: ведомство
+distractors: предприятие | больница | общежитие | управляющий | инвалидность
+forms: Behörde Behörden
+syn: Amt, Ämter
+sentences: |
+  Diese [Behörde] hat nur vormittags geöffnet. | ведомство, B… | Это ведомство открыто только до обеда.
+  Ich habe einen Brief von einer [Behörde] bekommen. | ведомство, B… | Я получил письмо из ведомства.
+  Bei den [Behörden] muss man oft lange warten. | ведомства, B… | В ведомствах часто приходится долго ждать.
+  Welche [Behörde] ist für den Führerschein zuständig? | ведомство, B… | Какое ведомство занимается водительскими правами?
+  Sie arbeitet seit zehn Jahren bei einer [Behörde]. | ведомство, B… | Она уже десять лет работает в госучреждении.
+  Viele [Behörden] sind jetzt auch online erreichbar. | ведомства, B… | Многие ведомства теперь доступны и онлайн.
+aux: |
+  Der Brief kommt von [a:der] Behörde. | Письмо пришло из ведомства.

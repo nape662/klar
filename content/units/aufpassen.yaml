@@ -1,0 +1,24 @@
+id: aufpassen
+head: auf jemanden aufpassen
+pos: verb
+ru: присматривать за кем-либо; быть внимательным
+forms_line: passt auf · passte auf · hat aufgepasst
+gov: 'auf + Akk.'
+explain: |-
+  *Pass auf!* — осторожно! *Pass auf dich auf!* — береги себя!
+examples: |
+  Ich muss zu Hause bleiben und auf die Kinder aufpassen. | Мне нужно остаться дома и присмотреть за детьми.
+  Wer passt auf die Kinder auf? | Кто присмотрит за детьми?
+pick: присматривать за кем-либо
+distractors: ухаживать за кем-либо | подглядывать за кем-либо | бежать за кем-либо | повторять за кем-либо | скучать по кому-либо
+forms: aufpassen aufgepasst passe passt passen pass passte passten auf aufzupassen aufpasse aufpasst
+syn: achten, geachtet, vorsichtig, kümmern, beobachten
+sentences: |
+  Können Sie kurz auf mein Gepäck [aufpassen]? | присмотреть | Можете присмотреть за моим багажом?
+  [Pass/Passt] [auf], da kommt ein Auto! | осторожно | Осторожно, машина едет!
+  Meine Mutter [passt] heute auf die Kinder [auf]. | присматривает | Сегодня за детьми присматривает моя мама.
+  In der Schule hat er nie [aufgepasst]. | был внимателен, слушал | В школе он никогда не слушал.
+  Du musst besser [aufpassen], sonst machst du Fehler. | быть внимательнее | Будь внимательнее, а то наделаешь ошибок.
+  Der Hund [passt] nachts auf das Haus [auf]. | сторожит, присматривает | Ночью собака сторожит дом.
+aux: |
+  Passt du heute [p:auf] den Hund auf? | Присмотришь сегодня за собакой?

@@ -1,0 +1,20 @@
+id: feucht
+head: feucht
+pos: adj
+ru: влажный, сырой
+explain: |-
+  Между *trocken* (сухой) и *nass* (мокрый).
+examples: |
+  Die Wäsche ist noch feucht. | Бельё ещё влажное.
+  Im Keller ist es feucht. | В подвале сыро.
+pick: влажный
+distractors: сухой | тёплый | грязный | скользкий | холодный
+forms: adj feucht feuchter feuchtest
+syn: nass
+sentences: |
+  Die Handtücher sind noch ein bisschen [feucht]. | влажный | Полотенца ещё немного влажные.
+  Wisch den Tisch bitte mit einem [feuchten] Tuch ab. | влажный | Протри, пожалуйста, стол влажной тряпкой.
+  Die Wand im Bad ist [feucht], da ist wohl ein Rohr kaputt. | сырой, влажный, f… | Стена в ванной сырая, видно, труба лопнула.
+  Im Herbst ist die Luft hier sehr [feucht]. | влажный | Осенью воздух здесь очень влажный.
+  Bei [feuchtem] Wetter tut ihm das Knie weh. | сырой, влажный, f… | В сырую погоду у него болит колено.
+  Zieh das T-Shirt nicht an, es ist noch [feucht]! | влажный, f… | Не надевай футболку, она ещё влажная!

@@ -1,0 +1,23 @@
+id: fortschritt
+head: der Fortschritt
+pos: noun
+ru: прогресс, успех (в учёбе)
+forms_line: мн. ч. die Fortschritte
+gov: 'Fortschritte machen'
+explain: |-
+  Об учёбе — во множественном числе: *Du machst Fortschritte!*
+parts: 'fort (вперёд, прочь) + der Schritt (шаг)'
+examples: |
+  Ich habe beim Deutschlernen große Fortschritte gemacht. | Я добился больших успехов в немецком.
+  Das ist schon ein Fortschritt. | Это уже прогресс.
+pick: прогресс
+distractors: отставание | поступок | перерыв | праздник | побег
+forms: Fortschritt Fortschritts Fortschrittes Fortschritte Fortschritten
+syn: Erfolg, Erfolge, Entwicklung
+sentences: |
+  Dein Deutsch wird immer besser, du machst große [Fortschritte]! | успехи, F… | Твой немецкий всё лучше, ты делаешь большие успехи!
+  Nach der Operation macht der Patient langsam [Fortschritte]. | успехи, F… | После операции пациент понемногу идёт на поправку.
+  Der technische [Fortschritt] verändert unser Leben. | прогресс, F… | Технический прогресс меняет нашу жизнь.
+  Gestern zwei Fehler, heute nur einer: Das ist ein [Fortschritt]! | прогресс, F… | Вчера две ошибки, сегодня только одна: это прогресс!
+  Die Lehrerin ist mit seinen [Fortschritten] zufrieden. | успехи, F… | Учительница довольна его успехами.
+  Ohne Übung gibt es keinen [Fortschritt]. | прогресс, F… | Без практики нет прогресса.

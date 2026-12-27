@@ -1,0 +1,24 @@
+id: wundern
+head: sich über etwas wundern
+pos: verb
+ru: удивляться чему-либо
+forms_line: wundert sich · wunderte sich · hat sich gewundert
+gov: 'über + Akk.'
+explain: |-
+  *Das wundert mich nicht!* — меня это не удивляет. Чудо — *das Wunder*.
+examples: |
+  Ich wundere mich, dass du schon so früh aus der Schule kommst. | Я удивляюсь, что ты так рано пришёл из школы.
+  Wundere dich nicht! | Не удивляйся!
+pick: удивляться чему-либо
+distractors: завидовать чему-либо | сочувствовать кому-либо | радоваться чему-либо | подражать кому-либо | мешать кому-либо
+forms: wundern wundere wunderst wundert wunderte wunderten gewundert
+syn: überraschen, überrascht, staunen, erstaunt
+sentences: |
+  Ich [wundere] mich, dass du schon wach bist. | удивляюсь | Удивительно, что ты уже не спишь.
+  Er hat sich [p:über] die hohe Rechnung [gewundert]. | удивился | Он удивился большому счёту.
+  Es [wundert] mich nicht, dass er zu spät kommt. | удивляет, w… | Меня не удивляет, что он опаздывает.
+  [Wundern] Sie sich nicht, die Klingel ist kaputt. | удивляйтесь | Не удивляйтесь, звонок сломан.
+  Alle haben sich [gewundert], wie schnell sie Deutsch gelernt hat. | удивились | Все удивились, как быстро она выучила немецкий.
+  Die Nachbarn werden sich [wundern], wenn sie das sehen! | удивятся | Вот соседи удивятся, когда это увидят!
+aux: |
+  Ich wundere mich [p:über] sein Verhalten. | Я удивляюсь его поведению.

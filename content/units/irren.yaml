@@ -1,0 +1,24 @@
+id: irren
+head: sich irren
+pos: verb
+ru: ошибаться, заблуждаться
+forms_line: irrt sich · irrte sich · hat sich geirrt
+gov: 'in + Dat.'
+explain: |-
+  Ошибка в мыслях. Ошибка в тексте — *einen Fehler machen*.
+examples: |
+  Du irrst dich. Das Auto war nicht grün, sondern rot. | Ты ошибаешься. Машина была не зелёная, а красная.
+  Sie irren sich! | Вы ошибаетесь!
+pick: ошибаться
+distractors: сомневаться | сердиться | оправдываться | теряться | удивляться
+forms: irren irre irrst irrt irrte irrten geirrt
+syn: täuschen, getäuscht, falsch, vertun, vertan
+sentences: |
+  Ich glaube, Sie [irren] sich. Ich heiße nicht Müller. | ошибаетесь, i… | Думаю, вы ошибаетесь. Моя фамилия не Мюллер.
+  Wenn ich mich nicht [irre], haben wir uns schon mal gesehen. | ошибаюсь, i… | Если не ошибаюсь, мы уже встречались.
+  Ich habe mich im Datum [geirrt]. | ошибся | Я ошибся датой.
+  Jeder kann sich mal [irren]. | ошибиться, i… | Каждый может ошибиться.
+  Du [irrst] dich, das war letztes Jahr. | ошибаешься, i… | Ты ошибаешься, это было в прошлом году.
+  Tut mir leid, ich habe mich in der Tür [geirrt]. | ошибся | Извините, я ошибся дверью.
+aux: |
+  Hier hast du [r:dich] geirrt. | Тут ты ошибся. | возвратное местоимение

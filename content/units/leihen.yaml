@@ -1,0 +1,24 @@
+id: leihen
+head: jemandem etwas leihen
+pos: verb
+ru: одалживать кому-либо или у кого-либо
+forms_line: leiht · lieh · hat geliehen
+gov: 'jemandem (Dat.) — дать; sich (Dat.) etwas von + Dat. — взять'
+explain: |-
+  Дать на время. Взять на время — *sich etwas leihen* или *ausleihen*.
+examples: |
+  Ich habe mir von meinem Bruder 50 Euro geliehen. | Я занял у брата 50 евро.
+  Ich habe mir das Fahrrad geliehen. | Я взял велосипед на время.
+pick: одалживать
+distractors: дарить | возвращать | продавать | терять | подсчитывать
+forms: leihen leihe leihst leiht lieh liehen geliehen leih ausleihen ausgeliehen
+syn: geben, gib, borgen, geborgt
+sentences: |
+  Kannst du mir bis morgen zwanzig Euro [leihen]? | одолжить | Можешь одолжить мне до завтра двадцать евро?
+  Ich habe meinem Nachbarn die Leiter [geliehen]. | одолжил | Я одолжил соседу стремянку.
+  Das ist nicht mein Auto, ich habe es nur [geliehen]. | взял на время | Это не моя машина, я взял её на время.
+  Er [leiht] sein Werkzeug nicht gern anderen Leuten. | одалживает | Он не любит одалживать свои инструменты.
+  Darf ich mir deinen Regenschirm [leihen]? | взять на время | Можно взять твой зонт на время?
+  [Leihst] du mir dein Fahrrad? | одолжишь | Одолжишь мне свой велосипед?
+aux: |
+  Leihst du [r:mir] deinen Stift? | Одолжишь мне ручку? | мне

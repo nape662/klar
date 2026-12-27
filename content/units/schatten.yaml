@@ -1,0 +1,22 @@
+id: schatten
+head: der Schatten
+pos: noun
+ru: тень
+forms_line: мн. ч. die Schatten
+explain: |-
+  В тени — *im Schatten*, на солнце — *in der Sonne*.
+examples: |
+  Komm, wir setzen uns in den Schatten. | Давай сядем в тень.
+  Gestern hatten wir 25 Grad im Schatten. | Вчера в тени было 25 градусов.
+distractors: свет | солнце | навес | прохлада | темнота
+forms: Schatten Schattens
+sentences: |
+  Hier ist es zu heiß, ich setze mich in den [Schatten]. | тень | Здесь слишком жарко, я сяду в тень.
+  Im [Schatten] unter dem Baum ist es kühler. | тень | В тени под деревом прохладнее.
+  Diese Pflanze braucht keine Sonne, sie wächst gut im [Schatten]. | тень | Этому растению не нужно солнце, оно хорошо растёт в тени.
+  Das Auto steht zum Glück im [Schatten]. | тень | Машина, к счастью, стоит в тени.
+  Abends werden die [Schatten] länger. | тень | К вечеру тени становятся длиннее.
+  Das Kind spielt mit seinem eigenen [Schatten]. | тень | Ребёнок играет с собственной тенью.
+aux: |
+  Der Baum ist groß und [a:der] Schatten tut gut. | Дерево большое, и тень приятная.
+image: Category:Solitary trees in Germany

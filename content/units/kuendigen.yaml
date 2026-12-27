@@ -1,0 +1,22 @@
+id: kuendigen
+head: kündigen
+pos: verb
+ru: расторгать договор, увольняться, увольнять
+forms_line: kündigt · kündigte · hat gekündigt
+gov: 'etwas (Akk.) / jemandem (Dat.)'
+explain: |-
+  *Ich habe gekündigt* — уволился сам. *Mir wurde gekündigt* — меня уволили.
+examples: |
+  Ich war mit meiner Stelle nicht zufrieden und habe gekündigt. | Я был недоволен своей работой и уволился.
+  Sie hat gekündigt und sucht eine neue Stelle. | Она уволилась и ищет новую работу.
+pick: расторгать договор
+distractors: подписывать договор | продлевать договор | терять договор | проверять договор | обсуждать договор
+forms: kündigen kündige kündigst kündigt kündigte kündigten gekündigt
+syn: beenden, beendet, entlassen, aufhören, aufgehört
+sentences: |
+  Ich möchte meinen Handyvertrag [kündigen]. | расторгнуть | Я хочу расторгнуть договор на мобильную связь.
+  Er war mit der Arbeit unzufrieden und hat [gekündigt]. | уволился | Он был недоволен работой и уволился.
+  Sie müssen die Wohnung drei Monate vorher [kündigen]. | расторгнуть (аренду) | От квартиры нужно отказаться за три месяца.
+  Die Firma hat zwanzig Mitarbeitern [gekündigt]. | уволила | Фирма уволила двадцать сотрудников.
+  Wenn sich nichts ändert, [kündige] ich! | уволюсь | Если ничего не изменится, я уволюсь!
+  Wir haben das Abo schon letztes Jahr [gekündigt]. | расторгли, отменили | Мы отказались от подписки ещё в прошлом году.

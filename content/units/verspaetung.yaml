@@ -1,0 +1,22 @@
+id: verspaetung
+head: die Verspätung
+pos: noun
+ru: опоздание, задержка (поезда)
+forms_line: мн. ч. die Verspätungen
+gov: 'Verspätung haben'
+explain: |-
+  Поезд *hat Verspätung* — без артикля.
+parts: 'spät (поздно) → sich verspäten → die Verspätung'
+examples: |
+  Unser Zug hatte 10 Minuten Verspätung. | Наш поезд опоздал на 10 минут.
+  Entschuldigen Sie die Verspätung! | Извините за опоздание!
+pick: опоздание
+distractors: отмена | пересадка | остановка | отправление | прибытие
+forms: Verspätung Verspätungen
+sentences: |
+  Der Zug nach Köln hat heute eine Stunde [Verspätung]. | опоздание | Поезд на Кёльн сегодня опаздывает на час.
+  Entschuldigen Sie bitte meine [Verspätung], ich stand im Stau. | опоздание | Простите за опоздание, я стоял в пробке.
+  Wegen der [Verspätung] haben wir den Bus verpasst. | опоздание | Из-за опоздания мы не успели на автобус.
+  Mit nur fünf Minuten [Verspätung] kam das Flugzeug an. | опоздание | Самолёт прилетел с опозданием всего на пять минут.
+  Im Winter gibt es bei der Bahn oft [Verspätungen]. | опоздания | Зимой поезда часто опаздывают.
+  Hat dein Flug auch [Verspätung]? | опоздание | Твой рейс тоже задерживается?

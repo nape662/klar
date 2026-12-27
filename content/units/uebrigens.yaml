@@ -1,0 +1,21 @@
+id: uebrigens
+head: übrigens
+pos: adv
+ru: кстати, между прочим
+explain: |-
+  Вставляет в разговор новую мысль.
+examples: |
+  Übrigens, kennst du schon die neuen Nachbarn? | Кстати, ты уже знаком с новыми соседями?
+  Das Buch ist übrigens sehr gut. | Книга, кстати, очень хорошая.
+context: Übrigens, hast du morgen Zeit?
+pick: кстати
+distractors: в последнее время | наконец | к сожалению | сначала | видимо
+forms: übrigens
+syn: nebenbei, apropos
+sentences: |
+  [Übrigens], ich habe gestern deinen Bruder getroffen. | кстати | Кстати, я вчера встретил твоего брата.
+  Das ist [übrigens] meine Schwester Maria. | кстати | Это, кстати, моя сестра Мария.
+  [Übrigens], hast du schon mit dem Chef gesprochen? | кстати | Кстати, ты уже поговорил с начальником?
+  Die Suppe schmeckt [übrigens] fantastisch! | кстати | Суп, кстати, потрясающий!
+  Ich habe [übrigens] am Samstag Geburtstag. | кстати | У меня, кстати, в субботу день рождения.
+  [Übrigens], der Supermarkt ist morgen geschlossen. | кстати | Кстати, супермаркет завтра закрыт.

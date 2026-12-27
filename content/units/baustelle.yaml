@@ -1,0 +1,23 @@
+id: baustelle
+head: die Baustelle
+pos: noun
+ru: стройка
+forms_line: мн. ч. die Baustellen
+explain: |-
+  Дорожные работы на автобане — тоже *Baustelle*.
+parts: 'bauen (строить) + die Stelle (место)'
+examples: |
+  Wir müssen die Baustelle umfahren. | Нам придётся объехать стройку.
+  Auf der A8 gibt es viele Baustellen. | На автобане А8 во многих местах идут дорожные работы.
+distractors: остановка | завод | свалка | парковка | строитель
+forms: Baustelle Baustellen
+sentences: |
+  Auf der [Baustelle] muss man einen Helm tragen. | стройка | На стройке нужно носить каску.
+  Neben meinem Büro ist eine große [Baustelle], es ist immer laut. | стройка | Рядом с моим офисом большая стройка, там всегда шумно.
+  Wegen einer [Baustelle] ist die Straße gesperrt. | дорожные работы | Из-за дорожных работ улица перекрыта.
+  Mein Bruder arbeitet auf einer [Baustelle]. | стройка | Мой брат работает на стройке.
+  In unserer Stadt gibt es zurzeit viele [Baustellen]. | стройка (мн. ч.) | В нашем городе сейчас много строек.
+  Kinder dürfen nicht auf der [Baustelle] spielen. | стройка | Детям нельзя играть на стройке.
+aux: |
+  Wann ist [a:die] Baustelle endlich fertig? | Когда уже наконец закончится стройка?
+image: Category:Construction sites in Germany

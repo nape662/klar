@@ -1,0 +1,25 @@
+id: verschieben
+head: etwas verschieben
+pos: verb
+ru: переносить что-либо (на другое время)
+forms_line: verschiebt · verschob · hat verschoben
+gov: 'auf + Akk.: auf Montag verschieben'
+explain: |-
+  Отменить совсем — *absagen*.
+parts: 'ver- + schieben (двигать, толкать)'
+examples: |
+  Leider muss ich den Termin verschieben. | К сожалению, мне нужно перенести встречу.
+  Er verschiebt alles auf morgen. | Он всё откладывает на завтра.
+pick: переносить на другое время
+distractors: отменять в последний момент | начинать раньше срока | заканчивать вовремя | повторять ещё раз | приходить без записи
+forms: verschieben verschiebe verschiebst verschiebt verschob verschoben
+syn: verlegen, verlegt, aufschieben, aufgeschoben
+sentences: |
+  Können wir den Termin auf nächste Woche [verschieben]? | перенести | Можем перенести встречу на следующую неделю?
+  Das Treffen wurde auf Freitag [verschoben]. | перенесена | Встречу перенесли на пятницу.
+  Er [verschiebt] den Besuch beim Zahnarzt immer wieder. | откладывает | Он всё время откладывает визит к зубному.
+  Wir müssen die Reise leider [verschieben], das Auto ist kaputt. | перенести, отложить | Поездку, увы, придётся отложить: машина сломалась.
+  Warum hat der Chef die Sitzung schon wieder [verschoben]? | перенёс | Почему начальник опять перенёс совещание?
+  Ich [verschiebe] das Gespräch auf morgen. | переношу | Я переношу разговор на завтра.
+aux: |
+  Wir verschieben das Grillen [p:auf] Sonntag. | Мы переносим шашлыки на воскресенье.

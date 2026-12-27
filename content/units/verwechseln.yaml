@@ -1,0 +1,24 @@
+id: verwechseln
+head: etwas mit etwas verwechseln
+pos: verb
+ru: путать что-либо с чем-либо
+forms_line: verwechselt · verwechselte · hat verwechselt
+gov: 'mit + Dat.'
+explain: |-
+  Принять одно за другое. Поменять — *wechseln*.
+examples: |
+  Entschuldigen Sie, ich habe Sie mit jemandem verwechselt. | Извините, я вас с кем-то перепутал.
+  Sie haben mich mit jemandem verwechselt. | Вы меня с кем-то перепутали.
+pick: путать что-либо с чем-либо
+distractors: сравнивать что-либо с чем-либо | смешивать что-либо с чем-либо | связывать что-либо с чем-либо | делить что-либо с кем-либо | обсуждать что-либо с кем-либо
+forms: verwechseln verwechsle verwechsele verwechselst verwechselt verwechselte verwechselten
+syn: vertauschen, vertauscht
+sentences: |
+  Entschuldigung, ich habe Sie [p:mit] meinem Nachbarn [verwechselt]. | спутал | Извините, я спутал вас со своим соседом.
+  Viele Leute [verwechseln] die beiden Wörter. | путают | Многие путают эти два слова.
+  Am Telefon wird sie oft mit ihrer Mutter [verwechselt]. | путают (прич.) | По телефону её часто путают с мамой.
+  Pass auf, dass du Salz und Zucker nicht [verwechselst]! | спутаешь | Смотри не перепутай соль с сахаром!
+  Man kann diese Pilze leicht [verwechseln], das ist gefährlich. | спутать | Эти грибы легко спутать, это опасно.
+  Er [verwechselt] ständig links und rechts. | путает | Он постоянно путает лево и право.
+aux: |
+  Ich verwechsle ihn immer [p:mit] seinem Bruder. | Я вечно путаю его с братом.

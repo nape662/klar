@@ -1,0 +1,24 @@
+id: abhaengen
+head: von etwas abhängen
+pos: verb
+ru: зависеть от чего-либо
+forms_line: hängt ab · hing ab · hat abgehangen
+gov: 'von + Dat.'
+explain: |-
+  *Das hängt davon ab* — смотря по обстоятельствам.
+parts: 'ab (от) + hängen (висеть): «свисать от чего-то», как и русское «за-вис-еть»'
+examples: |
+  Vielleicht bleiben wir ein paar Tage länger, das hängt vom Wetter ab. | Может быть, мы останемся ещё на несколько дней, это зависит от погоды.
+  Der Preis hängt von der Größe ab. | Цена зависит от размера.
+distractors: отказываться от чего-либо | состоять из чего-либо | отличаться от чего-либо | мечтать о чём-либо | отдыхать от чего-либо
+forms: abhängen abhängt hängt hängen hängst hing hingen abgehangen abhing
+syn: ankommen
+sentences: |
+  Ob wir grillen, [hängt] vom Wetter [ab]. | зависит | Будем ли мы жарить на гриле, зависит от погоды.
+  Der Preis [hängt] von der Größe [ab]. | зависит | Цена зависит от размера.
+  Wie lange die Fahrt dauert, [hängt] vom Verkehr [ab]. | зависит | Сколько займёт дорога, зависит от ситуации на дорогах.
+  Alles wird davon [abhängen], was der Arzt sagt. | зависеть | Всё будет зависеть от того, что скажет врач.
+  Die Kosten [hängen] davon [ab], wie viele Leute kommen. | зависят | Расходы зависят от того, сколько придёт людей.
+  Mein Glück soll nicht vom Geld [abhängen]. | зависеть | Моё счастье не должно зависеть от денег.
+aux: |
+  Das hängt [p:von] dir ab! | Это зависит от тебя!

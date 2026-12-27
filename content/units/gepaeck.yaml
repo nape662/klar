@@ -1,0 +1,23 @@
+id: gepaeck
+head: das Gepäck
+pos: noun
+ru: багаж
+forms_line: только ед. ч.
+explain: |-
+  Один чемодан или сумка — *ein Gepäckstück*. Ручная кладь — *das Handgepäck*.
+parts: 'Ge- (всё вместе) + packen (упаковывать)'
+examples: |
+  Ich habe mein Gepäck am Bahnhof gelassen. | Я оставил багаж на вокзале.
+  Wir reisen mit wenig Gepäck. | Мы путешествуем налегке.
+distractors: посылка | пассажир | расписание | посадка | кошелёк
+forms: Gepäck Gepäcks
+sentences: |
+  Am Flughafen haben wir lange auf unser [Gepäck] gewartet. | багаж | В аэропорту мы долго ждали свой багаж.
+  Kannst du kurz auf mein [Gepäck] aufpassen? | багаж | Присмотришь минутку за моим багажом?
+  Das [Gepäck] passt nicht in den Kofferraum. | багаж | Багаж не помещается в багажник.
+  Mit so viel [Gepäck] nehmen wir besser ein Taxi. | багаж | С таким количеством багажа лучше взять такси.
+  Sie können Ihr [Gepäck] an der Rezeption lassen. | багаж | Вы можете оставить багаж на ресепшене.
+  Mein [Gepäck] ist leider in Madrid geblieben. | багаж | Мой багаж, к сожалению, остался в Мадриде.
+aux: |
+  Ich trage [a:das] Gepäck nach oben. | Я отнесу багаж наверх.
+image: Category:Suitcases

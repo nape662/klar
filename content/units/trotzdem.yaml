@@ -1,0 +1,22 @@
+id: trotzdem
+head: trotzdem
+pos: adv
+ru: всё равно, несмотря на это
+gov: 'Trotzdem + глагол: Trotzdem gehe ich'
+explain: |-
+  Если фраза начинается с *trotzdem*, сразу за ним идёт глагол. *Obwohl* — «хотя».
+examples: |
+  Es war ziemlich kalt. Trotzdem bin ich schwimmen gegangen. | Было довольно холодно. И всё равно я пошёл купаться.
+  Ich mag ihn trotzdem. | Он мне всё равно нравится.
+context: Es regnet. Trotzdem gehen wir spazieren.
+pick: всё равно
+distractors: хотя | поэтому | вместо этого | кроме того | иначе
+forms: trotzdem
+syn: dennoch, doch
+sentences: |
+  Es ist kalt. [Trotzdem] trägt er keine Jacke. | всё равно, t… | Холодно. А он всё равно ходит без куртки.
+  Ich war müde, aber ich bin [trotzdem] zum Sport gegangen. | всё равно, t… | Я устал, но всё равно пошёл на тренировку.
+  Das Hotel war teuer. [Trotzdem] war das Zimmer nicht sauber. | несмотря на это, t… | Отель был дорогой. Несмотря на это, в номере было грязно.
+  Die Suppe ist zu salzig, aber ich esse sie [trotzdem]. | всё равно, t… | Суп пересолен, но я его всё равно ем.
+  Wir haben verloren, aber es hat [trotzdem] Spaß gemacht. | всё равно, t… | Мы проиграли, но всё равно было весело.
+  Er hat viel gelernt. [Trotzdem] war die Prüfung schwer für ihn. | несмотря на это, t… | Он много учился. И всё же экзамен был для него трудным.

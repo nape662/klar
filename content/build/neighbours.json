@@ -1,0 +1,2604 @@
+{
+"abbiegen": [
+"abbiege",
+"abbiegend",
+"abbiegens",
+"abbieger",
+"abbiegern",
+"abliegen",
+"abwiegen"
+],
+"abgebogen": [
+"abgebogene",
+"abgewogen",
+"abgezogen"
+],
+"abgelehnt": [
+"abgelehnte",
+"angelehnt"
+],
+"abgesagt": [
+"abgejagt",
+"abgenagt",
+"abgesagte",
+"abgesaugt",
+"abgesägt",
+"angesagt"
+],
+"abgeschlossen": [
+"abgeschlossene",
+"abgeschossen",
+"angeschlossen"
+],
+"abhängen": [
+"abgängen",
+"abhingen",
+"abhänge",
+"abhängend",
+"abhängten",
+"anhängen"
+],
+"ablehnen": [
+"ablehne",
+"ablehnend",
+"ablehnens",
+"ablehnten",
+"anlehnen"
+],
+"absagen": [
+"abjagen",
+"ablagen",
+"abnagen",
+"absage",
+"absagend",
+"absagten",
+"absahen",
+"absaugen",
+"absaßen",
+"absägen",
+"ansagen"
+],
+"abschließen": [
+"abschießen",
+"abschließe",
+"abschließend",
+"anschließen"
+],
+"absichtlich": [
+"absichtliche"
+],
+"abzulehnen": [
+"abzulehnend",
+"anzulehnen"
+],
+"abzuschließen": [
+"abzuschießen",
+"abzuschließend",
+"anzuschließen"
+],
+"allerdings": [],
+"angenehm": [
+"angenehme"
+],
+"angenehme": [
+"angenehm",
+"angenehmem",
+"angenehmen",
+"angenehmer",
+"angenehmes"
+],
+"angenehmen": [
+"angenehme",
+"angenehmem",
+"angenehmer",
+"angenehmes"
+],
+"angenehmer": [
+"angenehme",
+"angenehmem",
+"angenehmen",
+"angenehmere",
+"angenehmes"
+],
+"anstrengend": [
+"anstrengen",
+"anstrengende",
+"anstrengens"
+],
+"anstrengender": [
+"anstrengende",
+"anstrengendem",
+"anstrengenden",
+"anstrengendere",
+"anstrengendes"
+],
+"antrag": [
+"antraf",
+"antrage",
+"antrags",
+"antragt",
+"antrat",
+"antrug"
+],
+"antrags": [
+"antrag",
+"antrage",
+"antrages",
+"antragt"
+],
+"anträge": [
+"antrage",
+"anträgen"
+],
+"auffallen": [
+"auffalle",
+"auffallend",
+"auffüllen",
+"aufwallen",
+"ausfallen"
+],
+"aufgefallen": [
+"aufgefallene",
+"ausgefallen"
+],
+"aufgepasst": [
+"aufgefasst",
+"aufgepasste"
+],
+"aufpassen": [
+"auffassen",
+"auflassen",
+"aufpasse",
+"aufpassend",
+"aufpasser",
+"aufpassern",
+"aufpassten"
+],
+"ausfüllen": [
+"auffüllen",
+"ausfallen",
+"ausfällen",
+"ausfülle",
+"ausfüllend",
+"ausfüllens",
+"ausfüllten"
+],
+"ausgeben": [
+"aufgeben",
+"ausgaben",
+"ausgebe",
+"ausgebend",
+"ausgeber",
+"ausgebern",
+"ausgehen",
+"ausgäben",
+"ausheben",
+"ausleben"
+],
+"ausgefüllt": [
+"aufgefüllt",
+"ausgefüllte"
+],
+"ausgegeben": [
+"aufgegeben",
+"ausgegebene"
+],
+"ausprobieren": [
+"aufprobieren",
+"ausprobiere",
+"ausprobierend",
+"ausprobierten"
+],
+"ausprobiert": [
+"aufprobiert",
+"ausprobiere",
+"ausprobierst",
+"ausprobierte"
+],
+"aussicht": [
+"aufsicht",
+"aussieht",
+"aussucht",
+"auswicht"
+],
+"aussichten": [
+"aufsichten",
+"ausrichten",
+"aussuchten"
+],
+"auszufüllen": [
+"aufzufüllen",
+"auszufallen",
+"auszufüllend"
+],
+"auszugeben": [
+"aufzugeben",
+"auszugebend",
+"auszugehen",
+"auszuleben"
+],
+"außerdem": [],
+"baustelle": [],
+"baustellen": [],
+"bedanke": [
+"bedanken",
+"bedankt",
+"bedankte",
+"bedenke",
+"betanke",
+"gedanke"
+],
+"bedanken": [
+"bedanke",
+"bedankend",
+"bedankten",
+"bedenken",
+"betanken",
+"gedanken"
+],
+"bedankt": [
+"bedanke",
+"bedankst",
+"bedankte",
+"bedenkt",
+"betankt",
+"gedankt"
+],
+"beeil": [
+"beeile",
+"beeilt",
+"beil"
+],
+"beeile": [
+"beeilen",
+"beeilt",
+"beeilte",
+"beile"
+],
+"beeilen": [
+"beeile",
+"beeilend",
+"beeilten",
+"beilen"
+],
+"beeilt": [
+"beeile",
+"beeilst",
+"beeilte",
+"geeilt"
+],
+"begleite": [
+"begleiten",
+"begleiter",
+"begleitet"
+],
+"begleiten": [
+"begleite",
+"begleitend",
+"begleitens",
+"begleiter",
+"begleitern",
+"begleitet"
+],
+"begleitet": [
+"begleite",
+"begleiten",
+"begleiter",
+"begleitest",
+"begleitete"
+],
+"behaupte": [
+"behaupten",
+"behauptet",
+"behauste",
+"behaute"
+],
+"behaupten": [
+"behaupte",
+"behauptend",
+"behauptens",
+"behauptet",
+"behausten",
+"behauten"
+],
+"behauptet": [
+"behaupte",
+"behaupten",
+"behauptest",
+"behauptete",
+"behaustet",
+"behautet"
+],
+"behörde": [
+"behörden"
+],
+"behörden": [
+"behörde"
+],
+"bemerken": [
+"bemerke",
+"bemerkend",
+"bemerkens",
+"bemerkten"
+],
+"bemerkt": [
+"bemerke",
+"bemerkst",
+"bemerkte",
+"gemerkt"
+],
+"bemerkte": [
+"bemerke",
+"bemerkt",
+"bemerktem",
+"bemerkten",
+"bemerkter",
+"bemerktes",
+"bemerktet",
+"gemerkte"
+],
+"bequem": [
+"bequeme",
+"bequemt"
+],
+"bequeme": [
+"bequem",
+"bequemem",
+"bequemen",
+"bequemer",
+"bequemes",
+"bequemt",
+"bequemte"
+],
+"bescheid": [
+"bescheide",
+"bescheids",
+"beschied"
+],
+"beschweren": [
+"bescheren",
+"beschwerden",
+"beschwere",
+"beschwerend",
+"beschwerens",
+"beschwerer",
+"beschwerern",
+"beschwerten",
+"beschworen",
+"beschwören"
+],
+"beschwerst": [
+"bescherst",
+"beschwert",
+"beschworst",
+"beschwörst"
+],
+"beschwert": [
+"beschert",
+"beschwere",
+"beschwerst",
+"beschwerte",
+"beschwort",
+"beschwört"
+],
+"beschäftige": [
+"beschäftigen",
+"beschäftigt",
+"beschäftigte",
+"geschäftige"
+],
+"beschäftigen": [
+"beschäftige",
+"beschäftigend",
+"beschäftigens",
+"beschäftigten",
+"geschäftigen"
+],
+"beschäftigt": [
+"beschäftige",
+"beschäftigst",
+"beschäftigte"
+],
+"bewerbe": [
+"bewerben",
+"bewerber",
+"bewerbt",
+"bewerfe",
+"bewerte",
+"gewerbe"
+],
+"bewerben": [
+"bewarben",
+"bewerbe",
+"bewerbend",
+"bewerbens",
+"bewerber",
+"bewerbern",
+"bewerfen",
+"bewerten",
+"beworben",
+"gewerben"
+],
+"bewirbt": [
+"bewarbt",
+"bewerbt",
+"bewirb",
+"bewirbst",
+"bewirft",
+"bewirkt"
+],
+"beworben": [
+"bewarben",
+"bewerben",
+"beworbene",
+"beworfen",
+"geworben"
+],
+"biegen": [
+"biege",
+"biegend",
+"biegens",
+"bienen",
+"bieren",
+"bieten",
+"bingen",
+"biogen",
+"liegen",
+"riegen",
+"siegen",
+"wiegen",
+"ziegen"
+],
+"biegt": [
+"bieg",
+"biege",
+"biegst",
+"biest",
+"biet",
+"birgt",
+"liegt",
+"siegt",
+"wiegt"
+],
+"denkt": [
+"dankt",
+"deckt",
+"denk",
+"denke",
+"denkst",
+"dünkt",
+"lenkt",
+"senkt"
+],
+"dringend": [
+"bringend",
+"dringen",
+"dringende",
+"drängend",
+"ringend",
+"wringend"
+],
+"dringende": [
+"bringende",
+"dringend",
+"dringendem",
+"dringenden",
+"dringender",
+"dringendes",
+"drängende",
+"ringende",
+"wringende"
+],
+"dringenden": [
+"bringenden",
+"dringende",
+"dringendem",
+"dringender",
+"dringendes",
+"drängenden",
+"ringenden",
+"wringenden"
+],
+"ehrlich": [
+"ehelich",
+"ehrliche"
+],
+"ehrliche": [
+"eheliche",
+"ehrlich",
+"ehrlichem",
+"ehrlichen",
+"ehrlicher",
+"ehrliches"
+],
+"eigentlich": [
+"eigentliche"
+],
+"eindruck": [
+"eindrucks"
+],
+"eindrücke": [
+"eindrücken",
+"eindrückt",
+"eindrückte",
+"einrücke"
+],
+"einverstanden": [
+"einverstandene"
+],
+"empfehle": [
+"empfehlen",
+"empfehlt"
+],
+"empfehlen": [
+"empfahlen",
+"empfehle",
+"empfehlend",
+"empfehlens",
+"empfohlen"
+],
+"empfiehlt": [
+"empfehlt",
+"empfiehl",
+"empfiehlst"
+],
+"empfindlich": [
+"empfindliche"
+],
+"empfindliche": [
+"empfindlich",
+"empfindlichem",
+"empfindlichen",
+"empfindlicher",
+"empfindliches"
+],
+"empfohlen": [
+"empfahlen",
+"empfehlen",
+"empfohlene"
+],
+"entscheiden": [
+"entscheide",
+"entscheidend",
+"entscheidens",
+"entscheider",
+"entscheidern",
+"entscheides",
+"entscheidet",
+"entschieden"
+],
+"entscheidest": [
+"entscheides",
+"entscheidet",
+"entschiedest"
+],
+"entschieden": [
+"entscheiden",
+"entschiede",
+"entschiedene",
+"entschiedet"
+],
+"enttäuscht": [
+"enttäusche",
+"enttäuschst",
+"enttäuschte"
+],
+"enttäuschtem": [
+"enttäuschte",
+"enttäuschten",
+"enttäuschter",
+"enttäuschtes",
+"enttäuschtet"
+],
+"erfahrung": [],
+"erfahrungen": [],
+"ergebnis": [
+"erlebnis"
+],
+"ergebnisse": [
+"ergebnissen",
+"ergebnisses",
+"erlebnisse"
+],
+"erholen": [
+"erhoben",
+"erhole",
+"erholend",
+"erholens",
+"erholten",
+"herholen"
+],
+"erholt": [
+"erhalt",
+"erhobt",
+"erhole",
+"erholst",
+"erholte",
+"erhält",
+"herholt"
+],
+"erinnere": [
+"erinner",
+"erinnern",
+"erinnert",
+"erinnerte",
+"erinnre"
+],
+"erinnern": [
+"erinner",
+"erinnere",
+"erinnernd",
+"erinnerns",
+"erinnert"
+],
+"erinnerst": [
+"erinnert"
+],
+"erinnert": [
+"erinner",
+"erinnere",
+"erinnern",
+"erinnerst",
+"erinnerte"
+],
+"erkundigen": [
+"erkundige",
+"erkundigend",
+"erkundigens",
+"erkundigten"
+],
+"erkundigt": [
+"erkundige",
+"erkundigst",
+"erkundigte"
+],
+"erkälten": [
+"erkalten",
+"erkälte",
+"erkältend",
+"erkältens",
+"erkältet"
+],
+"erkältest": [
+"erkaltest",
+"erkältet"
+],
+"erkältet": [
+"erkaltet",
+"erkälte",
+"erkälten",
+"erkältest",
+"erkältete"
+],
+"erledige": [
+"erledigen",
+"erledigt",
+"erledigte"
+],
+"erledigen": [
+"erledige",
+"erledigend",
+"erledigens",
+"erledigten"
+],
+"erledigt": [
+"erledige",
+"erledigst",
+"erledigte"
+],
+"erleichtert": [
+"erleichter",
+"erleichtere",
+"erleichtern",
+"erleichterst",
+"erleichterte"
+],
+"erzählt": [
+"erwählt",
+"erzähl",
+"erzähle",
+"erzählst",
+"erzählte",
+"verzählt"
+],
+"fehlen": [
+"fahlen",
+"fehden",
+"fehle",
+"fehlend",
+"fehlens",
+"fehler",
+"fehlern",
+"fehlten",
+"feilen",
+"fellen",
+"fohlen",
+"fühlen",
+"hehlen",
+"kehlen",
+"mehlen"
+],
+"fehlst": [
+"fahlst",
+"fehlt",
+"feilst",
+"fühlst",
+"hehlst"
+],
+"fehlt": [
+"fehl",
+"fehle",
+"fehlst",
+"fehlte",
+"feilt",
+"fühlt",
+"hehlt"
+],
+"feucht": [
+"faucht",
+"feuchte",
+"fleucht",
+"flucht",
+"frucht",
+"keucht"
+],
+"feuchtem": [
+"feuchte",
+"feuchten",
+"feuchter",
+"feuchtes"
+],
+"feuchten": [
+"fauchten",
+"fechten",
+"feuchte",
+"feuchtem",
+"feuchter",
+"feuchtes",
+"fluchten",
+"fruchten",
+"keuchten",
+"leuchten"
+],
+"finden": [
+"binden",
+"fanden",
+"feinden",
+"finde",
+"findend",
+"findens",
+"finder",
+"findern",
+"findet",
+"fingen",
+"finken",
+"finnen",
+"finten",
+"funden",
+"fänden",
+"linden",
+"minden",
+"rinden",
+"winden"
+],
+"findet": [
+"bindet",
+"fandet",
+"finde",
+"finden",
+"finder",
+"findest",
+"fändet",
+"windet"
+],
+"fortschritt": [
+"fortschritte",
+"fortschritts"
+],
+"fortschritte": [
+"fortschritt",
+"fortschritten",
+"fortschrittes",
+"fortschritts"
+],
+"fortschritten": [
+"fortschritte",
+"fortschrittes"
+],
+"freue": [
+"freie",
+"freud",
+"freude",
+"freuen",
+"freut",
+"freute",
+"reue",
+"treue"
+],
+"freuen": [
+"frauen",
+"freien",
+"freuden",
+"freue",
+"freuend",
+"freuten",
+"treuen"
+],
+"freust": [
+"freist",
+"fresst",
+"freut",
+"frust",
+"treust"
+],
+"freut": [
+"freit",
+"freud",
+"freue",
+"freust",
+"freute"
+],
+"frist": [
+"first",
+"freist",
+"friss",
+"frisst",
+"friste",
+"frost",
+"frust",
+"fräst",
+"trist"
+],
+"fristen": [
+"firsten",
+"freisten",
+"friste",
+"fristend",
+"fristet",
+"frästen",
+"tristen"
+],
+"fällst": [
+"fällt",
+"füllst"
+],
+"fällt": [
+"fallt",
+"fälle",
+"fällst",
+"fällte",
+"füllt"
+],
+"füllen": [
+"fallen",
+"fellen",
+"fällen",
+"fühlen",
+"fülle",
+"füllend",
+"füllens",
+"füller",
+"füllern",
+"füllten",
+"hüllen"
+],
+"füllt": [
+"fallt",
+"fällt",
+"fühlt",
+"füll",
+"fülle",
+"füllst",
+"füllte",
+"hüllt"
+],
+"geben": [
+"beben",
+"eben",
+"gaben",
+"gebe",
+"gebein",
+"gebend",
+"gebens",
+"geber",
+"gebern",
+"gebet",
+"gegen",
+"gehen",
+"gelben",
+"gelen",
+"genen",
+"gerben",
+"gäben",
+"heben",
+"leben",
+"neben",
+"reben",
+"weben"
+],
+"gebühr": [
+"gebühre",
+"gebührt"
+],
+"gebühren": [
+"gebühre",
+"gebührend",
+"gebührten"
+],
+"geduld": [
+"gedulde"
+],
+"gefehlt": [
+"befehlt",
+"gefehlte",
+"gefeilt",
+"gefühlt"
+],
+"gefreut": [
+"gefreit"
+],
+"gegeben": [
+"begeben",
+"gegebene",
+"geweben"
+],
+"gegend": [
+"fegend",
+"gebend",
+"gegen",
+"gehend",
+"geigend",
+"hegend",
+"legend",
+"regend"
+],
+"gegossen": [
+"begossen",
+"gegessen",
+"gegossene",
+"genossen"
+],
+"geheimnis": [],
+"geheimnisse": [
+"geheimnissen",
+"geheimnisses"
+],
+"geirrt": [
+"beirrt"
+],
+"gekümmert": [
+"bekümmert"
+],
+"gekündigt": [
+"gekündigte",
+"gesündigt"
+],
+"gelegenheit": [],
+"gelegenheiten": [],
+"geliehen": [
+"beliehen",
+"gediehen",
+"geliehene"
+],
+"gelingt": [
+"gelangt",
+"gelinge",
+"gelingst",
+"gelinkt"
+],
+"gelogen": [
+"belogen",
+"gebogen",
+"geflogen",
+"gelagen",
+"gelegen",
+"geloben",
+"gelogene",
+"geologen",
+"gesogen",
+"gewogen",
+"gezogen"
+],
+"gelohnt": [
+"belohnt",
+"gelehnt",
+"gewohnt"
+],
+"gelungen": [
+"gebungen",
+"gedungen",
+"geklungen",
+"gelangen",
+"gelingen",
+"geltungen",
+"gelungene",
+"gelängen",
+"gerungen",
+"gesungen"
+],
+"gemacht": [
+"gedacht",
+"gelacht",
+"gemach",
+"gemache",
+"gemachs",
+"gemachte",
+"gemocht",
+"gewacht"
+],
+"gemütlich": [
+"gemütliche"
+],
+"gemütliche": [
+"gemütlich",
+"gemütlichem",
+"gemütlichen",
+"gemütlicher",
+"gemütliches"
+],
+"gemütlichen": [
+"gemütliche",
+"gemütlichem",
+"gemütlicher",
+"gemütliches"
+],
+"gemütlicher": [
+"gemütliche",
+"gemütlichem",
+"gemütlichen",
+"gemütlichere",
+"gemütliches"
+],
+"genommen": [
+"benommen",
+"gekommen",
+"genomen",
+"genommene"
+],
+"gepäck": [
+"gebäck",
+"gepäcks"
+],
+"gesagt": [
+"besagt",
+"gejagt",
+"genagt",
+"geragt",
+"gesagte",
+"gesamt",
+"gesaugt",
+"gesägt",
+"getagt",
+"gewagt"
+],
+"geschafft": [
+"beschafft",
+"geschaffte",
+"geschifft"
+],
+"gestritten": [
+"bestritten",
+"gestrittene"
+],
+"gestört": [
+"gestörte"
+],
+"gewitter": [
+"gewittern",
+"gewitters",
+"gewittert",
+"gewitzter"
+],
+"gewitters": [
+"gewitter",
+"gewittern",
+"gewittert"
+],
+"gewohnheit": [],
+"gewohnheiten": [],
+"gewundert": [
+"bewundert",
+"gewandert"
+],
+"gewöhnen": [
+"gewöhne",
+"gewöhnend",
+"gewöhnens",
+"gewöhnten",
+"gewönnen"
+],
+"gewöhnt": [
+"geföhnt",
+"gehöhnt",
+"gewohnt",
+"gewähnt",
+"gewöhne",
+"gewöhnst",
+"gewöhnte",
+"gewönnt"
+],
+"geärgert": [
+"geärgerte"
+],
+"gieße": [
+"giere",
+"gießen",
+"gießer",
+"gießt",
+"grieße",
+"hieße",
+"ließe"
+],
+"gießen": [
+"geißen",
+"gieren",
+"gieße",
+"gießend",
+"gießens",
+"gießer",
+"gießern",
+"grießen",
+"hießen",
+"ließen"
+],
+"gießt": [
+"giert",
+"gieße",
+"hießt",
+"ließt"
+],
+"gleichzeitig": [
+"gleichseitig",
+"gleichzeitige"
+],
+"gründlich": [
+"gründliche",
+"grünlich"
+],
+"gültig": [
+"gültige",
+"gütig"
+],
+"gültige": [
+"gültig",
+"gültigem",
+"gültigen",
+"gültiger",
+"gültiges",
+"gütige"
+],
+"gültigen": [
+"gültige",
+"gültigem",
+"gültiger",
+"gültiges",
+"gütigen"
+],
+"günstig": [
+"günstige"
+],
+"günstige": [
+"günstig",
+"günstigem",
+"günstigen",
+"günstiger",
+"günstiges"
+],
+"günstiger": [
+"günstige",
+"günstigem",
+"günstigen",
+"günstigere",
+"günstiges"
+],
+"heimlich": [
+"heimliche"
+],
+"heimliche": [
+"heimlich",
+"heimlichem",
+"heimlichen",
+"heimlicher",
+"heimliches"
+],
+"hängen": [
+"fängen",
+"gängen",
+"hingen",
+"händen",
+"hänge",
+"hängend",
+"hängens",
+"hänger",
+"hängern",
+"hängten",
+"längen",
+"rängen"
+],
+"hängt": [
+"fängt",
+"hingt",
+"hänge",
+"hängst",
+"hängte"
+],
+"hättest": [
+"hattest",
+"härtest",
+"hättet"
+],
+"höflich": [
+"höfliche"
+],
+"höfliche": [
+"höflich",
+"höflichem",
+"höflichen",
+"höflicher",
+"höfliches"
+],
+"höflicher": [
+"höfliche",
+"höflichem",
+"höflichen",
+"höflichere",
+"höfliches"
+],
+"inzwischen": [],
+"irren": [
+"ihren",
+"irden",
+"iren",
+"irre",
+"irrem",
+"irrend",
+"irrens",
+"irrer",
+"irres",
+"irrten",
+"wirren"
+],
+"irrst": [
+"irrste",
+"irrt",
+"wirrst"
+],
+"jeden": [
+"eden",
+"jede",
+"jedem",
+"jeder",
+"jedes",
+"jemen",
+"jenen",
+"juden",
+"reden"
+],
+"kommt": [
+"komet",
+"komm",
+"komma",
+"komme",
+"kommst",
+"kämmt"
+],
+"kreuzung": [],
+"kreuzungen": [],
+"kümmere": [
+"dümmere",
+"kümmer",
+"kümmern",
+"kümmert",
+"kümmerte",
+"kümmre"
+],
+"kümmern": [
+"kammern",
+"kümmer",
+"kümmere",
+"kümmernd",
+"kümmert"
+],
+"kümmert": [
+"kümmer",
+"kümmere",
+"kümmern",
+"kümmerst",
+"kümmerte"
+],
+"kündige": [
+"bündige",
+"kundige",
+"kündigen",
+"kündigt",
+"kündigte",
+"mündige",
+"sündige"
+],
+"kündigen": [
+"bündigen",
+"kundigen",
+"kündige",
+"kündigend",
+"kündigens",
+"kündigten",
+"mündigen",
+"sündigen"
+],
+"laune": [
+"daune",
+"faune",
+"lagune",
+"laube",
+"laude",
+"laue",
+"lauen",
+"laufe",
+"lauge",
+"launen",
+"laure",
+"lause",
+"laute",
+"raune"
+],
+"lehnen": [
+"dehnen",
+"lehne",
+"lehnend",
+"lehnten",
+"lehren",
+"leinen",
+"lernen",
+"lohnen",
+"löhnen",
+"sehnen"
+],
+"lehnt": [
+"dehnt",
+"lehne",
+"lehnst",
+"lehnte",
+"lehrt",
+"lernt",
+"lohnt",
+"löhnt",
+"sehnt",
+"zehnt"
+],
+"leihen": [
+"leichen",
+"leiden",
+"leihe",
+"leihend",
+"leimen",
+"leinen",
+"leisen",
+"leiten",
+"liehen",
+"reihen",
+"weihen"
+],
+"leihst": [
+"leiht",
+"leimst",
+"liehst",
+"reihst",
+"weihst"
+],
+"leiht": [
+"leibt",
+"leicht",
+"leih",
+"leihe",
+"leihst",
+"leimt",
+"lieht",
+"reiht",
+"weiht"
+],
+"leiter": [
+"eiter",
+"gleiter",
+"heiter",
+"leiber",
+"leider",
+"leier",
+"leiser",
+"leister",
+"leite",
+"leiten",
+"leitern",
+"leiters",
+"leitet",
+"letter",
+"liter",
+"reiter",
+"weiter"
+],
+"leitern": [
+"eitern",
+"gleitern",
+"heitern",
+"leibern",
+"leiern",
+"leistern",
+"leiten",
+"leiter",
+"leiterin",
+"leiters",
+"lettern",
+"litern",
+"reitern"
+],
+"lohnen": [
+"bohnen",
+"lehnen",
+"lohne",
+"lohnend",
+"lohnes",
+"lohnten",
+"löhnen",
+"wohnen"
+],
+"lohnt": [
+"lehnt",
+"lohn",
+"lohne",
+"lohns",
+"lohnst",
+"lohnte",
+"löhnt",
+"wohnt"
+],
+"lösung": [
+"lesung",
+"losung",
+"lötung"
+],
+"lösungen": [
+"lesungen",
+"losungen",
+"lötungen"
+],
+"lügen": [
+"flügen",
+"fügen",
+"lagen",
+"legen",
+"ligen",
+"logen",
+"lugen",
+"lägen",
+"lüge",
+"lügend",
+"rügen",
+"zügen"
+],
+"mache": [
+"cache",
+"fache",
+"lache",
+"mach",
+"machen",
+"macher",
+"macho",
+"macht",
+"machte",
+"macke",
+"manche",
+"masche",
+"mathe",
+"rache",
+"sache",
+"wache"
+],
+"machen": [
+"aachen",
+"fachen",
+"lachen",
+"mache",
+"machend",
+"macher",
+"machern",
+"machten",
+"macken",
+"manchen",
+"maschen",
+"rachen",
+"sachen",
+"wachen"
+],
+"macht": [
+"acht",
+"facht",
+"jacht",
+"lacht",
+"mach",
+"mache",
+"macho",
+"machst",
+"machte",
+"nacht",
+"pacht",
+"sacht",
+"wacht",
+"yacht"
+],
+"merkwürdig": [
+"merkwürdige"
+],
+"merkwürdigen": [
+"merkwürdige",
+"merkwürdigem",
+"merkwürdiger",
+"merkwürdiges"
+],
+"merkwürdiges": [
+"merkwürdige",
+"merkwürdigem",
+"merkwürdigen",
+"merkwürdiger"
+],
+"mindestens": [
+"mindesten"
+],
+"missverständnis": [],
+"missverständnisse": [
+"missverständnissen",
+"missverständnisses"
+],
+"missverständnissen": [
+"missverständnisse",
+"missverständnisses"
+],
+"muskelkater": [],
+"nachdenken": [
+"nachdenke",
+"nachdenkend",
+"nachdenkens"
+],
+"nacherzählen": [
+"nacherzähle",
+"nacherzählend",
+"nacherzählens",
+"nacherzählten"
+],
+"nacherzählt": [
+"nacherzähle",
+"nacherzählst",
+"nacherzählte"
+],
+"nachgedacht": [
+"nachgemacht"
+],
+"nachteil": [
+"nachteile",
+"nachteils"
+],
+"nachteile": [
+"nacheile",
+"nachteil",
+"nachteilen",
+"nachteils"
+],
+"nachzudenken": [],
+"nachzuerzählen": [],
+"nebel": [
+"hebel",
+"knebel",
+"nabel",
+"nebels",
+"neben",
+"nobel"
+],
+"nebels": [
+"hebels",
+"nabels",
+"nebel"
+],
+"nebenwirkung": [],
+"nebenwirkungen": [],
+"nehmen": [
+"nahmen",
+"nehme",
+"nehmend",
+"nehmens",
+"nehmer",
+"nehmern",
+"nähmen"
+],
+"neugierig": [
+"neugierige"
+],
+"neugieriges": [
+"neugierige",
+"neugierigem",
+"neugierigen",
+"neugieriger"
+],
+"neulich": [],
+"nimmt": [
+"dimmt",
+"nimm",
+"nimmst"
+],
+"notwendig": [
+"notwendige"
+],
+"notwendigen": [
+"notwendige",
+"notwendigem",
+"notwendiger",
+"notwendiges"
+],
+"obwohl": [],
+"passt": [
+"fasst",
+"hasst",
+"lasst",
+"papst",
+"pass",
+"passe",
+"passte",
+"paust",
+"pisst",
+"prasst"
+],
+"peinlich": [
+"peinliche",
+"reinlich"
+],
+"peinliche": [
+"peinlich",
+"peinlichem",
+"peinlichen",
+"peinlicher",
+"peinliches",
+"reinliche"
+],
+"probieren": [
+"probiere",
+"probierend",
+"probierens",
+"probierten"
+],
+"probiert": [
+"probier",
+"probiere",
+"probierst",
+"probierte"
+],
+"quittung": [],
+"quittungen": [],
+"rechtzeitig": [
+"rechtzeitige"
+],
+"rücksicht": [],
+"sagen": [
+"gagen",
+"hagen",
+"jagen",
+"lagen",
+"magen",
+"nagen",
+"ragen",
+"sage",
+"sagend",
+"sagten",
+"sahen",
+"samen",
+"sangen",
+"sauen",
+"saugen",
+"saßen",
+"segen",
+"sogen",
+"sägen",
+"tagen",
+"vagen",
+"wagen"
+],
+"schaden": [
+"schaben",
+"schade",
+"schadend",
+"schadens",
+"schadet",
+"schafen",
+"schalen",
+"schanden",
+"scharen",
+"schauen",
+"schwaden",
+"schäden"
+],
+"schaffen": [
+"schafen",
+"schaffe",
+"schaffend",
+"schaffens",
+"schafften",
+"schaften",
+"scharfen",
+"schiffen",
+"schlaffen",
+"schöffen"
+],
+"schaffst": [
+"schafft",
+"schiffst",
+"schlaffst"
+],
+"schatten": [
+"chatten",
+"schabten",
+"schaften",
+"schalten",
+"scharten",
+"schattens",
+"schauten",
+"schotten",
+"schütten"
+],
+"schließen": [
+"schießen",
+"schleißen",
+"schliefen",
+"schlieren",
+"schließe",
+"schließend",
+"schließens",
+"schließer",
+"schließern"
+],
+"schwindelig": [
+"schwindelige",
+"schwindlig"
+],
+"schwindlig": [
+"schwindelig",
+"schwindlige"
+],
+"schäden": [
+"schaden",
+"schädel",
+"schädeln",
+"schälen",
+"schämen",
+"schänden",
+"schären"
+],
+"sobald": [],
+"sorgen": [
+"borgen",
+"morgen",
+"sogen",
+"sorben",
+"sorge",
+"sorgend",
+"sorgten",
+"sorten",
+"särgen"
+],
+"statt": [
+"satt",
+"staat",
+"stadt",
+"stakt",
+"start",
+"statte",
+"statut",
+"staut"
+],
+"stattfinden": [
+"stattfanden",
+"stattfinde",
+"stattfindend",
+"stattfindet",
+"stattfänden"
+],
+"stattgefunden": [
+"stattgefundene"
+],
+"staus": [
+"stabs",
+"stars",
+"status",
+"stau",
+"staub",
+"staubs",
+"staue",
+"staust",
+"staut"
+],
+"steckdose": [],
+"steckdosen": [],
+"steigen": [
+"stegen",
+"steifen",
+"steige",
+"steigend",
+"steigens",
+"steiger",
+"steigern",
+"steiges",
+"steilen",
+"steinen",
+"steißen",
+"stetigen",
+"stiegen",
+"teigen"
+],
+"steigt": [
+"steift",
+"steig",
+"steige",
+"steigs",
+"steigst",
+"stiegt"
+],
+"stell": [
+"shell",
+"stall",
+"steil",
+"stelle",
+"stellt",
+"still"
+],
+"stelle": [
+"stehle",
+"steile",
+"stell",
+"stellen",
+"steller",
+"stellt",
+"stellte",
+"stelze",
+"stille",
+"stulle",
+"ställe"
+],
+"stellen": [
+"stehlen",
+"steilen",
+"stelle",
+"stellend",
+"stellens",
+"steller",
+"stellern",
+"stellten",
+"stelzen",
+"stillen",
+"stollen",
+"stullen",
+"ställen"
+],
+"stellst": [
+"steilst",
+"stellt",
+"stillst"
+],
+"stellt": [
+"stehlt",
+"stell",
+"stelle",
+"stellst",
+"stellte",
+"stelzt",
+"stillt"
+],
+"stolz": [
+"stola",
+"stolze"
+],
+"stolzen": [
+"stelzen",
+"stollen",
+"stolze",
+"stolzem",
+"stolzer",
+"stolzes"
+],
+"streiten": [
+"strebten",
+"streifen",
+"streiften",
+"streiken",
+"streikten",
+"streite",
+"streitend",
+"streiter",
+"streitern",
+"streites",
+"streitet",
+"streuten"
+],
+"streitet": [
+"strebtet",
+"streiftet",
+"streiktet",
+"streite",
+"streiten",
+"streiter",
+"streites",
+"streitest",
+"streutet"
+],
+"streng": [
+"spreng",
+"strang",
+"strenge",
+"strengt"
+],
+"strenge": [
+"sprenge",
+"streng",
+"strengem",
+"strengen",
+"strenger",
+"strenges",
+"strengt",
+"strengte",
+"stränge"
+],
+"strenger": [
+"strenge",
+"strengem",
+"strengen",
+"strengere",
+"strenges"
+],
+"stören": [
+"staren",
+"sturen",
+"störe",
+"störend",
+"störer",
+"störern",
+"störten",
+"stößen"
+],
+"stört": [
+"start",
+"stör",
+"störe",
+"störs",
+"störst",
+"störte",
+"stößt"
+],
+"tauschen": [
+"bauschen",
+"lauschen",
+"rauschen",
+"taschen",
+"tauchen",
+"tausche",
+"tauschend",
+"tausches",
+"tauschten",
+"tuschen",
+"täuschen"
+],
+"teilgenommen": [
+"teilgenommene"
+],
+"teilnehmen": [
+"teilnahmen",
+"teilnehme",
+"teilnehmend",
+"teilnehmer",
+"teilnehmern"
+],
+"trotzdem": [],
+"umgestiegen": [
+"umgestiegene"
+],
+"umgetauscht": [
+"umgetauschte"
+],
+"umleitung": [],
+"umleitungen": [],
+"umsonst": [],
+"umsteigen": [
+"umsteige",
+"umsteigend",
+"umsteiger",
+"umsteigern"
+],
+"umtauschen": [
+"umtausche",
+"umtauschend",
+"umtausches",
+"umtauschten"
+],
+"umweg": [
+"umwege",
+"umwegs"
+],
+"umwege": [
+"umlege",
+"umweg",
+"umwegen",
+"umweges",
+"umwegs"
+],
+"umzug": [
+"umzog",
+"umzugs"
+],
+"umzüge": [
+"umzöge",
+"umzügen"
+],
+"ungefähr": [
+"ungefähre"
+],
+"unterhalten": [
+"unterhalte",
+"unterhaltend",
+"unterhaltene",
+"unterhaltet",
+"untermalten"
+],
+"unterhält": [],
+"unterlagen": [
+"unterlegen",
+"unterlägen",
+"untersagen"
+],
+"unterschied": [
+"unterschiede",
+"unterschieds"
+],
+"unterschiede": [
+"unterscheide",
+"unterschiebe",
+"unterschied",
+"unterschieden",
+"unterschiedes",
+"unterschiedet",
+"unterschieds"
+],
+"ursache": [
+"ursachen"
+],
+"verabredung": [],
+"verabredungen": [],
+"verabschiede": [
+"verabschieden",
+"verabschiedet"
+],
+"verabschieden": [
+"verabschiede",
+"verabschiedend",
+"verabschiedens",
+"verabschiedet"
+],
+"verabschiedet": [
+"verabschiede",
+"verabschieden",
+"verabschiedest",
+"verabschiedete"
+],
+"veranstaltung": [
+"verunstaltung"
+],
+"veranstaltungen": [
+"verunstaltungen"
+],
+"vergleichen": [
+"dergleichen",
+"vergleiche",
+"vergleichend",
+"vergleichens",
+"vergleiches",
+"verglichen"
+],
+"vergleicht": [
+"vergleich",
+"vergleiche",
+"vergleichs",
+"vergleichst",
+"verglicht"
+],
+"verglichen": [
+"verblichen",
+"vergleichen",
+"verglichene"
+],
+"verhindern": [
+"verbindern",
+"verhinder",
+"verhindere",
+"verhindernd",
+"verhinderns",
+"verhindert",
+"vermindern"
+],
+"verhindert": [
+"verhinder",
+"verhindere",
+"verhindern",
+"verhinderst",
+"verhinderte",
+"vermindert"
+],
+"verlasse": [
+"erlasse",
+"verblasse",
+"verfasse",
+"verlass",
+"verlassen",
+"verlasses",
+"verlasst",
+"verpasse",
+"vorlasse",
+"zerlasse"
+],
+"verlassen": [
+"erlassen",
+"verblassen",
+"verfassen",
+"verlasen",
+"verlasse",
+"verlassend",
+"verlassene",
+"verlasses",
+"verpassen",
+"vorlassen",
+"zerlassen"
+],
+"verlässt": [
+"erlässt",
+"verlasst",
+"verlädst",
+"zerlässt"
+],
+"vermeiden": [
+"verleiden",
+"vermeide",
+"vermeidend",
+"vermeidens",
+"vermeidet",
+"vermeinen",
+"vermelden",
+"vermieden"
+],
+"vermeidet": [
+"verleidet",
+"vermeide",
+"vermeiden",
+"vermeidest",
+"vermeldet",
+"vermiedet"
+],
+"vermieden": [
+"vermeiden",
+"vermiedene",
+"vermiedet",
+"vermieten"
+],
+"verpassen": [
+"verfassen",
+"verlassen",
+"verpasse",
+"verpassend",
+"verpassten",
+"verprassen"
+],
+"verpasst": [
+"verfasst",
+"verhasst",
+"verlasst",
+"verpass",
+"verpasse",
+"verpasste",
+"verprasst"
+],
+"verschiebe": [
+"herschiebe",
+"verschieb",
+"verschieben",
+"verschiebt",
+"verschieße",
+"vorschiebe"
+],
+"verschieben": [
+"herschieben",
+"verschiebe",
+"verschiebend",
+"verschiebens",
+"verschieden",
+"verschießen",
+"verschrieben",
+"vorschieben"
+],
+"verschiebt": [
+"herschiebt",
+"verschieb",
+"verschiebe",
+"verschiebst",
+"verschießt",
+"verschriebt",
+"vorschiebt"
+],
+"verschoben": [
+"verschobene",
+"verschonen",
+"verschroben"
+],
+"verschwinden": [
+"verschwanden",
+"verschwenden",
+"verschwinde",
+"verschwindend",
+"verschwindet",
+"verschwunden"
+],
+"verschwindet": [
+"verschwandet",
+"verschwendet",
+"verschwinde",
+"verschwinden",
+"verschwindest"
+],
+"verschwunden": [
+"verschwanden",
+"verschwenden",
+"verschwinden",
+"verschwundene"
+],
+"verspreche": [
+"versprechen",
+"versprecher",
+"versprecht",
+"vorspreche"
+],
+"versprechen": [
+"versprachen",
+"verspreche",
+"versprechend",
+"versprechens",
+"versprecher",
+"versprechern",
+"versprochen",
+"vorsprechen"
+],
+"verspricht": [
+"verspracht",
+"versprecht",
+"versprich",
+"versprichst",
+"verstricht",
+"vorspricht"
+],
+"versprochen": [
+"versprachen",
+"versprechen",
+"versprochene"
+],
+"verspätung": [],
+"verspätungen": [],
+"vertraue": [
+"vertrage",
+"vertrau",
+"vertrauen",
+"vertraut",
+"vertraute"
+],
+"vertrauen": [
+"vertragen",
+"vertraten",
+"vertraue",
+"vertrauend",
+"vertrauens",
+"vertrauten"
+],
+"vertraut": [
+"vertragt",
+"vertrat",
+"vertrau",
+"vertraue",
+"vertraust",
+"vertraute"
+],
+"verwechseln": [
+"verwechsel",
+"verwechsele",
+"verwechselnd",
+"verwechselns",
+"verwechselt"
+],
+"verwechselst": [
+"verwechselt"
+],
+"verwechselt": [
+"verwechsel",
+"verwechsele",
+"verwechseln",
+"verwechselst",
+"verwechselte"
+],
+"verzichte": [
+"verdichte",
+"vernichte",
+"verrichte",
+"verzicht",
+"verzichten",
+"verzichtes",
+"verzichtet",
+"verzichts"
+],
+"verzichten": [
+"verdichten",
+"vernichten",
+"verrichten",
+"verzichte",
+"verzichtend",
+"verzichtes",
+"verzichtet"
+],
+"verzichtet": [
+"verdichtet",
+"vernichtet",
+"verrichtet",
+"verzichte",
+"verzichten",
+"verzichtes",
+"verzichtest",
+"verzichtete"
+],
+"voraussetzung": [],
+"voraussetzungen": [],
+"vorgestellt": [
+"vorbestellt",
+"vorgestellte"
+],
+"vorschlag": [
+"verschlag",
+"vorschlage",
+"vorschlagt",
+"vorschlug"
+],
+"vorschläge": [
+"verschläge",
+"vorschlage",
+"vorschlägt"
+],
+"vorsichtig": [
+"vorsichtige"
+],
+"vorsichtiger": [
+"vorsichtige",
+"vorsichtigem",
+"vorsichtigen",
+"vorsichtigere",
+"vorsichtiges"
+],
+"vorstellen": [
+"verstellen",
+"vorstelle",
+"vorstellend",
+"vorstellten"
+],
+"vorzustellen": [
+"vorzustellend"
+],
+"wahrscheinlich": [
+"wahrscheinliche"
+],
+"werkstatt": [],
+"werkstätten": [
+"werkstätte"
+],
+"werkzeug": [],
+"wiese": [
+"diese",
+"fiese",
+"miese",
+"niese",
+"riese",
+"weise",
+"wiege",
+"wies",
+"wiesel",
+"wiesen",
+"wieso",
+"wiest",
+"wisse"
+],
+"wiesen": [
+"diesen",
+"fiesen",
+"miesen",
+"niesen",
+"riesen",
+"weisen",
+"wesen",
+"wiegen",
+"wiese",
+"wiesel",
+"wieseln",
+"wissen"
+],
+"wundere": [
+"rundere",
+"wandere",
+"wunder",
+"wunderem",
+"wunderen",
+"wunderer",
+"wunderes",
+"wundern",
+"wunders",
+"wundert",
+"wunderte",
+"wundre"
+],
+"wundern": [
+"wandern",
+"wunden",
+"wunder",
+"wundere",
+"wunderen",
+"wundernd",
+"wunders",
+"wundert",
+"zundern"
+],
+"wundert": [
+"hundert",
+"wandert",
+"wunder",
+"wundere",
+"wundern",
+"wunders",
+"wunderst",
+"wunderte"
+],
+"zufrieden": [
+"zufriedene",
+"zufrieren"
+],
+"zufriedenes": [
+"zufriedene",
+"zufriedenem",
+"zufriedenen",
+"zufriedener"
+],
+"zufällig": [
+"zufällige"
+],
+"zuständig": [
+"zuständige"
+],
+"zuständigen": [
+"zuständige",
+"zuständigem",
+"zuständiger",
+"zuständiges"
+],
+"zuverlässig": [
+"zuverlässige"
+],
+"zuverlässigen": [
+"zuverlässige",
+"zuverlässigem",
+"zuverlässiger",
+"zuverlässiges"
+],
+"zweifel": [
+"zweifele",
+"zweifeln",
+"zweifels",
+"zweifelt",
+"zweifle"
+],
+"ähnlich": [
+"ähnliche"
+],
+"ähnlichen": [
+"ähnliche",
+"ähnlichem",
+"ähnlicher",
+"ähnliches"
+],
+"ähnliches": [
+"ähnliche",
+"ähnlichem",
+"ähnlichen",
+"ähnlicher"
+],
+"ärgere": [
+"ärger",
+"ärgerem",
+"ärgeren",
+"ärgerer",
+"ärgeres",
+"ärgern",
+"ärgers",
+"ärgert",
+"ärgerte",
+"ärgre",
+"ärmere"
+],
+"ärgern": [
+"ärger",
+"ärgere",
+"ärgeren",
+"ärgernd",
+"ärgers",
+"ärgert"
+],
+"ärgerst": [
+"ärgers",
+"ärgert"
+],
+"ärgert": [
+"ärger",
+"ärgere",
+"ärgern",
+"ärgers",
+"ärgerst",
+"ärgerte"
+],
+"überraschen": [
+"überrasche",
+"überraschend",
+"überraschens",
+"überraschten"
+],
+"überrascht": [
+"überrasche",
+"überraschst",
+"überraschte"
+],
+"überweisen": [
+"überweiden",
+"überweise",
+"überweisend",
+"überwiesen"
+],
+"überweist": [
+"überweise",
+"überwiest"
+],
+"überwiesen": [
+"überweisen",
+"überwiegen",
+"überwiesene"
+],
+"überzeugen": [
+"überzeuge",
+"überzeugend",
+"überzeugten"
+],
+"überzeugt": [
+"überzeuge",
+"überzeugst",
+"überzeugte"
+],
+"üblich": [
+"blich",
+"übliche"
+],
+"übliche": [
+"üblich",
+"üblichem",
+"üblichen",
+"üblicher",
+"übliches"
+],
+"üblichen": [
+"blichen",
+"übliche",
+"üblichem",
+"üblicher",
+"übliches"
+],
+"übrigens": [
+"übrigen",
+"übriges"
+]
+}

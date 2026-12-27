@@ -1,0 +1,20 @@
+id: gleichzeitig
+head: gleichzeitig
+pos: adv
+ru: одновременно
+explain: |-
+  Не путай с *rechtzeitig* — вовремя.
+parts: 'gleich (одинаковый) + die Zeit (время) + -ig'
+examples: |
+  Alle haben gleichzeitig gesprochen. | Все говорили одновременно.
+  Ich kann nicht alles gleichzeitig machen. | Я не могу делать всё одновременно.
+distractors: своевременно | немедленно | поочерёдно | временно | одинаково
+forms: gleichzeitig gleichzeitige gleichzeitigen gleichzeitiger
+syn: zugleich, zusammen, parallel
+sentences: |
+  Bitte nicht alle [gleichzeitig] sprechen! | одновременно | Пожалуйста, не говорите все одновременно!
+  Er kann [gleichzeitig] kochen und telefonieren. | одновременно | Он может одновременно готовить и говорить по телефону.
+  Beide Züge sind [gleichzeitig] angekommen. | одновременно | Оба поезда пришли одновременно.
+  Man darf nicht [gleichzeitig] Auto fahren und das Handy benutzen. | одновременно | Нельзя одновременно вести машину и пользоваться телефоном.
+  Sie hat gelacht und [gleichzeitig] geweint. | одновременно | Она смеялась и одновременно плакала.
+  Die zwei Filme laufen leider [gleichzeitig]. | одновременно | Эти два фильма, к сожалению, идут одновременно.

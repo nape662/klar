@@ -1,0 +1,22 @@
+id: laune
+head: die Laune
+pos: noun
+ru: настроение
+forms_line: мн. ч. die Launen (капризы)
+gov: 'gute / schlechte Laune haben'
+explain: |-
+  Без артикля: *Ich habe gute Laune.* *Die Stimmung* — скорее атмосфера в компании.
+examples: |
+  Heute geht es mir besser, aber gestern hatte ich richtig schlechte Laune. | Сегодня мне лучше, а вчера у меня было ужасное настроение.
+  Warum hast du so schlechte Laune? | Почему у тебя такое плохое настроение?
+pick: настроение
+distractors: луна | погода | привычка | здоровье | поведение
+forms: Laune Launen
+syn: Stimmung
+sentences: |
+  Die Sonne scheint und ich habe gute [Laune]. | настроение, L… | Светит солнце, и у меня хорошее настроение.
+  Vor dem ersten Kaffee hat er immer schlechte [Laune]. | настроение, L… | До первой чашки кофе у него всегда плохое настроение.
+  Musik macht mir gute [Laune]. | настроение, L… | Музыка поднимает мне настроение.
+  Lass mich in Ruhe, ich habe heute keine gute [Laune]. | настроение, L… | Оставь меня в покое, я сегодня не в настроении.
+  Der Chef kam mit bester [Laune] ins Büro. | настроение, L… | Начальник пришёл в офис в прекрасном настроении.
+  Der Regen hat uns die [Laune] verdorben. | настроение, L… | Дождь испортил нам настроение.

@@ -1,0 +1,24 @@
+id: ruecksicht
+head: auf jemanden Rücksicht nehmen
+pos: phrase
+ru: считаться с кем-либо, учитывать чужие интересы
+forms_line: nimmt Rücksicht · nahm Rücksicht · hat Rücksicht genommen
+gov: 'auf + Akk.'
+explain: |-
+  Не шуметь ночью, уступить место. Без артикля.
+parts: 'rück (назад) + die Sicht (взгляд): оглянуться на других'
+examples: |
+  Nehmen Sie bitte Rücksicht auf die anderen Gäste. | Пожалуйста, считайтесь с другими гостями.
+  Er nimmt auf niemanden Rücksicht. | Он ни с кем не считается.
+pick: считаться с кем-либо
+distractors: спорить с кем-либо | прощаться с кем-либо | встречаться с кем-либо | шутить над кем-либо | следить за кем-либо
+forms: Rücksicht nehmen nehme nimmst nimmt nahm genommen nimm
+sentences: |
+  Bitte nehmen Sie [Rücksicht] auf ältere Menschen. | внимание к другим (сущ.) | Пожалуйста, будьте внимательны к пожилым людям.
+  Er hört nachts laut Musik und nimmt keine [Rücksicht] [p:auf] die Nachbarn. | считается с (сущ.) | Он громко слушает музыку ночью и совсем не считается с соседями.
+  Kannst du bitte etwas [Rücksicht] [nehmen]? Ich habe Kopfschmerzen. | посчитаться (со мной) | Можешь вести себя потише? У меня болит голова.
+  Auf der Straße müssen alle [Rücksicht] aufeinander [nehmen]. | считаться | На дороге все должны считаться друг с другом.
+  Meine Kollegen haben viel [Rücksicht] auf mich [genommen], als ich krank war. | считались | Коллеги очень считались со мной, когда я болел.
+  In der Familie [nimmt] jeder [Rücksicht] auf den anderen. | считается | В семье каждый считается с другими.
+aux: |
+  Nimm bitte Rücksicht [p:auf] deine kleine Schwester. | Не забывай, что сестрёнка ещё маленькая.

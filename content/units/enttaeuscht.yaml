@@ -1,0 +1,23 @@
+id: enttaeuscht
+head: enttäuscht
+pos: adj
+ru: разочарованный
+gov: 'von + Dat.'
+explain: |-
+  Одна *n* и две *t*. Разочаровать — *enttäuschen*.
+examples: |
+  Wir waren von dem Konzert sehr enttäuscht. | Мы были очень разочарованы концертом.
+  Sie war sehr enttäuscht. | Она была очень разочарована.
+pick: разочарованный
+distractors: обманутый | довольный | удивлённый | испуганный | влюблённый
+forms: adj enttäuscht enttäuschter enttäuschtest
+syn: traurig, unzufrieden
+sentences: |
+  Der Urlaub war schlecht, wir waren sehr [enttäuscht]. | разочарованный | Отпуск не удался, мы были очень разочарованы.
+  Die Kinder waren [enttäuscht], weil der Zoo zu war. | разочарованный | Дети расстроились, потому что зоопарк был закрыт.
+  Ich bin [enttäuscht] [p:von] dir! | разочарованный | Я в тебе разочарован!
+  Mit [enttäuschtem] Gesicht machte er das Paket wieder zu. | разочарованный | С разочарованным лицом он снова закрыл посылку.
+  Sei nicht [enttäuscht], beim nächsten Mal klappt es! | разочарованный | Не расстраивайся, в следующий раз получится!
+  Vom Essen im Hotel war sie ein bisschen [enttäuscht]. | разочарованный | Еда в отеле её немного разочаровала.
+aux: |
+  Wir sind [p:von] dem Restaurant enttäuscht. | Мы разочарованы рестораном.

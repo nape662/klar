@@ -1,0 +1,21 @@
+id: unterlagen
+head: die Unterlagen
+pos: noun
+ru: документы, бумаги (для дела)
+forms_line: обычно мн. ч.
+explain: |-
+  Паспорт или права — *der Ausweis, der Führerschein*, а стопка бумаг для ведомства — *Unterlagen*.
+examples: |
+  Ich schicke Ihnen alle Unterlagen mit der Post zu. | Я пришлю вам все документы по почте.
+  Die Unterlagen liegen auf dem Tisch. | Документы лежат на столе.
+pick: документы
+distractors: подушки | подвалы | подписи | квитанции | развлечения
+forms: Unterlagen Unterlage
+syn: Dokumente, Papiere, Akten
+sentences: |
+  Bitte schicken Sie uns alle [Unterlagen] per Post. | документы, U… | Пожалуйста, пришлите нам все документы по почте.
+  Welche [Unterlagen] brauche ich für den Antrag? | документы, U… | Какие документы нужны для заявления?
+  Ich habe die [Unterlagen] zu Hause vergessen. | документы, U… | Я забыл документы дома.
+  In diesem Ordner sind alle [Unterlagen] für die Steuer. | документы, U… | В этой папке все документы для налоговой.
+  Ohne die richtigen [Unterlagen] kann ich Ihnen nicht helfen. | документы, U… | Без нужных документов я не могу вам помочь.
+  Haben Sie Ihre [Unterlagen] schon kopiert? | документы, U… | Вы уже скопировали свои документы?

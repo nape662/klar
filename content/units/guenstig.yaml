@@ -1,0 +1,20 @@
+id: guenstig
+head: günstig
+pos: adj
+ru: недорогой, выгодный
+explain: |-
+  Звучит приятнее, чем *billig*: то бывает и «дешёвка».
+examples: |
+  Ich suche eine günstige Ferienwohnung. | Я ищу недорогую квартиру на время отпуска.
+  Wo kann man hier günstig essen? | Где здесь можно недорого поесть?
+pick: недорогой
+distractors: бесполезный | роскошный | модный | серьёзный | бесплатный
+forms: adj günstig günstiger günstigst
+syn: billig, preiswert, gut
+sentences: |
+  Im Winter sind die Flüge besonders [günstig]. | недорогой, выгодный, g… | Зимой авиабилеты особенно выгодные.
+  Wir suchen eine [günstige] Wohnung mit Balkon. | недорогой, g… | Мы ищем недорогую квартиру с балконом.
+  Auf dem Markt ist das Obst [günstiger] als im Supermarkt. | дешевле, g… | На рынке фрукты дешевле, чем в супермаркете.
+  Das ist ein sehr [günstiger] Preis! | выгодный, g… | Это очень выгодная цена!
+  Hier kann man gut und [günstig] essen. | недорого, g… | Здесь можно вкусно и недорого поесть.
+  Ich habe das Rad [günstig] gebraucht gekauft. | недорого, g… | Я недорого купил подержанный велосипед.

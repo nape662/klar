@@ -1,0 +1,21 @@
+id: verschwinden
+head: verschwinden
+pos: verb
+ru: исчезать, пропадать
+forms_line: verschwindet · verschwand · ist verschwunden
+explain: |-
+  *Verschwinde!* — проваливай!
+examples: |
+  Mein Ausweis ist verschwunden. Hast du ihn vielleicht gesehen? | Моё удостоверение пропало. Ты его случайно не видел?
+  Die Sonne verschwindet hinter den Bergen. | Солнце скрывается за горами.
+pick: исчезать
+distractors: появляться | растрачивать | удивляться | прощаться | прятать
+forms: verschwinden verschwinde verschwindest verschwindet verschwand verschwanden verschwunden
+syn: weg, weggelaufen, gegangen
+sentences: |
+  Mein Schlüssel ist [verschwunden], ich kann ihn nirgends finden. | пропал, v… | Мой ключ пропал, я нигде не могу его найти.
+  Die Katze ist gestern [verschwunden] und noch nicht zurück. | пропала, v… | Кошка вчера пропала и ещё не вернулась.
+  Mit dieser Creme [verschwinden] die Flecken schnell. | исчезают | С этим кремом пятна быстро исчезают.
+  Die Sonne [verschwindet] hinter den Wolken. | исчезает, скрывается | Солнце скрывается за облаками.
+  Nach der Party ist er einfach [verschwunden], ohne Tschüs zu sagen. | исчез | После вечеринки он просто исчез, не попрощавшись.
+  Die Schmerzen [verschwinden] in ein paar Tagen von allein. | проходят, исчезают | Боли сами проходят за несколько дней.

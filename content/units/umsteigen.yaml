@@ -1,0 +1,21 @@
+id: umsteigen
+head: umsteigen
+pos: verb
+ru: пересаживаться, делать пересадку
+forms_line: steigt um · stieg um · ist umgestiegen
+explain: |-
+  Сесть — *einsteigen*, выйти — *aussteigen*, пересесть — *umsteigen*.
+examples: |
+  In Ulm müssen Sie umsteigen. | В Ульме вам нужно пересесть.
+  Muss ich umsteigen? | Мне придётся делать пересадку?
+pick: делать пересадку
+distractors: выходить на конечной | покупать билет | опаздывать на поезд | занимать место | ехать без билета
+forms: umsteigen umgestiegen steige steigst steigt steigen stieg stiegen um umzusteigen umsteige umsteigt
+syn: wechseln
+sentences: |
+  Dieser Zug fährt direkt nach Berlin, Sie müssen nicht [umsteigen]. | пересаживаться | Этот поезд идёт прямо до Берлина, пересаживаться не нужно.
+  Wir [steigen] in Hannover in den Bus [um]. | пересаживаемся | В Ганновере мы пересаживаемся на автобус.
+  Wo muss ich [umsteigen], wenn ich zum Flughafen will? | пересесть | Где мне пересесть, если мне нужно в аэропорт?
+  Auf der Reise sind wir dreimal [umgestiegen]. | пересаживались | За поездку мы пересаживались три раза.
+  Zum [Umsteigen] haben Sie nur sechs Minuten Zeit. | пересадка | На пересадку у вас всего шесть минут.
+  Am Hauptbahnhof [steigt] sie in die U-Bahn [um]. | пересаживается | На главном вокзале она пересаживается в метро.

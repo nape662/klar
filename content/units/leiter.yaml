@@ -1,0 +1,23 @@
+id: leiter
+head: die Leiter
+pos: noun
+ru: стремянка, приставная лестница
+forms_line: мн. ч. die Leitern
+explain: |-
+  *Die Leiter* — стремянка, *der Leiter* — руководитель. Лестница в доме — *die Treppe*.
+examples: |
+  Haben Sie eine Leiter für mich? Ich will die Fenster putzen. | У вас не найдётся для меня стремянки? Я хочу помыть окна.
+  Er steht auf der Leiter. | Он стоит на стремянке.
+pick: стремянка
+distractors: полка | верёвка | перила | крыша | тележка
+forms: Leiter Leitern
+syn: Treppe
+sentences: |
+  Die Lampe hängt zu hoch, ich brauche eine [Leiter]. | стремянка | Лампа висит слишком высоко, мне нужна стремянка.
+  Mein Mann ist von der [Leiter] gefallen. | стремянка, лестница | Мой муж упал со стремянки.
+  Kannst du bitte die [Leiter] festhalten? | стремянка | Можешь подержать стремянку?
+  Mit dieser [Leiter] komme ich nicht aufs Dach. | лестница (приставная) | С этой лестницей я не достану до крыши.
+  Die Feuerwehr hat sehr lange [Leitern]. | лестницы (приставные) | У пожарных очень длинные лестницы.
+  Die [Leiter] steht im Keller hinter der Tür. | стремянка | Стремянка стоит в подвале за дверью.
+aux: |
+  Stell [a:die] Leiter bitte an die Wand. | Поставь, пожалуйста, лестницу к стене.

@@ -1,0 +1,25 @@
+id: kommt_darauf_an
+head: es kommt darauf an
+pos: phrase
+ru: смотря как, по обстоятельствам
+forms_line: es kommt darauf an · es kam darauf an
+gov: 'auf + Akk.'
+explain: |-
+  В разговоре — *Kommt drauf an!*
+examples: |
+  „Kommst du mit?“ – „Es kommt darauf an, wann ihr fahrt.“ | — Поедешь с нами? — Смотря когда вы едете.
+  Bei dem Spiel kommt es darauf an, schneller zu laufen als die anderen. | В этой игре главное — бежать быстрее других.
+context: „Ist das teuer?“ – „Es kommt darauf an.“
+pick: смотря как
+distractors: оно того стоит | это неважно | не может быть | скоро начнётся | я согласен
+forms: kommt an kam darauf drauf kommen ankommen
+syn: hängt, davon, ab
+sentences: |
+  „Gehst du morgen schwimmen?“ – „Das [kommt] auf das Wetter [an].“ | зависит | — Пойдёшь завтра купаться? — Смотря какая будет погода.
+  „Ist Deutsch schwer?“ – „Es kommt [p:darauf/drauf] [an], wie viel man übt.“ | смотря… | — Немецкий трудный? — Смотря сколько заниматься.
+  „Wie lange dauert das?“ – „Es [kommt] [p:darauf/drauf] [an].“ | смотря как | — Сколько это займёт? — Когда как.
+  Ob ich das Auto kaufe? Das [kommt] auf den Preis [an]. | зависит | Куплю ли я машину? Смотря какая цена.
+  „Isst du gern scharf?“ – „Na ja, es [kommt] [p:darauf/drauf] [an].“ | смотря как | — Ты любишь острое? — Ну, смотря насколько.
+  Es [kommt] [p:darauf/drauf] [an], ob ich morgen arbeiten muss. | смотря… | Зависит от того, надо ли мне завтра работать.
+aux: |
+  Das kommt [p:auf] die Situation an. | Это зависит от ситуации.

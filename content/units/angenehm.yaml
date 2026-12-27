@@ -1,0 +1,19 @@
+id: angenehm
+head: angenehm
+pos: adj
+ru: приятный
+explain: |-
+  О том, что хорошо ощущается: температура, голос, поездка. Неприятный — *unangenehm*.
+examples: |
+  Wir wünschen Ihnen eine angenehme Reise. | Желаем вам приятной поездки.
+  Er hat eine angenehme Stimme. | У него приятный голос.
+distractors: удобный | полезный | красивый | принятый | привычный
+forms: adj angenehm angenehmer angenehmst
+syn: schön, nett, gut, toll, bequem
+sentences: |
+  Das Wasser ist heute sehr [angenehm]. | приятный | Вода сегодня очень приятная.
+  Nach dem Regen ist die Luft [angenehm] frisch. | приятно | После дождя воздух приятно свежий.
+  Unsere neue Kollegin hat eine [angenehme] Stimme. | приятный | У нашей новой коллеги приятный голос.
+  Hier im Schatten ist es [angenehm] kühl. | приятно | Здесь, в тени, приятно прохладно.
+  Wir hatten einen sehr [angenehmen] Abend mit Freunden. | приятный | Мы провели очень приятный вечер с друзьями.
+  Mit dem Zug zu fahren, ist [angenehmer] als mit dem Auto. | приятнее | Ехать на поезде приятнее, чем на машине.

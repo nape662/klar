@@ -1,0 +1,24 @@
+id: werkzeug
+head: das Werkzeug
+pos: noun
+ru: инструмент (для работы)
+forms_line: мн. ч. die Werkzeuge
+explain: |-
+  Единственное число часто означает весь набор. Музыкальный инструмент — *das Instrument*.
+parts: 'Werk (работа, дело) + Zeug (вещи, «штуки»)'
+examples: |
+  Wir hatten kein Werkzeug für die Reparatur dabei. | У нас не было с собой инструментов для ремонта.
+  Ohne Werkzeug kann ich das nicht reparieren. | Без инструментов я это не починю.
+pick: инструмент для работы
+distractors: музыкальный инструмент | игрушка для детей | запчасть для машины | станок на заводе | мебель для дома
+forms: Werkzeug Werkzeugs Werkzeuge Werkzeugen
+sentences: |
+  Ich möchte das Fahrrad reparieren. Wo ist das [Werkzeug]? | инструменты | Я хочу починить велосипед. Где инструменты?
+  Der Hammer ist ein sehr altes [Werkzeug]. | инструмент | Молоток — очень древний инструмент.
+  Mein Nachbar hat mir sein [Werkzeug] geliehen. | инструменты | Сосед одолжил мне свои инструменты.
+  Für dieses Regal braucht man kein [Werkzeug]. | инструменты | Чтобы собрать эту полку, инструменты не нужны.
+  Im Baumarkt gibt es gutes [Werkzeug] für wenig Geld. | инструменты | В строительном магазине есть хорошие инструменты за небольшие деньги.
+  Der Handwerker hat sein [Werkzeug] im Auto vergessen. | инструменты | Мастер забыл инструменты в машине.
+aux: |
+  Bring bitte [a:das] Werkzeug zurück in den Keller. | Отнеси, пожалуйста, инструменты обратно в подвал.
+image: Category:Toolboxes

@@ -1,0 +1,23 @@
+id: beschaeftigen
+head: sich mit etwas beschäftigen
+pos: verb
+ru: заниматься чем-либо
+forms_line: beschäftigt sich · beschäftigte sich · hat sich beschäftigt
+gov: 'mit + Dat.'
+explain: |-
+  *Ich bin beschäftigt* — я занят.
+examples: |
+  Womit haben Sie sich bei Ihrer Arbeit beschäftigt? | Чем вы занимались на работе?
+  Ich bin gerade beschäftigt. | Я сейчас занят.
+pick: заниматься чем-либо
+distractors: хвастаться чем-либо | жертвовать чем-либо | болеть чем-либо | злоупотреблять чем-либо | наслаждаться чем-либо
+forms: beschäftigen beschäftige beschäftigst beschäftigt beschäftigte beschäftigten
+sentences: |
+  In der Freizeit [beschäftige] ich mich [p:mit] alten Autos. | занимаюсь | В свободное время я занимаюсь старыми машинами.
+  Können Sie später anrufen? Ich bin gerade [beschäftigt]. | занят | Можете позвонить позже? Я сейчас занят.
+  Womit [beschäftigen] Sie sich beruflich? | занимаетесь | Чем вы занимаетесь по работе?
+  Er hat sich lange mit diesem Thema [beschäftigt]. | занимался | Он долго занимался этой темой.
+  Die Kinder können sich allein [beschäftigen]. | занять себя | Дети умеют сами себя занять.
+  Diese Frage [beschäftigt] mich seit Tagen. | занимает (мысли) | Этот вопрос уже несколько дней не выходит у меня из головы.
+aux: |
+  Sie beschäftigt sich gern [p:mit] Musik. | Она любит заниматься музыкой.

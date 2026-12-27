@@ -1,0 +1,24 @@
+id: eindruck
+head: der Eindruck
+pos: noun
+ru: впечатление
+forms_line: мн. ч. die Eindrücke
+gov: 'einen Eindruck machen'
+explain: |-
+  *Ich habe den Eindruck, dass…* — мне кажется, что…
+parts: 'ein (в) + der Druck (печать): «в-печат-ление»'
+examples: |
+  Ich glaube, ich habe bei dem Vorstellungsgespräch einen guten Eindruck gemacht. | Мне кажется, на собеседовании я произвёл хорошее впечатление.
+  Ich habe den Eindruck, dass er müde ist. | У меня впечатление, что он устал.
+distractors: выражение | давление | настроение | мнение | воспоминание
+forms: Eindruck Eindrucks Eindruckes Eindrücke Eindrücken
+syn: Gefühl
+sentences: |
+  Beim Vorstellungsgespräch ist der erste [Eindruck] wichtig. | впечатление | На собеседовании важно первое впечатление.
+  Die Wohnung macht einen guten [Eindruck]. | впечатление | Квартира производит хорошее впечатление.
+  Ich habe den [Eindruck], dass du mir nicht zuhörst. | впечатление | У меня такое впечатление, что ты меня не слушаешь.
+  Wie war dein [Eindruck] von der neuen Lehrerin? | впечатление | Какое у тебя впечатление от новой учительницы?
+  Er wollte auf ihre Eltern einen guten [Eindruck] machen. | впечатление | Он хотел произвести хорошее впечатление на её родителей.
+  Von der Reise habe ich viele schöne [Eindrücke] mitgebracht. | впечатления | Из поездки я привёз много прекрасных впечатлений.
+aux: |
+  Ich habe [a:den] Eindruck, dass es bald regnet. | У меня такое впечатление, что скоро пойдёт дождь.

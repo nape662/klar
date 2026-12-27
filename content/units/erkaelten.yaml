@@ -1,0 +1,24 @@
+id: erkaelten
+head: sich erkälten
+pos: verb
+ru: простужаться
+forms_line: erkältet sich · erkältete sich · hat sich erkältet
+explain: |-
+  *Ich bin erkältet* — я простужен. Простуда — *die Erkältung*.
+parts: 'kalt (холодный) → er-kält-en'
+examples: |
+  Der Junge hat sich beim Baden erkältet. | Мальчик простудился во время купания.
+  Ich habe mich erkältet. | Я простудился.
+pick: простужаться
+distractors: выздоравливать | замерзать | согреваться | остывать | кашлять
+forms: erkälten erkälte erkältest erkältet erkältete erkälteten
+syn: krank
+sentences: |
+  Ich habe mich im Regen [erkältet]. | простудился | Я простудился под дождём.
+  Setz eine Mütze auf, sonst [erkältest] du dich. | простудишься | Надень шапку, а то простудишься.
+  Im Winter [erkältet] sie sich ständig. | простужается | Зимой она постоянно простужается.
+  Mach das Fenster zu, ich will mich nicht [erkälten]. | простудиться | Закрой окно, я не хочу простудиться.
+  Er hustet, er hat sich wohl [erkältet]. | простудился | Он кашляет, видно, простудился.
+  Ich kann heute nicht singen, ich bin stark [erkältet]. | простужен | Сегодня я не могу петь, я сильно простужен.
+aux: |
+  Ich habe [r:mich] am Wochenende erkältet. | На выходных я простудился. | возвратное местоимение

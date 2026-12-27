@@ -1,0 +1,24 @@
+id: bewerben
+head: sich um etwas bewerben
+pos: verb
+ru: подавать заявление, претендовать (на работу)
+forms_line: bewirbt sich · bewarb sich · hat sich beworben
+gov: 'um / auf + Akk., bei + Dat.'
+explain: |-
+  *Um* — на какое место, *bei* — в какую фирму. Сами документы — *die Bewerbung*.
+examples: |
+  Ich habe mich um diese Stelle beworben. | Я подал заявку на эту должность.
+  Bei welcher Firma bewirbst du dich? | В какую фирму ты подаёшь документы?
+pick: претендовать на работу
+distractors: увольняться с работы | искать работников | рекламировать товар | договариваться о зарплате | отдыхать от работы
+forms: bewerben bewerbe bewirbst bewirbt bewerbt bewarb bewarben beworben bewirb
+sentences: |
+  Ich habe mich um eine Stelle als Fahrer [beworben]. | подал заявление | Я подал заявление на место водителя.
+  Meine Frau [bewirbt] sich bei einer neuen Firma. | подаёт заявление | Моя жена подаёт документы в новую фирму.
+  Wenn du mehr verdienen willst, musst du dich woanders [bewerben]. | подать заявление | Если хочешь больше зарабатывать, надо подать документы куда-нибудь ещё.
+  Auf diese Anzeige haben sich hundert Leute [beworben]. | подали заявление | На это объявление откликнулось сто человек.
+  Ich [bewerbe] mich [p:um/auf] eine Stelle im Krankenhaus. | подаю заявление на | Я подаю заявление на работу в больнице.
+  Sie können sich auch online [bewerben]. | подать заявление | Вы можете подать заявление и онлайн.
+aux: |
+  Er bewirbt sich [p:um/auf] eine Stelle als Koch. | Он претендует на место повара.
+  Warum bewirbst du [r:dich] nicht bei BMW? | Почему ты не подашь документы в BMW? | возвратное местоимение

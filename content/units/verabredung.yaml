@@ -1,0 +1,24 @@
+id: verabredung
+head: die Verabredung
+pos: noun
+ru: договорённость о встрече, встреча
+forms_line: мн. ч. die Verabredungen
+gov: 'mit + Dat.'
+explain: |-
+  С другом или на свидание. У врача и по работе — *der Termin*.
+examples: |
+  Ich habe um 15 Uhr eine Verabredung mit Klaus. | В три часа у меня встреча с Клаусом.
+  Wir haben eine Verabredung zum Essen. | Мы договорились вместе поужинать.
+pick: договорённость о встрече
+distractors: приём у врача | прощание на вокзале | случайная встреча | отказ от встречи | приглашение в гости
+forms: Verabredung Verabredungen
+syn: Treffen, Termin, Date
+sentences: |
+  Tut mir leid, ich kann heute nicht, ich habe schon eine [Verabredung]. | встреча (личная) | Извини, сегодня не могу, у меня уже назначена встреча.
+  Sie kommt zu jeder [Verabredung] zu spät. | встреча (личная) | Она опаздывает на каждую встречу.
+  Hast du unsere [Verabredung] vergessen? | договорённость о встрече | Ты забыл, что мы договорились встретиться?
+  Er zieht für die [Verabredung] mit Anna ein neues Hemd an. | свидание | На свидание с Анной он надевает новую рубашку.
+  Ich muss unsere [Verabredung] leider absagen. | встреча (личная) | К сожалению, мне придётся отменить нашу встречу.
+  Diese Woche habe ich keine Zeit, ich habe zu viele [Verabredungen]. | встречи (личные) | На этой неделе у меня нет времени, слишком много встреч.
+aux: |
+  Ich habe um acht eine Verabredung [p:mit] einem Freund. | В восемь у меня встреча с другом.

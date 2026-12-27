@@ -1,0 +1,20 @@
+id: absichtlich
+head: absichtlich
+pos: adv
+ru: нарочно, намеренно
+explain: |-
+  То же самое — *mit Absicht*. Нечаянно — *aus Versehen*.
+examples: |
+  Entschuldigen Sie bitte. Meine Tochter hat das nicht mit Absicht gemacht. | Извините, пожалуйста. Моя дочь сделала это не нарочно.
+  Ich habe es nicht absichtlich getan. | Я не нарочно.
+pick: нарочно
+distractors: случайно | напрасно | честно | неохотно | незаметно
+forms: absichtlich absichtliche absichtlichen absichtlicher
+syn: extra, bewusst, mit Absicht
+sentences: |
+  Entschuldigung, das war nicht [absichtlich]! | нарочно, ab… | Извините, это я не нарочно!
+  Er kommt [absichtlich] zu spät, weil er keine Lust hat. | нарочно, ab… | Он нарочно опаздывает, потому что ему неохота.
+  Hast du das [absichtlich] kaputt gemacht? | нарочно, ab… | Ты это нарочно сломал?
+  Sie hat [absichtlich] nichts gesagt. | намеренно, ab… | Она намеренно ничего не сказала.
+  Ich habe dich nicht [absichtlich] geweckt. | нарочно, ab… | Я разбудил тебя не нарочно.
+  Papa lässt die Kinder [absichtlich] gewinnen. | нарочно, ab… | Папа нарочно даёт детям выиграть.

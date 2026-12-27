@@ -1,0 +1,24 @@
+id: steckdose
+head: die Steckdose
+pos: noun
+ru: розетка
+forms_line: мн. ч. die Steckdosen
+explain: |-
+  Вилка — *der Stecker*.
+parts: 'stecken (вставлять) + die Dose (банка, коробочка)'
+examples: |
+  Es gibt drei Steckdosen in diesem Zimmer. | В этой комнате три розетки.
+  Die Steckdose ist hinter dem Sofa. | Розетка за диваном.
+pick: розетка
+distractors: выключатель | лампочка | кабель | штекер | батарейка
+forms: Steckdose Steckdosen
+sentences: |
+  Mein Handy ist fast leer. Wo ist hier eine [Steckdose]? | розетка | Телефон почти разрядился. Где здесь розетка?
+  In diesem Zimmer gibt es nur eine [Steckdose]. | розетка | В этой комнате только одна розетка.
+  Die Lampe funktioniert, aber die [Steckdose] ist kaputt. | розетка | Лампа работает, а вот розетка сломана.
+  In der Küche brauchen wir mehr [Steckdosen]. | розетка (мн. ч.) | На кухне нам нужно больше розеток.
+  Im Zug gibt es an jedem Platz eine [Steckdose]. | розетка | В поезде у каждого места есть розетка.
+  Zieh bitte den Stecker aus der [Steckdose]. | розетка | Вытащи, пожалуйста, вилку из розетки.
+aux: |
+  Neben [a:der] Steckdose steht ein Tisch. | Рядом с розеткой стоит стол.
+image: Category:CEE 7/3

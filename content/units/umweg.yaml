@@ -1,0 +1,23 @@
+id: umweg
+head: der Umweg
+pos: noun
+ru: крюк, окольный путь
+forms_line: мн. ч. die Umwege
+gov: 'einen Umweg machen'
+explain: |-
+  Объезд со знаками — *die Umleitung*.
+parts: 'um (вокруг) + der Weg (путь)'
+examples: |
+  Wir mussten einen Umweg machen. | Нам пришлось сделать крюк.
+  Das ist ein großer Umweg. | Это большой крюк.
+pick: крюк
+distractors: тупик | мост | тоннель | перекрёсток | спуск
+forms: Umweg Umwegs Umweges Umwege Umwegen
+syn: Umleitung
+sentences: |
+  Die Straße war gesperrt, wir mussten einen [Umweg] fahren. | крюк | Дорога была перекрыта, пришлось сделать крюк.
+  Ich kann dich nach Hause bringen, das ist kein großer [Umweg]. | крюк | Могу отвезти тебя домой, это небольшой крюк.
+  Der [Umweg] durch den Wald hat sich gelohnt. | окольный путь | Крюк через лес того стоил.
+  Auf dem Heimweg macht er oft einen [Umweg] über den Park. | крюк | По дороге домой он часто делает крюк через парк.
+  Warum fährt der Taxifahrer solche [Umwege]? | окольные пути | Почему таксист едет такими окольными путями?
+  Das Navi hat uns auf einen [Umweg] von zwanzig Kilometern geschickt. | крюк | Навигатор отправил нас в объезд, крюк в двадцать километров.

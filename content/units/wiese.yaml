@@ -1,0 +1,24 @@
+id: wiese
+head: die Wiese
+pos: noun
+ru: луг, поляна
+forms_line: мн. ч. die Wiesen
+explain: |-
+  И лужайка в парке, где лежат на траве, и альпийский луг.
+examples: |
+  Vor unserem Haus ist eine Wiese mit Bäumen. | Перед нашим домом лужайка с деревьями.
+  Auf der Wiese stehen drei Kühe. | На лугу стоят три коровы.
+pick: луг
+distractors: лес | пшеничное поле | сад | холм | пруд
+forms: Wiese Wiesen
+syn: Rasen
+sentences: |
+  Im Park liegen viele Leute auf der [Wiese]. | лужайка | В парке многие лежат на лужайке.
+  Auf der [Wiese] hinter dem Haus stehen Pferde. | луг | На лугу за домом стоят лошади.
+  Wir haben auf einer [Wiese] im Wald Picknick gemacht. | поляна | Мы устроили пикник на поляне в лесу.
+  Im Frühling ist die [Wiese] voller Blumen. | луг | Весной луг полон цветов.
+  Der Hund läuft gern über die [Wiese]. | луг | Собака любит бегать по лугу.
+  In den Bergen gibt es wunderschöne [Wiesen]. | луга | В горах есть прекрасные луга.
+aux: |
+  Der Ball liegt mitten auf [a:der] Wiese. | Мяч лежит прямо посреди луга.
+image: Category:Meadows in Bavaria

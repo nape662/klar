@@ -1,0 +1,21 @@
+id: schaffen
+head: etwas schaffen
+pos: verb
+ru: справляться, успевать
+forms_line: schafft · schaffte · hat geschafft
+explain: |-
+  *Ich bin geschafft* — я вымотан.
+examples: |
+  Kannst du mir helfen, die Party vorzubereiten? Ich schaffe das nicht allein. | Можешь помочь мне подготовить вечеринку? Один я не справлюсь.
+  Ich habe es geschafft! | У меня получилось!
+pick: справляться
+distractors: сдаваться | стараться | создавать помехи | отставать | сомневаться
+forms: schaffen schaffe schaffst schafft schaffte schafften geschafft
+syn: können, gelingen, gelungen, erreichen, erreicht, bestehen, bestanden
+sentences: |
+  Keine Angst, du [schaffst] das! | справишься | Не бойся, ты справишься!
+  Ich habe die Prüfung [geschafft]! | сдал, справился, g… | Я сдал экзамен!
+  Bis Freitag [schaffen] wir das nicht. | успеем | До пятницы мы не успеем.
+  Er hat es nicht [geschafft], rechtzeitig zu kommen. | сумел, успел | Он не сумел прийти вовремя.
+  Meinst du, wir [schaffen] den Zug noch? | успеем (на поезд), sch… | Думаешь, мы ещё успеем на поезд?
+  Allein kann ich das nicht [schaffen]. | справиться | Один я с этим не справлюсь.

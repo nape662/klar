@@ -1,0 +1,20 @@
+id: gueltig
+head: gültig
+pos: adj
+ru: действительный (имеющий силу)
+explain: |-
+  Просроченный или недействительный — *ungültig*.
+parts: 'gelten (иметь силу) → gültig'
+examples: |
+  Mein Pass ist nur noch zwei Monate gültig. | Мой паспорт действителен ещё только два месяца.
+  Haben Sie eine gültige Fahrkarte? | У вас есть действительный билет?
+pick: действительный
+distractors: просроченный | бесплатный | поддельный | временный | потерянный
+forms: adj gültig gültiger gültigst
+sentences: |
+  Ihr Ausweis ist nur noch bis Mai [gültig]. | действительный | Ваше удостоверение действительно только до мая.
+  Ohne [gültige] Fahrkarte müssen Sie 60 Euro zahlen. | действительный | Без действительного билета придётся заплатить 60 евро.
+  Ist mein russischer Führerschein in Deutschland [gültig]? | действительный | Мои российские права действительны в Германии?
+  Der Gutschein ist ein Jahr lang [gültig]. | действительный | Подарочная карта действует один год.
+  Für die Reise brauchen Sie einen [gültigen] Pass. | действительный | Для поездки нужен действующий паспорт.
+  Das Ticket ist auch im Bus [gültig]. | действительный | Билет действует и в автобусе.

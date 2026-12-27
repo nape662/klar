@@ -1,0 +1,24 @@
+id: empfehlen
+head: jemandem etwas empfehlen
+pos: verb
+ru: советовать, рекомендовать кому-либо что-либо
+forms_line: empfiehlt · empfahl · hat empfohlen
+gov: 'jemandem (Dat.) etwas (Akk.)'
+explain: |-
+  Главный вопрос в ресторане: *Was können Sie empfehlen?*
+examples: |
+  Was können Sie mir denn empfehlen? | Что вы можете мне посоветовать?
+  Der Arzt empfiehlt mir mehr Bewegung. | Врач советует мне больше двигаться.
+pick: советовать кому-либо что-либо
+distractors: приказывать кому-либо что-либо | запрещать кому-либо что-либо | обещать кому-либо что-либо | прощать кому-либо что-либо | объяснять кому-либо что-либо
+forms: empfehlen empfehle empfiehlst empfiehlt empfehlt empfahl empfahlen empfohlen empfiehl
+syn: raten, rät, vorschlagen, vorgeschlagen
+sentences: |
+  Können Sie mir ein gutes Restaurant [empfehlen]? | порекомендовать | Вы можете порекомендовать мне хороший ресторан?
+  Meine Freundin hat mir dieses Buch [empfohlen]. | порекомендовала | Подруга посоветовала мне эту книгу.
+  Ich [empfehle] Ihnen den Fisch, er ist ganz frisch. | рекомендую | Рекомендую вам рыбу, она совсем свежая.
+  Der Arzt [empfiehlt], jeden Tag spazieren zu gehen. | рекомендует | Врач рекомендует каждый день гулять.
+  Dieses Hotel kann ich nicht [empfehlen], es war zu laut. | рекомендовать | Этот отель я рекомендовать не могу, там было слишком шумно.
+  Welchen Wein würden Sie zum Käse [empfehlen]? | порекомендовать | Какое вино вы бы порекомендовали к сыру?
+aux: |
+  Kannst du [r:mir] einen guten Arzt empfehlen? | Можешь порекомендовать мне хорошего врача? | мне

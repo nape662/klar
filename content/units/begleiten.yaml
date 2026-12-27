@@ -1,0 +1,22 @@
+id: begleiten
+head: jemanden begleiten
+pos: verb
+ru: провожать, сопровождать кого-либо
+forms_line: begleitet · begleitete · hat begleitet
+gov: 'jemanden (Akk.)'
+explain: |-
+  Идти вместе. Отвезти или отвести — *bringen*.
+examples: |
+  Ich begleite dich ein Stück. | Я немного тебя провожу.
+  Meine Tochter begleitet mich zum Arzt. | Дочь ходит со мной к врачу.
+pick: сопровождать кого-либо
+distractors: встречать кого-либо | догонять кого-либо | обгонять кого-либо | покидать кого-либо | приглашать кого-либо
+forms: begleiten begleite begleitest begleitet begleitete begleiteten
+syn: bringen, gebracht, mitkommen, mitgehen, mitgegangen
+sentences: |
+  Darf ich Sie zur Tür [begleiten]? | проводить, be… | Можно проводить вас до двери?
+  Meine Tochter hat mich zum Arzt [begleitet]. | сопровождала, be… | Дочь ходила со мной к врачу.
+  Der Hund [begleitet] ihn überallhin. | сопровождает | Пёс повсюду его сопровождает.
+  Es ist dunkel, ich [begleite] dich nach Hause. | провожу, be… | Уже темно, я провожу тебя домой.
+  Ein Lehrer muss die Kinder auf dem Ausflug [begleiten]. | сопровождать | На экскурсии детей должен сопровождать учитель.
+  Der Pianist hat die Sängerin am Klavier [begleitet]. | аккомпанировал | Пианист аккомпанировал певице на рояле.

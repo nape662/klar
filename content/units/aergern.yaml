@@ -1,0 +1,25 @@
+id: aergern
+head: sich über etwas ärgern
+pos: verb
+ru: сердиться, злиться на что-либо
+forms_line: ärgert sich · ärgerte sich · hat sich geärgert
+gov: 'über + Akk.'
+explain: |-
+  Без *sich* — злить другого: *Ärgere deinen Bruder nicht!*
+examples: |
+  Ärgern Sie sich nicht. | Не сердитесь.
+  Ärgere dich nicht! | Не злись!
+pick: злиться на что-либо
+distractors: привыкать к чему-либо | надеяться на что-либо | смеяться над чем-либо | удивляться чему-либо | радоваться чему-либо
+forms: ärgern ärgere ärgerst ärgert ärgerte ärgerten geärgert
+syn: aufregen, aufgeregt, wütend
+sentences: |
+  Er [ärgert] sich jeden Morgen [p:über] den Stau. | злится | Каждое утро он злится из-за пробки.
+  Ich habe mich so über den Brief vom Amt [geärgert]! | разозлился | Я так разозлился из-за письма из ведомства!
+  [Ärgere] dich nicht, das ist es nicht wert. | злись | Не злись, оно того не стоит.
+  Warum [ärgerst] du dich [p:über] so eine Kleinigkeit? | злишься | Почему ты злишься из-за такой мелочи?
+  Mama hat sich über das schmutzige Geschirr [geärgert]. | рассердилась | Мама рассердилась из-за грязной посуды.
+  Hör auf, deine Schwester zu [ärgern]! | злить, дразнить | Перестань дразнить сестру!
+aux: |
+  Sie ärgert sich [p:über] ihren Chef. | Она злится на начальника.
+  Ich ärgere [r:mich] über meinen Fehler. | Я злюсь из-за своей ошибки. | возвратное местоимение

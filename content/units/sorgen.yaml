@@ -1,0 +1,25 @@
+id: sorgen
+head: sich Sorgen machen
+pos: phrase
+ru: беспокоиться, волноваться
+forms_line: macht sich Sorgen · machte sich Sorgen · hat sich Sorgen gemacht
+gov: 'um + Akk.'
+explain: |-
+  Успокоить: *Keine Sorge!*
+examples: |
+  Um Ihre Zukunft brauchen Sie sich keine Sorgen zu machen. | О своём будущем вам беспокоиться не нужно.
+  Ich mache mir Sorgen um meinen Vater. | Я беспокоюсь за отца.
+pick: беспокоиться
+distractors: извиняться | заботиться | надеяться | злиться | расслабляться
+forms: Sorgen Sorge machen mache machst macht machte gemacht
+syn: Gedanken, Stress
+sentences: |
+  Mach dir keine [Sorgen], alles wird gut. | волноваться (сущ. мн. ч.) | Не волнуйся, всё будет хорошо.
+  Sie [macht] sich [Sorgen] [p:um] ihren kranken Hund. | беспокоится | Она беспокоится за больную собаку.
+  Ruf bitte an, sonst [mache] ich mir [Sorgen]. | буду волноваться | Позвони, пожалуйста, а то я буду волноваться.
+  Warum hast du dir so viele [Sorgen] [gemacht]? | волновался | Почему ты так волновался?
+  Meine Mutter macht sich immer [Sorgen] um mich. | беспокоится (сущ. мн. ч.) | Мама всегда за меня беспокоится.
+  Du musst dir wegen der Prüfung keine [Sorgen] [machen]. | волноваться | Тебе не стоит волноваться из-за экзамена.
+aux: |
+  Wir machen uns Sorgen [p:um] unsere Nachbarin. | Мы беспокоимся за соседку.
+  Mach [r:dir] keine Sorgen! | Не волнуйся! | местоимение: тебе

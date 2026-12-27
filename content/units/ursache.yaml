@@ -1,0 +1,25 @@
+id: ursache
+head: die Ursache
+pos: noun
+ru: причина (того, что произошло)
+forms_line: мн. ч. die Ursachen
+gov: 'für + Akk.'
+explain: |-
+  Из-за чего что-то случилось. Личная причина, мотив — *der Grund*.
+parts: 'ur- (перво-) + die Sache (дело)'
+examples: |
+  Die Ursache des Unfalls ist noch unklar. | Причина аварии пока неизвестна.
+  Vielen Dank! – Keine Ursache! | Большое спасибо! — Не за что!
+pick: причина
+distractors: последствие | цель | вещь | происшествие | решение
+forms: Ursache Ursachen
+syn: Grund
+sentences: |
+  Die Polizei sucht die [Ursache] des Unfalls. | причина | Полиция ищет причину аварии.
+  Der Arzt konnte keine [Ursache] für die Schmerzen finden. | причина | Врач не смог найти причину болей.
+  Stress ist oft die [Ursache] für Kopfschmerzen. | причина | Стресс часто бывает причиной головной боли.
+  Was war die [Ursache] für das Feuer? | причина | Что было причиной пожара?
+  „Vielen Dank!“ – „Keine [Ursache]!“ | «Не за что!» | — Большое спасибо! — Не за что!
+  Rauchen ist die [Ursache] vieler Krankheiten. | причина | Курение — причина многих болезней.
+aux: |
+  Was ist die Ursache [p:für] das Problem? | В чём причина проблемы?

@@ -1,0 +1,20 @@
+id: mindestens
+head: mindestens
+pos: adv
+ru: как минимум, не меньше
+explain: |-
+  Максимум — *höchstens*. «Хотя бы» в утешение — *wenigstens*.
+examples: |
+  Bitte kommen Sie mindestens eine Stunde vor Abflug zum Flughafen. | Пожалуйста, приезжайте в аэропорт минимум за час до вылета.
+  Das kostet mindestens hundert Euro. | Это стоит как минимум сто евро.
+pick: как минимум
+distractors: максимум | примерно | в последний раз | чаще всего | в основном
+forms: mindestens
+syn: wenigstens
+sentences: |
+  Man soll jeden Tag [mindestens] zwei Liter Wasser trinken. | как минимум, m… | Каждый день нужно пить не меньше двух литров воды.
+  Für diese Arbeit brauchen wir [mindestens] drei Leute. | как минимум, m… | Для этой работы нам нужны как минимум три человека.
+  Ich habe dich [mindestens] fünfmal angerufen! | как минимум, m… | Я звонил тебе как минимум пять раз!
+  Sie müssen [mindestens] 18 Jahre alt sein. | как минимум, m… | Вам должно быть не меньше 18 лет.
+  Die Reparatur dauert [mindestens] eine Woche. | как минимум, m… | Ремонт займёт как минимум неделю.
+  Seien Sie bitte [mindestens] eine Stunde vor dem Abflug da. | как минимум, m… | Приезжайте, пожалуйста, как минимум за час до вылета.

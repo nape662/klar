@@ -1,0 +1,21 @@
+id: abbiegen
+head: abbiegen
+pos: verb
+ru: поворачивать (на другую дорогу)
+forms_line: biegt ab · bog ab · ist abgebogen
+explain: |-
+  Навигатор говорит именно так: *Jetzt links abbiegen.*
+examples: |
+  An der nächsten Kreuzung müssen Sie links abbiegen. | На следующем перекрёстке вам нужно повернуть налево.
+  Wir sind falsch abgebogen. | Мы не там повернули.
+pick: поворачивать
+distractors: тормозить | обгонять | парковаться | разгоняться | буксовать
+forms: abbiegen abgebogen biege biegst biegt biegen bog bogen ab abzubiegen abbiege abbiegt
+syn: fahren, gefahren, abfahren
+sentences: |
+  Nach der Tankstelle müssen Sie links [abbiegen]. | повернуть | После заправки нужно повернуть налево.
+  [Biegen] Sie nach der Brücke rechts [ab]! | поверните | После моста поверните направо!
+  Ich glaube, wir sind falsch [abgebogen]. | повернули | Кажется, мы не там повернули.
+  Das Auto vor uns [biegt] in die Schillerstraße [ab]. | поворачивает | Машина перед нами сворачивает на Шиллерштрассе.
+  Hier darf man nicht links [abbiegen]. | поворачивать | Здесь нельзя поворачивать налево.
+  Beim [Abbiegen] muss man auf Radfahrer achten. | поворот | При повороте нужно следить за велосипедистами.

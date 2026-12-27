@@ -1,0 +1,22 @@
+id: ausserdem
+head: außerdem
+pos: adv
+ru: кроме того
+gov: 'Außerdem + глагол: Außerdem ist es spät'
+explain: |-
+  Добавляет ещё один довод. Если стоит первым, сразу за ним глагол.
+parts: 'außer (кроме) + dem (того)'
+examples: |
+  Der Film war langweilig, und außerdem haben die Schauspieler schlecht gespielt. | Фильм был скучный, и к тому же актёры плохо играли.
+  Ich bin müde. Außerdem ist es schon spät. | Я устал. Кроме того, уже поздно.
+pick: кроме того
+distractors: вместо того | из-за этого | несмотря на то | до того | в отличие от
+forms: außerdem
+syn: auch, zudem, dazu, noch, zusätzlich, ebenfalls
+sentences: |
+  Ich habe keine Zeit. [Außerdem] habe ich kein Geld. | кроме того, au… | У меня нет времени. Кроме того, у меня нет денег.
+  Die Wohnung ist zu klein und [außerdem] zu teuer. | кроме того, к тому же, au… | Квартира слишком маленькая и к тому же слишком дорогая.
+  Er spricht Deutsch, Englisch und [außerdem] ein bisschen Türkisch. | кроме того, au… | Он говорит по-немецки, по-английски и ещё немного по-турецки.
+  Bleib zu Hause, es regnet, und [außerdem] bist du krank. | кроме того, au… | Останься дома, идёт дождь, и к тому же ты болен.
+  Wir brauchen Brot und Milch. [Außerdem] fehlt noch Käse. | кроме того, au… | Нам нужны хлеб и молоко. Кроме того, нет сыра.
+  Der Job macht Spaß, und man verdient [außerdem] gut. | кроме того, к тому же, au… | Работа приятная, и к тому же хорошо платят.
